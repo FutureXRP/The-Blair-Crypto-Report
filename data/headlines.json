@@ -2,35 +2,33 @@
   "x_breaking": [],
   "breaking": [
     {
-      "title": "Elon Musk Agrees Bitcoin is ‘Extremely Safe’ From Quantum and AI Encryption Risk",
-      "link": "https://beincrypto.com/elon-musk-bitcoin-security-quantum-proof-test/",
-      "published_at": "2026-12-06T11:55:14+00:00",
+      "title": "Tether’s Safety Buffer Has Shrunk 68%. Is USDT Now at Risk?",
+      "link": "https://beincrypto.com/tether-safety-buffer-drops-68-percent-usdt-risk/",
+      "published_at": "2026-12-06T20:06:00+00:00",
       "source": "beincrypto.com",
-      "score": 2,
-      "ntitle": "elon musk agrees bitcoin extremely safe quantum ai encryption risk",
-      "coins": [
-        "BTC"
-      ],
+      "score": 1,
+      "ntitle": "tether s safety buffer has shrunk 68 usdt now risk",
+      "coins": [],
       "sentiment": "bearish",
       "is_regulation": false,
       "agency": null
     },
     {
-      "title": "Crypto Liquidations Top $5 Billion Across Four Exchanges",
-      "link": "https://bitcoinist.com/crypto-liquidations-market-crash/",
-      "published_at": "2026-12-06T11:52:46+00:00",
-      "source": "bitcoinist.com",
-      "score": 1,
-      "ntitle": "crypto liquidations top 5 billion across four exchanges",
+      "title": "Jensen Huang’s congressional testimony deepens the Nvidia quandary. This is my plan for the stock",
+      "link": "https://www.cnbc.com/investingclub/2026/12/06/jim-cramer-jensen-huang-trump.html",
+      "published_at": "2026-12-06T20:36:32+00:00",
+      "source": "cnbc.com",
+      "score": 4,
+      "ntitle": "jensen huang s congressional testimony deepens nvidia quandary this my plan stock",
       "coins": [],
-      "sentiment": "neutral",
-      "is_regulation": false,
-      "agency": null
+      "sentiment": "bearish",
+      "is_regulation": true,
+      "agency": "Congress"
     },
     {
       "title": "8 Best P2P Crypto Exchanges by Fees and Escrow",
       "link": "https://coincodecap.com/best-p2p-crypto-exchanges?utm_source=rss&utm_medium=rss&utm_campaign=best-p2p-crypto-exchanges",
-      "published_at": "2026-12-06T12:24:44.147169+00:00",
+      "published_at": "2026-12-06T20:45:20.621172+00:00",
       "source": "coincodecap.com",
       "score": 3,
       "ntitle": "8 best p2p crypto exchanges fees escrow",
@@ -40,26 +38,52 @@
       "agency": null
     },
     {
-      "title": "Bitcoin ETFs face $35B in paper losses as Wall Street’s crypto bet turns sour",
-      "link": "https://crypto.news/bitcoin-etf-losses-35b-wall-street-quantum-fears/",
-      "published_at": "2026-12-06T11:59:00+00:00",
-      "source": "crypto.news",
+      "title": "Solana price forecast as network prepares for quantum security upgrade",
+      "link": "https://coingape.com/markets/solana-price-forecast-as-network-prepares-for-quantum-security-upgrade/",
+      "published_at": "2026-12-06T20:39:31+00:00",
+      "source": "coingape.com",
       "score": 3,
-      "ntitle": "bitcoin etfs face 35b paper losses wall street s crypto bet turns sour",
+      "ntitle": "solana price forecast network prepares quantum security upgrade",
       "coins": [
-        "BTC"
+        "SOL"
       ],
-      "sentiment": "bearish",
+      "sentiment": "bullish",
       "is_regulation": false,
       "agency": null
     },
     {
-      "title": "Espresso CEO says Bitcoin could move 99.6% of holdings to quantum-safe addresses in 64 days",
-      "link": "https://cryptobriefing.com/espresso-bitcoin-quantum-safe-migration-64-days/",
-      "published_at": "2026-12-06T12:20:17+00:00",
+      "title": "NSA weighs security clearances for AI researchers working on encryption",
+      "link": "https://cryptobriefing.com/nsa-security-clearance-ai-encryption-researchers/",
+      "published_at": "2026-12-06T20:27:34+00:00",
       "source": "cryptobriefing.com",
-      "score": 2,
-      "ntitle": "espresso ceo says bitcoin could move 99 6 holdings quantum safe addresses 64 days",
+      "score": 1,
+      "ntitle": "nsa weighs security clearances ai researchers working encryption",
+      "coins": [],
+      "sentiment": "neutral",
+      "is_regulation": false,
+      "agency": null
+    },
+    {
+      "title": "Bitcoin miners confirmed a quantum-resistant test payment without a network upgrade",
+      "link": "https://cryptoslate.com/bitcoin-miners-confirmed-a-quantum-resistant-test-payment-without-a-network-upgrade/",
+      "published_at": "2026-12-06T20:40:07+00:00",
+      "source": "cryptoslate.com",
+      "score": 4,
+      "ntitle": "bitcoin miners confirmed quantum resistant test payment without network upgrade",
+      "coins": [
+        "BTC"
+      ],
+      "sentiment": "bullish",
+      "is_regulation": false,
+      "agency": null
+    },
+    {
+      "title": "Crypto Market Sheds 20% in a Week Despite Bitcoin’s Sunday Rebound",
+      "link": "https://news.bitcoin.com/market-updates/crypto-market-sheds-20-in-a-week-despite-bitcoins-sunday-rebound/",
+      "published_at": "2026-12-06T20:15:20+00:00",
+      "source": "news.bitcoin.com",
+      "score": 1,
+      "ntitle": "crypto market sheds 20 week despite bitcoin s sunday rebound",
       "coins": [
         "BTC"
       ],
@@ -68,92 +92,54 @@
       "agency": null
     },
     {
-      "title": "Bitcoin’s drop below $50,000 tests Nakamoto’s new hedge on its Kraken loan",
-      "link": "https://cryptoslate.com/bitcoins-drop-below-50000-tests-nakamotos-new-hedge-on-its-kraken-loan/",
-      "published_at": "2026-12-06T12:05:47+00:00",
+      "title": "Sui Testnet Patch Prepares Post-Quantum Mainnet Signing",
+      "link": "https://thedefiant.io/news/blockchains/sui-testnet-patch-prepares-post-quantum-mainnet-signing",
+      "published_at": "2026-12-06T20:09:24+00:00",
+      "source": "thedefiant.io",
+      "score": 5,
+      "ntitle": "sui testnet patch prepares post quantum mainnet signing",
+      "coins": [
+        "SUI"
+      ],
+      "sentiment": "neutral",
+      "is_regulation": false,
+      "agency": null
+    },
+    {
+      "title": "Bitcoin Climbs 8% as Trump Calls for a “Giant” Rate Cut: Will the Fed Comply?",
+      "link": "https://beincrypto.com/trump-giant-rate-cut-fed-hike/",
+      "published_at": "2026-12-06T20:00:00+00:00",
+      "source": "beincrypto.com",
+      "score": 1,
+      "ntitle": "bitcoin climbs 8 trump calls giant rate cut will fed comply",
+      "coins": [
+        "BTC"
+      ],
+      "sentiment": "bearish",
+      "is_regulation": false,
+      "agency": null
+    },
+    {
+      "title": "Vitalik Buterin says Ethereum validator cryptography is no longer comfortably safe",
+      "link": "https://cryptobriefing.com/vitalik-buterin-ethereum-validator-cryptography-bls12-381/",
+      "published_at": "2026-12-06T20:21:39+00:00",
+      "source": "cryptobriefing.com",
+      "score": 4,
+      "ntitle": "vitalik buterin says ethereum validator cryptography no longer comfortably safe",
+      "coins": [
+        "ETH"
+      ],
+      "sentiment": "bullish",
+      "is_regulation": false,
+      "agency": null
+    },
+    {
+      "title": "BitGo CEO says he found no evidence of a US government cryptography briefing",
+      "link": "https://cryptoslate.com/bitgo-ceo-says-he-found-no-evidence-of-a-us-government-cryptography-briefing/",
+      "published_at": "2026-12-06T20:10:56+00:00",
       "source": "cryptoslate.com",
       "score": 1,
-      "ntitle": "bitcoin s drop below 50 000 tests nakamoto s new hedge kraken loan",
-      "coins": [
-        "BTC"
-      ],
-      "sentiment": "bearish",
-      "is_regulation": false,
-      "agency": null
-    },
-    {
-      "title": "AI-Found Cryptography Weaknesses Not an 'Immediate Threat,' Say Anthropic and OpenAI",
-      "link": "https://decrypt.co/384652/ai-found-cryptography-weaknesses-not-an-immediate-threat-say-anthropic-and-openai",
-      "published_at": "2026-12-06T11:37:58+00:00",
-      "source": "decrypt.co",
-      "score": 2,
-      "ntitle": "ai found cryptography weaknesses not immediate threat say anthropic openai",
-      "coins": [],
-      "sentiment": "bearish",
-      "is_regulation": false,
-      "agency": null
-    },
-    {
-      "title": "Bitcoin’s Liquidation Wave, Coinbase’s Code Red, and More – Weekly Recap",
-      "link": "https://news.bitcoin.com/featured/bitcoins-liquidation-wave-coinbases-code-red-and-more-weekly-recap/",
-      "published_at": "2026-12-06T11:30:45+00:00",
-      "source": "news.bitcoin.com",
-      "score": 1,
-      "ntitle": "bitcoin s liquidation wave coinbase s code red more weekly recap",
-      "coins": [
-        "BTC"
-      ],
-      "sentiment": "bearish",
-      "is_regulation": false,
-      "agency": null
-    },
-    {
-      "title": "Robert Kiyosaki Says He Sold All His Crypto Over AI Hacking Fears",
-      "link": "https://www.newsbtc.com/bitcoin-news/robert-kiyosaki-sells-crypto-ai-fears/",
-      "published_at": "2026-12-06T11:42:28+00:00",
-      "source": "newsbtc.com",
-      "score": 1,
-      "ntitle": "robert kiyosaki says he sold all his crypto over ai hacking fears",
-      "coins": [],
-      "sentiment": "bearish",
-      "is_regulation": false,
-      "agency": null
-    },
-    {
-      "title": "Blockaid Estimates Dory Exploit on Arbitrum at $2.31 Million",
-      "link": "https://thedefiant.io/news/hacks/blockaid-estimates-dory-exploit-on-arbitrum-at-2-31-million",
-      "published_at": "2026-12-06T12:07:12+00:00",
-      "source": "thedefiant.io",
-      "score": 1,
-      "ntitle": "blockaid estimates dory exploit arbitrum 2 31 million",
-      "coins": [
-        "ARB"
-      ],
-      "sentiment": "bearish",
-      "is_regulation": false,
-      "agency": null
-    },
-    {
-      "title": "Bitcoin could crash another 55% to $20K by Q3 2027, CoinEx founder warns",
-      "link": "https://crypto.news/bitcoin-price-prediction-20k-30k-2027-coinex-founder/",
-      "published_at": "2026-12-06T11:30:00+00:00",
-      "source": "crypto.news",
-      "score": 1,
-      "ntitle": "bitcoin could crash another 55 20k q3 2027 coinex founder warns",
-      "coins": [
-        "BTC"
-      ],
-      "sentiment": "bearish",
-      "is_regulation": false,
-      "agency": null
-    },
-    {
-      "title": "House Homeland Security panel to grill witnesses on frontier AI and encryption risks",
-      "link": "https://cryptobriefing.com/house-hearing-frontier-ai-encryption-risks/",
-      "published_at": "2026-12-06T11:36:30+00:00",
-      "source": "cryptobriefing.com",
-      "score": 2,
-      "ntitle": "house homeland security panel grill witnesses frontier ai encryption risks",
+      "ntitle": "bitgo ceo says he found no evidence us government cryptography briefing",
       "coins": [],
       "sentiment": "bearish",
       "is_regulation": false,
@@ -174,12 +160,12 @@
       "agency": null
     },
     {
-      "title": "OpenAI and Anthropic Confirm Secret Encryption Flaws. Bitcoin at Risk?",
-      "link": "https://beincrypto.com/openai-anthropic-encryption-flaws-bitcoin-exposed/",
-      "published_at": "2026-12-06T10:52:44+00:00",
+      "title": "Bitcoin Fear Sinks Below FTX Crash Levels: Is the Bottom In?",
+      "link": "https://beincrypto.com/bitcoin-fear-index-below-ftx-crash/",
+      "published_at": "2026-12-06T18:39:04+00:00",
       "source": "beincrypto.com",
       "score": 1,
-      "ntitle": "openai anthropic confirm secret encryption flaws bitcoin risk",
+      "ntitle": "bitcoin fear sinks below ftx crash levels bottom",
       "coins": [
         "BTC"
       ],
@@ -188,28 +174,299 @@
       "agency": null
     },
     {
-      "title": "Bitcoin Whale Alert: $152.5 Million Leaves BitGo After 28% Drop",
-      "link": "https://bitcoinist.com/bitcoin-whale-bitgo-152-million/",
-      "published_at": "2026-12-06T09:30:42+00:00",
+      "title": "Hut 8 Bitcoin Wallets Show $214 Million in Transfers Over Two Days",
+      "link": "https://bitcoinist.com/hut-8-bitcoin-transfers/",
+      "published_at": "2026-12-06T18:09:17+00:00",
       "source": "bitcoinist.com",
-      "score": 3,
-      "ntitle": "bitcoin whale alert 152 5 million leaves bitgo after 28 drop",
+      "score": 1,
+      "ntitle": "hut 8 bitcoin wallets show 214 million transfers over two days",
       "coins": [
         "BTC"
       ],
-      "sentiment": "bearish",
+      "sentiment": "neutral",
       "is_regulation": false,
       "agency": null
     },
     {
-      "title": "Anthropic, OpenAI Say AI-Found Encryption Flaws Pose No Immediate Threat",
-      "link": "https://bitcoinmagazine.com/news/anthropic-openai-encryption-no-threat",
-      "published_at": "2026-12-05T19:48:22+00:00",
+      "title": "‘Rich Dad Poor Dad’ Author Robert Kiyosaki Dumps Bitcoin Over AI Fears",
+      "link": "https://bitcoinmagazine.com/news/robert-kiyosaki-out-of-crypto-ai",
+      "published_at": "2026-12-06T18:00:00+00:00",
       "source": "bitcoinmagazine.com",
       "score": 1,
-      "ntitle": "anthropic openai say ai found encryption flaws pose no immediate threat",
+      "ntitle": "rich dad poor dad author robert kiyosaki dumps bitcoin over ai fears",
+      "coins": [
+        "BTC"
+      ],
+      "sentiment": "bearish",
+      "is_regulation": false,
+      "agency": null
+    },
+    {
+      "title": "Ethereum Foundation Issues Security Warning on BN254 Curve",
+      "link": "https://blockchain.news/news/ethereum-foundation-bn254-security-warning",
+      "published_at": "2026-12-06T15:52:41+00:00",
+      "source": "blockchain.news",
+      "score": 1,
+      "ntitle": "ethereum foundation issues security warning bn254 curve",
+      "coins": [
+        "ETH"
+      ],
+      "sentiment": "bearish",
+      "is_regulation": false,
+      "agency": null
+    },
+    {
+      "title": "XRP Price Rebounds to $0.76, but Momentum Gauge Signals Extreme Weakness",
+      "link": "https://blockonomi.com/xrp-price-rebounds-to-0-76-but-momentum-gauge-signals-extreme-weakness/",
+      "published_at": "2026-12-06T14:34:26+00:00",
+      "source": "blockonomi.com",
+      "score": 8,
+      "ntitle": "xrp price rebounds 0 76 but momentum gauge signals extreme weakness",
+      "coins": [
+        "XRP"
+      ],
+      "sentiment": "bearish",
+      "is_regulation": false,
+      "agency": null
+    },
+    {
+      "title": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks",
+      "link": "https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html",
+      "published_at": "2026-12-06T10:24:14+00:00",
+      "source": "cnbc.com",
+      "score": 2,
+      "ntitle": "openai anthropic say they speeding up efforts prevent cryptography attacks",
+      "coins": [],
+      "sentiment": "neutral",
+      "is_regulation": false,
+      "agency": null
+    },
+    {
+      "title": "Unpacking the way AI threats to cryptography were disclosed: State of Crypto",
+      "link": "https://www.coindesk.com/policy/2026/12/06/unpacking-the-way-ai-threats-to-cryptography-were-disclosed-state-of-crypto",
+      "published_at": "2026-12-06T19:30:00+00:00",
+      "source": "coindesk.com",
+      "score": 1,
+      "ntitle": "unpacking way ai threats cryptography were disclosed state crypto",
       "coins": [],
       "sentiment": "bearish",
+      "is_regulation": false,
+      "agency": null
+    },
+    {
+      "title": "GOLD Price Outlook Ahead of Key US Macro Crypto Events",
+      "link": "https://coingape.com/markets/gold-price-outlook-ahead-of-key-us-macro-crypto-events/",
+      "published_at": "2026-12-06T18:50:02+00:00",
+      "source": "coingape.com",
+      "score": 1,
+      "ntitle": "gold price outlook ahead key us macro crypto events",
+      "coins": [],
+      "sentiment": "bullish",
+      "is_regulation": false,
+      "agency": null
+    },
+    {
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published_at": "2026-12-06T14:20:00+00:00",
+      "source": "cointelegraph.com",
+      "score": 4,
+      "ntitle": "here s what happened crypto today",
+      "coins": [],
+      "sentiment": "neutral",
+      "is_regulation": false,
+      "agency": null
+    },
+    {
+      "title": "The CLARITY Act’s quantum plan leaves crypto firms to set their own pace",
+      "link": "https://crypto.news/the-clarity-acts-quantum-plan-leaves-crypto-firms-to-set-their-own-pace/",
+      "published_at": "2026-12-06T15:50:20+00:00",
+      "source": "crypto.news",
+      "score": 1,
+      "ntitle": "clarity act s quantum plan leaves crypto firms set their own pace",
+      "coins": [],
+      "sentiment": "neutral",
+      "is_regulation": true,
+      "agency": "Congress"
+    },
+    {
+      "title": "Michael Saylor outlines Bitcoin’s quantum security strategy as price slides below $42,000",
+      "link": "https://cryptobriefing.com/saylor-bitcoin-quantum-security-strategy/",
+      "published_at": "2026-12-06T19:43:39+00:00",
+      "source": "cryptobriefing.com",
+      "score": 2,
+      "ntitle": "michael saylor outlines bitcoin s quantum security strategy price slides below 42 000",
+      "coins": [
+        "BTC"
+      ],
+      "sentiment": "bearish",
+      "is_regulation": false,
+      "agency": null
+    },
+    {
+      "title": "Nexo Responds to Quantum Fears With New Bitcoin ‘Bunker Mode’",
+      "link": "https://cryptopotato.com/nexo-responds-to-quantum-fears-with-new-bitcoin-bunker-mode/",
+      "published_at": "2026-12-06T18:27:55+00:00",
+      "source": "cryptopotato.com",
+      "score": 5,
+      "ntitle": "nexo responds quantum fears new bitcoin bunker mode",
+      "coins": [
+        "BTC"
+      ],
+      "sentiment": "neutral",
+      "is_regulation": false,
+      "agency": null
+    },
+    {
+      "title": "Rocket Pool’s staked Ether hit a 7% discount as Aave liquidators ran short of exits",
+      "link": "https://cryptoslate.com/rocket-pools-staked-ether-hit-a-7-discount-as-aave-liquidators-ran-short-of-exits/",
+      "published_at": "2026-12-06T19:10:17+00:00",
+      "source": "cryptoslate.com",
+      "score": -1,
+      "ntitle": "rocket pool s staked ether hit 7 discount aave liquidators ran short exits",
+      "coins": [
+        "AAVE",
+        "ETH"
+      ],
+      "sentiment": "bearish",
+      "is_regulation": false,
+      "agency": null
+    },
+    {
+      "title": "This a16z-Backed Project Says It Can Shield Bitcoin From Quantum Attacks Today—With a Laptop",
+      "link": "https://decrypt.co/384650/a16z-espresso-shield-bitcoin-quantum-attacks",
+      "published_at": "2026-12-06T16:01:03+00:00",
+      "source": "decrypt.co",
+      "score": 4,
+      "ntitle": "this a16z backed project says it can shield bitcoin quantum attacks today laptop",
+      "coins": [
+        "BTC"
+      ],
+      "sentiment": "bullish",
+      "is_regulation": false,
+      "agency": null
+    },
+    {
+      "title": "XRP Climbs 10% In a Green Day",
+      "link": "https://www.investing.com/news/cryptocurrency-news/xrp-climbs-10-in-a-green-day-5069669",
+      "published_at": "2026-12-06T15:28:06+00:00",
+      "source": "investing.com",
+      "score": 5,
+      "ntitle": "xrp climbs 10 green day",
+      "coins": [
+        "XRP"
+      ],
+      "sentiment": "neutral",
+      "is_regulation": false,
+      "agency": null
+    },
+    {
+      "title": "Saylor Signals Another Bitcoin Buy and Clarifies Coin Freeze Stance",
+      "link": "https://news.bitcoin.com/crypto-news/saylor-signals-another-bitcoin-buy-and-clarifies-coin-freeze-stance/",
+      "published_at": "2026-12-06T19:00:08+00:00",
+      "source": "news.bitcoin.com",
+      "score": 3,
+      "ntitle": "saylor signals another bitcoin buy clarifies coin freeze stance",
+      "coins": [
+        "BTC"
+      ],
+      "sentiment": "bearish",
+      "is_regulation": false,
+      "agency": null
+    },
+    {
+      "title": "Will XRP Recover? $20.5 Million Debt Cut Eases Liquidation Risk",
+      "link": "https://www.newsbtc.com/altcoin-news/will-xrp-recover-maple-loans/",
+      "published_at": "2026-12-06T18:17:18+00:00",
+      "source": "newsbtc.com",
+      "score": 6,
+      "ntitle": "will xrp recover 20 5 million debt cut eases liquidation risk",
+      "coins": [
+        "XRP"
+      ],
+      "sentiment": "bearish",
+      "is_regulation": false,
+      "agency": null
+    },
+    {
+      "title": "Ledger CTO Challenges Ethereum’s BN254 Security Warning",
+      "link": "https://thedefiant.io/news/security/ledger-cto-challenges-ethereum-s-bn254-security-warning",
+      "published_at": "2026-12-06T18:18:34+00:00",
+      "source": "thedefiant.io",
+      "score": 1,
+      "ntitle": "ledger cto challenges ethereum s bn254 security warning",
+      "coins": [
+        "ETH"
+      ],
+      "sentiment": "bearish",
+      "is_regulation": false,
+      "agency": null
+    },
+    {
+      "title": "Top Ethereum Researcher Urges Tornado Cash Users to Withdraw Funds",
+      "link": "https://u.today/top-ethereum-researcher-urges-tornado-cash-users-to-withdraw-funds",
+      "published_at": "2026-12-06T18:17:56+00:00",
+      "source": "u.today",
+      "score": 1,
+      "ntitle": "top ethereum researcher urges tornado cash users withdraw funds",
+      "coins": [
+        "ETH"
+      ],
+      "sentiment": "bearish",
+      "is_regulation": false,
+      "agency": null
+    },
+    {
+      "title": "Bitcoin’s 2027 outlook — Here’s why institutions will be key to BTC’s long-term goals",
+      "link": "https://ambcrypto.com/bitcoins-2027-outlook-heres-why-institutions-will-be-key-to-btcs-long-term-goals/",
+      "published_at": "2026-12-05T23:00:39+00:00",
+      "source": "ambcrypto.com",
+      "score": 4,
+      "ntitle": "bitcoin s 2027 outlook here s why institutions will be key btc s long term goals",
+      "coins": [
+        "BTC"
+      ],
+      "sentiment": "neutral",
+      "is_regulation": false,
+      "agency": null
+    },
+    {
+      "title": "Why the Ethereum Foundation Wants $490 Million Out of Tornado Cash",
+      "link": "https://beincrypto.com/why-ethereum-foundation-tornado-cash-withdraw/",
+      "published_at": "2026-12-06T17:53:10+00:00",
+      "source": "beincrypto.com",
+      "score": 1,
+      "ntitle": "why ethereum foundation wants 490 million out tornado cash",
+      "coins": [
+        "ETH"
+      ],
+      "sentiment": "neutral",
+      "is_regulation": false,
+      "agency": null
+    },
+    {
+      "title": "Crypto Liquidations Top $5 Billion Across Four Exchanges",
+      "link": "https://bitcoinist.com/crypto-liquidations-market-crash/",
+      "published_at": "2026-12-06T11:52:46+00:00",
+      "source": "bitcoinist.com",
+      "score": 1,
+      "ntitle": "crypto liquidations top 5 billion across four exchanges",
+      "coins": [],
+      "sentiment": "neutral",
+      "is_regulation": false,
+      "agency": null
+    },
+    {
+      "title": "Bitcoin Price Rebounds Above $47,000 a Day After Flirting With $40,000",
+      "link": "https://bitcoinmagazine.com/markets/bitcoin-price-rebounds-46000",
+      "published_at": "2026-12-06T16:09:43+00:00",
+      "source": "bitcoinmagazine.com",
+      "score": 1,
+      "ntitle": "bitcoin price rebounds above 47 000 day after flirting 40 000",
+      "coins": [
+        "BTC"
+      ],
+      "sentiment": "neutral",
       "is_regulation": false,
       "agency": null
     },
@@ -238,24 +495,12 @@
       "agency": null
     },
     {
-      "title": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks",
-      "link": "https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html",
-      "published_at": "2026-12-06T10:24:14+00:00",
-      "source": "cnbc.com",
-      "score": 2,
-      "ntitle": "openai anthropic say they speeding up efforts prevent cryptography attacks",
-      "coins": [],
-      "sentiment": "neutral",
-      "is_regulation": false,
-      "agency": null
-    },
-    {
-      "title": "Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat",
-      "link": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
-      "published_at": "2026-12-05T17:56:00+00:00",
+      "title": "Peak fear: Bitcoin VIX surged way past its peak during the FTX collapse",
+      "link": "https://www.coindesk.com/markets/2026/12/06/peak-fear-bitcoin-vix-surged-way-past-its-peak-during-the-ftx-collapse-this-week",
+      "published_at": "2026-12-06T16:31:23+00:00",
       "source": "coindesk.com",
       "score": 1,
-      "ntitle": "bitcoin rebounds 44 600 openai anthropic downplay encryption threat",
+      "ntitle": "peak fear bitcoin vix surged way past peak during ftx collapse",
       "coins": [
         "BTC"
       ],
@@ -264,291 +509,41 @@
       "agency": null
     },
     {
-      "title": "OKX and Binance Pledge $10M Each to Accelerate Crypto’s Post-Quantum Transition",
-      "link": "https://coingape.com/okx-and-binance-pledge-10m-each-to-accelerate-cryptos-post-quantum-security-transition/",
-      "published_at": "2026-12-05T12:37:52+00:00",
+      "title": "Bitcoin Price Prediction Ahead of the December 8–9 FOMC Meeting",
+      "link": "https://coingape.com/markets/bitcoin-price-prediction-ahead-of-the-december-8-9-fomc-meeting/",
+      "published_at": "2026-12-06T16:40:57+00:00",
       "source": "coingape.com",
-      "score": 1,
-      "ntitle": "okx binance pledge 10m each accelerate crypto s post quantum transition",
-      "coins": [
-        "BNB"
-      ],
-      "sentiment": "bearish",
-      "is_regulation": false,
-      "agency": null
-    },
-    {
-      "title": "Meta has cut 1.5M teen accounts following Australia social media ban: Reuters",
-      "link": "https://cointelegraph.com/news/meta-has-cut-15m-teen-accounts-following-australia-social-media-ban-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published_at": "2026-12-06T10:40:00+00:00",
-      "source": "cointelegraph.com",
-      "score": 3,
-      "ntitle": "meta has cut 1 5m teen accounts following australia social media ban reuters",
-      "coins": [],
-      "sentiment": "bearish",
-      "is_regulation": false,
-      "agency": null
-    },
-    {
-      "title": "Tether’s equity may have fallen to $2–3B but no evidence of Bitcoin sales, Galaxy research chief says",
-      "link": "https://crypto.news/tether-equity-decline-bitcoin-liquidation-galaxy/",
-      "published_at": "2026-12-06T11:05:00+00:00",
-      "source": "crypto.news",
-      "score": 2,
-      "ntitle": "tether s equity may have fallen 2 3b but no evidence bitcoin sales galaxy research chief says",
+      "score": 6,
+      "ntitle": "bitcoin price prediction ahead december 8 9 fomc meeting",
       "coins": [
         "BTC"
       ],
-      "sentiment": "bearish",
-      "is_regulation": false,
-      "agency": null
-    },
-    {
-      "title": "Samsung agrees to pay about 15% more for DDR5 substrates as memory squeeze deepens",
-      "link": "https://cryptobriefing.com/samsung-ddr5-substrate-prices-15-percent/",
-      "published_at": "2026-12-06T11:22:00+00:00",
-      "source": "cryptobriefing.com",
-      "score": 2,
-      "ntitle": "samsung agrees pay about 15 more ddr5 substrates memory squeeze deepens",
-      "coins": [],
-      "sentiment": "bearish",
-      "is_regulation": false,
-      "agency": null
-    },
-    {
-      "title": "Buy at $0.65, Sell at $18: Dream Ripple (XRP) Trade or Real Possibility?",
-      "link": "https://cryptopotato.com/buy-at-0-65-sell-at-18-dream-ripple-xrp-trade-or-real-possibility/",
-      "published_at": "2026-12-06T11:15:41+00:00",
-      "source": "cryptopotato.com",
-      "score": 8,
-      "ntitle": "buy 0 65 sell 18 dream ripple xrp trade or real possibility",
-      "coins": [
-        "XRP"
-      ],
-      "sentiment": "neutral",
-      "is_regulation": false,
-      "agency": null
-    },
-    {
-      "title": "OpenAI and Anthropic report cryptographic weaknesses. Did the NSA know first?",
-      "link": "https://cryptoslate.com/openai-and-anthropic-report-cryptographic-weaknesses-did-the-nsa-know-first/",
-      "published_at": "2026-12-06T09:40:43+00:00",
-      "source": "cryptoslate.com",
-      "score": 1,
-      "ntitle": "openai anthropic report cryptographic weaknesses did nsa know first",
-      "coins": [],
-      "sentiment": "neutral",
-      "is_regulation": false,
-      "agency": null
-    },
-    {
-      "title": "Ripple CEO Says 2028 'No Longer Soon Enough' for Quantum-Safe XRP",
-      "link": "https://decrypt.co/384641/ripple-ceo-2028-no-longer-soon-enough-quantum-safe-xrp",
-      "published_at": "2026-12-05T17:01:02+00:00",
-      "source": "decrypt.co",
-      "score": 8,
-      "ntitle": "ripple ceo says 2028 no longer soon enough quantum safe xrp",
-      "coins": [
-        "XRP"
-      ],
-      "sentiment": "neutral",
-      "is_regulation": false,
-      "agency": null
-    },
-    {
-      "title": "Bitcoin hovers above $44k as security overhaul and mounting losses grip market",
-      "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-hovers-near-44k-as-security-overhaul-and-mounting-losses-grip-market-5069451",
-      "published_at": "2026-12-06T10:26:53+00:00",
-      "source": "investing.com",
-      "score": 1,
-      "ntitle": "bitcoin hovers above 44k security overhaul mounting losses grip market",
-      "coins": [
-        "BTC"
-      ],
-      "sentiment": "bearish",
-      "is_regulation": false,
-      "agency": null
-    },
-    {
-      "title": "John Deaton Says Bitcoin ETF Buyers Can Sue Over Crypto FUD",
-      "link": "https://news.bitcoin.com/regulation-and-legal/john-deaton-says-bitcoin-etf-buyers-can-sue-over-crypto-fud/",
-      "published_at": "2026-12-06T09:30:27+00:00",
-      "source": "news.bitcoin.com",
-      "score": 3,
-      "ntitle": "john deaton says bitcoin etf buyers can sue over crypto fud",
-      "coins": [
-        "BTC"
-      ],
-      "sentiment": "neutral",
-      "is_regulation": false,
-      "agency": null
-    },
-    {
-      "title": "Bitcoin Miner Wallets Holding $471 Million Wake After Nearly 17 Years",
-      "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-miner-wallets-10800-btc/",
-      "published_at": "2026-12-06T09:35:09+00:00",
-      "source": "newsbtc.com",
-      "score": 1,
-      "ntitle": "bitcoin miner wallets holding 471 million wake after nearly 17 years",
-      "coins": [
-        "BTC"
-      ],
-      "sentiment": "neutral",
-      "is_regulation": false,
-      "agency": null
-    },
-    {
-      "title": "Bittensor’s Post-Quantum Wallets Are Live Ahead of Chain Upgrade",
-      "link": "https://thedefiant.io/news/blockchains/bittensor-s-post-quantum-wallets-are-live-ahead-of-chain-upgrade",
-      "published_at": "2026-12-06T10:16:06+00:00",
-      "source": "thedefiant.io",
-      "score": 3,
-      "ntitle": "bittensor s post quantum wallets live ahead chain upgrade",
-      "coins": [],
       "sentiment": "bullish",
       "is_regulation": false,
       "agency": null
     },
     {
-      "title": "XRP's Return to $1 Could Take Months as Price Breaks Below Bollinger Bands at $0.76",
-      "link": "https://u.today/xrps-return-to-1-could-take-months-as-price-breaks-below-bollinger-bands-at-076",
-      "published_at": "2026-12-06T11:22:35+00:00",
-      "source": "u.today",
+      "title": "Payward wins conditional OCC approval for US national trust bank",
+      "link": "https://cointelegraph.com/news/payward-wins-conditional-occ-approval-for-us-national-trust-bank?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published_at": "2026-12-06T14:08:00+00:00",
+      "source": "cointelegraph.com",
       "score": 7,
-      "ntitle": "xrp s return 1 could take months price breaks below bollinger bands 0 76",
-      "coins": [
-        "XRP"
-      ],
-      "sentiment": "bearish",
-      "is_regulation": false,
-      "agency": null
-    },
-    {
-      "title": "Bitcoin’s 2027 outlook — Here’s why institutions will be key to BTC’s long-term goals",
-      "link": "https://ambcrypto.com/bitcoins-2027-outlook-heres-why-institutions-will-be-key-to-btcs-long-term-goals/",
-      "published_at": "2026-12-05T23:00:39+00:00",
-      "source": "ambcrypto.com",
-      "score": 4,
-      "ntitle": "bitcoin s 2027 outlook here s why institutions will be key btc s long term goals",
-      "coins": [
-        "BTC"
-      ],
-      "sentiment": "neutral",
-      "is_regulation": false,
-      "agency": null
-    },
-    {
-      "title": "Robert Kiyosaki Cites a Bitcoin Purchase Price Market Data Does Not Support",
-      "link": "https://beincrypto.com/kiyosaki-bitcoin-purchase-price-market-data/",
-      "published_at": "2026-12-06T06:01:29+00:00",
-      "source": "beincrypto.com",
-      "score": 1,
-      "ntitle": "robert kiyosaki cites bitcoin purchase price market data does not support",
-      "coins": [
-        "BTC"
-      ],
-      "sentiment": "neutral",
-      "is_regulation": false,
-      "agency": null
-    },
-    {
-      "title": "Strategy’s Bitcoin Loss Hits $27.5 Billion, MSTR Closes Below $65",
-      "link": "https://bitcoinist.com/strategy-bitcoin-loss-mstr-stock/",
-      "published_at": "2026-12-06T06:39:35+00:00",
-      "source": "bitcoinist.com",
-      "score": 1,
-      "ntitle": "strategy s bitcoin loss hits 27 5 billion mstr closes below 65",
-      "coins": [
-        "BTC"
-      ],
-      "sentiment": "bearish",
-      "is_regulation": false,
-      "agency": null
-    },
-    {
-      "title": "SpaceX (SPCX) Stock Price Prediction: $132.58 tests a neutral pivot while Bernstein sees 93% upside on FCC-backed data-center plans",
-      "link": "https://blockchain.news/news/20261206-price-prediction-spcx-13258-tests-a-neutral-pivot-while",
-      "published_at": "2026-12-06T07:33:32+00:00",
-      "source": "blockchain.news",
-      "score": 3,
-      "ntitle": "spacex spcx stock price prediction 132 58 tests neutral pivot while bernstein sees 93 upside fcc backed data center plans",
-      "coins": [],
-      "sentiment": "bullish",
-      "is_regulation": false,
-      "agency": null
-    },
-    {
-      "title": "Elon Musk Backs Bitcoin as ‘Extremely Safe’ Amid Quantum Computing Fears",
-      "link": "https://blockonomi.com/elon-musk-backs-bitcoin-as-extremely-safe-amid-quantum-computing-fears/",
-      "published_at": "2026-12-06T10:29:35+00:00",
-      "source": "blockonomi.com",
-      "score": 1,
-      "ntitle": "elon musk backs bitcoin extremely safe amid quantum computing fears",
-      "coins": [
-        "BTC"
-      ],
-      "sentiment": "bearish",
-      "is_regulation": false,
-      "agency": null
-    },
-    {
-      "title": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears",
-      "link": "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html",
-      "published_at": "2026-12-05T15:23:35+00:00",
-      "source": "cnbc.com",
-      "score": 1,
-      "ntitle": "bitcoin trades below 41 000 cut half one month ai encryption fears",
-      "coins": [
-        "BTC"
-      ],
-      "sentiment": "bearish",
-      "is_regulation": false,
-      "agency": null
-    },
-    {
-      "title": "Iran restricts bank withdrawals at 8 crypto exchanges as rial weakens against dollar",
-      "link": "https://www.coindesk.com/business/2026/12/05/iran-restricts-bank-withdrawals-at-8-crypto-exchanges-as-rial-weakens-against-dollar",
-      "published_at": "2026-12-05T16:10:48+00:00",
-      "source": "coindesk.com",
-      "score": 4,
-      "ntitle": "iran restricts bank withdrawals 8 crypto exchanges rial weakens against dollar",
+      "ntitle": "payward wins conditional occ approval us national trust bank",
       "coins": [],
       "sentiment": "neutral",
-      "is_regulation": false,
-      "agency": null
+      "is_regulation": true,
+      "agency": "Regulatory"
     },
     {
-      "title": "OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat",
-      "link": "https://cointelegraph.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published_at": "2026-12-06T07:40:00+00:00",
-      "source": "cointelegraph.com",
-      "score": 1,
-      "ntitle": "openai anthropic say cryptography has weaknesses but faces no immediate threat",
-      "coins": [],
-      "sentiment": "neutral",
-      "is_regulation": false,
-      "agency": null
-    },
-    {
-      "title": "Robert Kiyosaki reveals why he sold all his crypto and why he would buy again",
-      "link": "https://crypto.news/robert-kiyosaki-crypto-comeback-bitwise-ceo-bitcoin/",
-      "published_at": "2026-12-06T10:30:00+00:00",
+      "title": "Ethereum Foundation declares BN254 insecure, urges Tornado Cash withdrawals",
+      "link": "https://crypto.news/ethereum-foundation-bn254-security-warning-tornado/",
+      "published_at": "2026-12-06T14:40:14+00:00",
       "source": "crypto.news",
       "score": 1,
-      "ntitle": "robert kiyosaki reveals why he sold all his crypto why he would buy again",
-      "coins": [],
-      "sentiment": "neutral",
-      "is_regulation": false,
-      "agency": null
-    },
-    {
-      "title": "Stanford researchers find a way to pass knowledge between rival AI models",
-      "link": "https://cryptobriefing.com/stanford-platos-key-language-model-signal-transfer/",
-      "published_at": "2026-12-06T11:15:14+00:00",
-      "source": "cryptobriefing.com",
-      "score": 3,
-      "ntitle": "stanford researchers find way pass knowledge between rival ai models",
-      "coins": [],
+      "ntitle": "ethereum foundation declares bn254 insecure urges tornado cash withdrawals",
+      "coins": [
+        "ETH"
+      ],
       "sentiment": "neutral",
       "is_regulation": false,
       "agency": null
@@ -582,16 +577,16 @@
       "agency": null
     },
     {
-      "title": "Satoshi Wallet Moves 50 BTC From 2009: Is It Really Him?",
-      "link": "https://beincrypto.com/satoshi-wallet-50-btc-transfer-2009/",
-      "published_at": "2026-12-05T11:44:38+00:00",
+      "title": "XRP Could Face Another Major Crash Because of Institutional Debt",
+      "link": "https://beincrypto.com/xrp-price-crash-risk-institutional-debt/",
+      "published_at": "2026-12-05T15:51:31+00:00",
       "source": "beincrypto.com",
-      "score": 1,
-      "ntitle": "satoshi wallet moves 50 btc 2009 it really him",
+      "score": 8,
+      "ntitle": "xrp could face another major crash because institutional debt",
       "coins": [
-        "BTC"
+        "XRP"
       ],
-      "sentiment": "neutral",
+      "sentiment": "bearish",
       "is_regulation": false,
       "agency": null
     },
@@ -610,26 +605,24 @@
       "agency": null
     },
     {
-      "title": "Twenty One Capital (XXI) Passes Metaplanet as Second-Largest Public Bitcoin Holder",
-      "link": "https://bitcoinmagazine.com/news/twenty-one-capital-xxi-second-bitcoin",
-      "published_at": "2026-12-05T02:30:00+00:00",
+      "title": "Anthropic, OpenAI Say AI-Found Encryption Flaws Pose No Immediate Threat",
+      "link": "https://bitcoinmagazine.com/news/anthropic-openai-encryption-no-threat",
+      "published_at": "2026-12-05T19:48:22+00:00",
       "source": "bitcoinmagazine.com",
-      "score": 2,
-      "ntitle": "twenty one capital xxi passes metaplanet second largest public bitcoin holder",
-      "coins": [
-        "BTC"
-      ],
-      "sentiment": "neutral",
+      "score": 1,
+      "ntitle": "anthropic openai say ai found encryption flaws pose no immediate threat",
+      "coins": [],
+      "sentiment": "bearish",
       "is_regulation": false,
       "agency": null
     },
     {
-      "title": "Gold Spot (XAU) Price Prediction: Gold holds $3,789 after a 3.94% daily jump, but $3,856.80 is the next test",
-      "link": "https://blockchain.news/news/20261205-price-prediction-xau-gold-holds-3789-after-a-394",
-      "published_at": "2026-12-05T07:42:21+00:00",
+      "title": "OpenAI and Anthropic Urge Faster Adoption of Post-Quantum Cryptography",
+      "link": "https://blockchain.news/news/openai-anthropic-post-quantum-cryptography",
+      "published_at": "2026-12-05T17:53:15+00:00",
       "source": "blockchain.news",
-      "score": 2,
-      "ntitle": "gold spot xau price prediction gold holds 3 789 after 3 94 daily jump but 3 856 80 next test",
+      "score": 1,
+      "ntitle": "openai anthropic urge faster adoption post quantum cryptography",
       "coins": [],
       "sentiment": "bullish",
       "is_regulation": false,
@@ -648,14 +641,14 @@
       "agency": null
     },
     {
-      "title": "TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech",
-      "link": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html",
-      "published_at": "2026-12-04T22:03:36+00:00",
+      "title": "I told my cousin he had 'over $250' in unclaimed funds—it was nearly $30,000. Now my passion is reuniting people with their missing money",
+      "link": "https://www.cnbc.com/2026/12/05/unclaimed-money-state-databases.html",
+      "published_at": "2026-12-05T15:00:01+00:00",
       "source": "cnbc.com",
-      "score": 1,
-      "ntitle": "tsmc adds 100 billion arizona chipmaking buildout ahead trump speech",
+      "score": 3,
+      "ntitle": "i told my cousin he had over 250 unclaimed funds it was nearly 30 000 now my passion reuniting people their missing money",
       "coins": [],
-      "sentiment": "bearish",
+      "sentiment": "neutral",
       "is_regulation": false,
       "agency": null
     },
@@ -672,28 +665,30 @@
       "agency": null
     },
     {
-      "title": "Lottura unveils blockchain-based transparent global lottery powered by crypto",
-      "link": "https://www.coindesk.com/business/2026/12/05/lottura-unveils-blockchain-based-transparent-global-lottery-powered-by-crypto",
-      "published_at": "2026-12-05T09:00:00+00:00",
+      "title": "Bitcoin rebounds as OpenAI, Anthropic downplay encryption threat",
+      "link": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
+      "published_at": "2026-12-05T17:56:00+00:00",
       "source": "coindesk.com",
       "score": 1,
-      "ntitle": "lottura unveils blockchain based transparent global lottery powered crypto",
-      "coins": [],
-      "sentiment": "neutral",
+      "ntitle": "bitcoin rebounds openai anthropic downplay encryption threat",
+      "coins": [
+        "BTC"
+      ],
+      "sentiment": "bearish",
       "is_regulation": false,
       "agency": null
     },
     {
-      "title": "Bitget Sets Up Dedicated Research Team to Prepare Bitcoin for Quantum Threats",
-      "link": "https://coingape.com/bitget-sets-up-dedicated-research-team-to-prepare-bitcoin-for-quantum-threats/",
-      "published_at": "2026-12-05T08:16:19+00:00",
+      "title": "OKX and Binance Pledge $10M Each to Accelerate Crypto’s Post-Quantum Transition",
+      "link": "https://coingape.com/okx-and-binance-pledge-10m-each-to-accelerate-cryptos-post-quantum-security-transition/",
+      "published_at": "2026-12-05T12:37:52+00:00",
       "source": "coingape.com",
       "score": 1,
-      "ntitle": "bitget sets up dedicated research team prepare bitcoin quantum threats",
+      "ntitle": "okx binance pledge 10m each accelerate crypto s post quantum transition",
       "coins": [
-        "BTC"
+        "BNB"
       ],
-      "sentiment": "neutral",
+      "sentiment": "bearish",
       "is_regulation": false,
       "agency": null
     },
@@ -710,14 +705,16 @@
       "agency": null
     },
     {
-      "title": "Bronx man charged with $6M crypto theft in Coinbase impersonation fraud",
-      "link": "https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published_at": "2026-12-05T10:23:00+00:00",
+      "title": "Binance announces post-quantum upgrade for blockchain security",
+      "link": "https://cointelegraph.com/news/binance-announces-post-quantum-upgrade-for-blockchain-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published_at": "2026-12-05T14:23:00+00:00",
       "source": "cointelegraph.com",
-      "score": 1,
-      "ntitle": "bronx man charged 6m crypto theft coinbase impersonation fraud",
-      "coins": [],
-      "sentiment": "bearish",
+      "score": 3,
+      "ntitle": "binance announces post quantum upgrade blockchain security",
+      "coins": [
+        "BNB"
+      ],
+      "sentiment": "bullish",
       "is_regulation": false,
       "agency": null
     },
@@ -736,16 +733,16 @@
       "agency": null
     },
     {
-      "title": "Ripple (XRP) Nosedives to a 2-Year Low: Where is the Real Bottom?",
-      "link": "https://cryptopotato.com/ripple-xrp-nosedives-to-a-2-year-low-where-is-the-real-bottom/",
-      "published_at": "2026-12-05T11:25:54+00:00",
+      "title": "Robert Kiyosaki Says the ‘Greatest Crash in History’ Has Begun as Bitcoin Plunges",
+      "link": "https://cryptopotato.com/robert-kiyosaki-says-the-greatest-crash-in-history-has-begun-as-bitcoin-plunges/",
+      "published_at": "2026-12-05T20:15:16+00:00",
       "source": "cryptopotato.com",
-      "score": 8,
-      "ntitle": "ripple xrp nosedives 2 year low where real bottom",
+      "score": 2,
+      "ntitle": "robert kiyosaki says greatest crash history has begun bitcoin plunges",
       "coins": [
-        "XRP"
+        "BTC"
       ],
-      "sentiment": "neutral",
+      "sentiment": "bearish",
       "is_regulation": false,
       "agency": null
     },
@@ -774,16 +771,16 @@
       "agency": null
     },
     {
-      "title": "Trump Media Could Get Rekt as Bitcoin Breaches Estimated Loan Liquidation Levels",
-      "link": "https://decrypt.co/384617/trump-media-could-get-rekt-bitcoin-breaches-estimated-loan-liquidation",
-      "published_at": "2026-12-04T22:06:02+00:00",
+      "title": "Ripple CEO Says 2028 'No Longer Soon Enough' for Quantum-Safe XRP",
+      "link": "https://decrypt.co/384641/ripple-ceo-2028-no-longer-soon-enough-quantum-safe-xrp",
+      "published_at": "2026-12-05T17:01:02+00:00",
       "source": "decrypt.co",
-      "score": 2,
-      "ntitle": "trump media could get rekt bitcoin breaches estimated loan liquidation levels",
+      "score": 8,
+      "ntitle": "ripple ceo says 2028 no longer soon enough quantum safe xrp",
       "coins": [
-        "BTC"
+        "XRP"
       ],
-      "sentiment": "bearish",
+      "sentiment": "neutral",
       "is_regulation": false,
       "agency": null
     },
@@ -867,29 +864,26 @@
       "agency": "SEC"
     },
     {
-      "title": "Arkham Doubts Satoshi Moved 50 BTC Mined in 2009",
-      "link": "https://thedefiant.io/news/blockchains/arkham-doubts-satoshi-moved-50-btc-mined-in-2009",
-      "published_at": "2026-12-05T11:29:35+00:00",
+      "title": "Cloudflare Moves Its Post-Quantum Target Up to 2027",
+      "link": "https://thedefiant.io/frontier/technology/cloudflare-moves-its-post-quantum-target-up-to-2027",
+      "published_at": "2026-12-05T20:01:26+00:00",
       "source": "thedefiant.io",
-      "score": 1,
-      "ntitle": "arkham doubts satoshi moved 50 btc mined 2009",
-      "coins": [
-        "BTC"
-      ],
-      "sentiment": "bearish",
+      "score": 3,
+      "ntitle": "cloudflare moves post quantum target up 2027",
+      "coins": [],
+      "sentiment": "neutral",
       "is_regulation": false,
       "agency": null
     },
     {
-      "title": "Dogecoin Cofounder Highlights Difference Between Current Bitcoin Crash and Past Ones",
-      "link": "https://u.today/dogecoin-cofounder-highlights-difference-between-current-bitcoin-crash-and-past-ones",
-      "published_at": "2026-12-05T11:30:00+00:00",
+      "title": "XRP Bulls Hit Hard With $64 Million Liquidations Amid AI and Quantum Computing Fears",
+      "link": "https://u.today/xrp-bulls-hit-hard-with-64-million-liquidations-amid-ai-and-quantum-computing-fears",
+      "published_at": "2026-12-05T18:30:38+00:00",
       "source": "u.today",
-      "score": 2,
-      "ntitle": "dogecoin cofounder highlights difference between current bitcoin crash past ones",
+      "score": 7,
+      "ntitle": "xrp bulls hit hard 64 million liquidations amid ai quantum computing fears",
       "coins": [
-        "BTC",
-        "DOGE"
+        "XRP"
       ],
       "sentiment": "bearish",
       "is_regulation": false,
@@ -932,14 +926,16 @@
       "agency": null
     },
     {
-      "title": "Is Nvidia the Next Enron? Stock Crashes After First Filing Miss in 20 Years",
-      "link": "https://beincrypto.com/nvidia-first-late-filing-since-2006/",
-      "published_at": "2026-12-05T11:32:36+00:00",
-      "source": "beincrypto.com",
-      "score": 1,
-      "ntitle": "nvidia next enron stock crashes after first filing miss 20 years",
-      "coins": [],
-      "sentiment": "bearish",
+      "title": "BNB Chain’s Quantum Resistance Plan Targets January 2027",
+      "link": "https://bitcoinist.com/bnb-chain-quantum-resistance/",
+      "published_at": "2026-12-04T09:12:51+00:00",
+      "source": "bitcoinist.com",
+      "score": 3,
+      "ntitle": "bnb chain s quantum resistance plan targets january 2027",
+      "coins": [
+        "BNB"
+      ],
+      "sentiment": "bullish",
       "is_regulation": false,
       "agency": null
     }
@@ -1160,132 +1156,62 @@
   ],
   "clusters": [
     {
-      "id": 6,
-      "title": "AI-Found Cryptography Weaknesses Not an 'Immediate Threat,' Say Anthropic and OpenAI",
-      "link": "https://decrypt.co/384652/ai-found-cryptography-weaknesses-not-an-immediate-threat-say-anthropic-and-openai",
-      "source": "decrypt.co",
-      "published_at": "2026-12-06T11:37:58+00:00",
-      "sentiment": "bearish",
-      "coins": [],
-      "sources": [
-        "decrypt.co",
-        "cnbc.com",
-        "bitcoinmagazine.com",
-        "cointelegraph.com"
-      ],
-      "count": 4,
-      "members": [
-        {
-          "title": "AI-Found Cryptography Weaknesses Not an 'Immediate Threat,' Say Anthropic and OpenAI",
-          "link": "https://decrypt.co/384652/ai-found-cryptography-weaknesses-not-an-immediate-threat-say-anthropic-and-openai",
-          "source": "decrypt.co",
-          "published_at": "2026-12-06T11:37:58+00:00"
-        },
-        {
-          "title": "Anthropic, OpenAI Say AI-Found Encryption Flaws Pose No Immediate Threat",
-          "link": "https://bitcoinmagazine.com/news/anthropic-openai-encryption-no-threat",
-          "source": "bitcoinmagazine.com",
-          "published_at": "2026-12-05T19:48:22+00:00"
-        },
-        {
-          "title": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks",
-          "link": "https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html",
-          "source": "cnbc.com",
-          "published_at": "2026-12-06T10:24:14+00:00"
-        },
-        {
-          "title": "OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat",
-          "link": "https://cointelegraph.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "source": "cointelegraph.com",
-          "published_at": "2026-12-06T07:40:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": 0,
-      "title": "Elon Musk Agrees Bitcoin is ‘Extremely Safe’ From Quantum and AI Encryption Risk",
-      "link": "https://beincrypto.com/elon-musk-bitcoin-security-quantum-proof-test/",
-      "source": "beincrypto.com",
-      "published_at": "2026-12-06T11:55:14+00:00",
+      "id": 29,
+      "title": "Top Ethereum Researcher Urges Tornado Cash Users to Withdraw Funds",
+      "link": "https://u.today/top-ethereum-researcher-urges-tornado-cash-users-to-withdraw-funds",
+      "source": "u.today",
+      "published_at": "2026-12-06T18:17:56+00:00",
       "sentiment": "bearish",
       "coins": [
-        "BTC"
+        "ETH"
       ],
       "sources": [
-        "beincrypto.com",
-        "blockonomi.com"
+        "u.today",
+        "crypto.news"
       ],
       "count": 2,
       "members": [
         {
-          "title": "Elon Musk Agrees Bitcoin is ‘Extremely Safe’ From Quantum and AI Encryption Risk",
-          "link": "https://beincrypto.com/elon-musk-bitcoin-security-quantum-proof-test/",
-          "source": "beincrypto.com",
-          "published_at": "2026-12-06T11:55:14+00:00"
+          "title": "Top Ethereum Researcher Urges Tornado Cash Users to Withdraw Funds",
+          "link": "https://u.today/top-ethereum-researcher-urges-tornado-cash-users-to-withdraw-funds",
+          "source": "u.today",
+          "published_at": "2026-12-06T18:17:56+00:00"
         },
         {
-          "title": "Elon Musk Backs Bitcoin as ‘Extremely Safe’ Amid Quantum Computing Fears",
-          "link": "https://blockonomi.com/elon-musk-backs-bitcoin-as-extremely-safe-amid-quantum-computing-fears/",
-          "source": "blockonomi.com",
-          "published_at": "2026-12-06T10:29:35+00:00"
-        }
-      ]
-    },
-    {
-      "id": 8,
-      "title": "Robert Kiyosaki Says He Sold All His Crypto Over AI Hacking Fears",
-      "link": "https://www.newsbtc.com/bitcoin-news/robert-kiyosaki-sells-crypto-ai-fears/",
-      "source": "newsbtc.com",
-      "published_at": "2026-12-06T11:42:28+00:00",
-      "sentiment": "bearish",
-      "coins": [],
-      "sources": [
-        "crypto.news",
-        "newsbtc.com"
-      ],
-      "count": 2,
-      "members": [
-        {
-          "title": "Robert Kiyosaki Says He Sold All His Crypto Over AI Hacking Fears",
-          "link": "https://www.newsbtc.com/bitcoin-news/robert-kiyosaki-sells-crypto-ai-fears/",
-          "source": "newsbtc.com",
-          "published_at": "2026-12-06T11:42:28+00:00"
-        },
-        {
-          "title": "Robert Kiyosaki reveals why he sold all his crypto and why he would buy again",
-          "link": "https://crypto.news/robert-kiyosaki-crypto-comeback-bitwise-ceo-bitcoin/",
+          "title": "Ethereum Foundation declares BN254 insecure, urges Tornado Cash withdrawals",
+          "link": "https://crypto.news/ethereum-foundation-bn254-security-warning-tornado/",
           "source": "crypto.news",
-          "published_at": "2026-12-06T10:30:00+00:00"
+          "published_at": "2026-12-06T14:40:14+00:00"
         }
       ]
     },
     {
-      "id": 13,
-      "title": "OpenAI and Anthropic Confirm Secret Encryption Flaws. Bitcoin at Risk?",
-      "link": "https://beincrypto.com/openai-anthropic-encryption-flaws-bitcoin-exposed/",
-      "source": "beincrypto.com",
-      "published_at": "2026-12-06T10:52:44+00:00",
+      "id": 15,
+      "title": "Ethereum Foundation Issues Security Warning on BN254 Curve",
+      "link": "https://blockchain.news/news/ethereum-foundation-bn254-security-warning",
+      "source": "blockchain.news",
+      "published_at": "2026-12-06T15:52:41+00:00",
       "sentiment": "bearish",
       "coins": [
-        "BTC"
+        "ETH"
       ],
       "sources": [
-        "beincrypto.com",
-        "coindesk.com"
+        "blockchain.news",
+        "thedefiant.io"
       ],
       "count": 2,
       "members": [
         {
-          "title": "OpenAI and Anthropic Confirm Secret Encryption Flaws. Bitcoin at Risk?",
-          "link": "https://beincrypto.com/openai-anthropic-encryption-flaws-bitcoin-exposed/",
-          "source": "beincrypto.com",
-          "published_at": "2026-12-06T10:52:44+00:00"
+          "title": "Ethereum Foundation Issues Security Warning on BN254 Curve",
+          "link": "https://blockchain.news/news/ethereum-foundation-bn254-security-warning",
+          "source": "blockchain.news",
+          "published_at": "2026-12-06T15:52:41+00:00"
         },
         {
-          "title": "Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat",
-          "link": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
-          "source": "coindesk.com",
-          "published_at": "2026-12-05T17:56:00+00:00"
+          "title": "Ledger CTO Challenges Ethereum’s BN254 Security Warning",
+          "link": "https://thedefiant.io/news/security/ledger-cto-challenges-ethereum-s-bn254-security-warning",
+          "source": "thedefiant.io",
+          "published_at": "2026-12-06T18:18:34+00:00"
         }
       ]
     }
@@ -1293,52 +1219,52 @@
   "trending": [
     {
       "tag": "#Ai",
-      "count": 73,
+      "count": 68,
       "type": "topic",
       "pct": 100
     },
     {
       "tag": "#XRP",
-      "count": 42,
+      "count": 41,
       "type": "coin",
-      "pct": 58
+      "pct": 60
     },
     {
       "tag": "#Xrp",
       "count": 41,
       "type": "topic",
-      "pct": 56
+      "pct": 60
     },
     {
       "tag": "#BTC",
-      "count": 37,
+      "count": 40,
       "type": "coin",
-      "pct": 51
+      "pct": 59
     },
     {
       "tag": "#Bitcoin",
-      "count": 35,
+      "count": 37,
       "type": "topic",
-      "pct": 48
+      "pct": 54
     },
     {
       "tag": "#Quantum",
       "count": 34,
       "type": "topic",
-      "pct": 47
+      "pct": 50
     },
     {
       "tag": "#Defi",
-      "count": 21,
+      "count": 22,
       "type": "topic",
-      "pct": 29
+      "pct": 32
     },
     {
       "tag": "#ETH",
       "count": 11,
       "type": "coin",
-      "pct": 15
+      "pct": 16
     }
   ],
-  "generated_at": "2026-12-06T12:25:19.441929+00:00"
+  "generated_at": "2026-12-06T20:46:01.826627+00:00"
 }
