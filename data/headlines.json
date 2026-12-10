@@ -2,45 +2,61 @@
   "x_breaking": [],
   "breaking": [
     {
-      "title": "Blockchain Association Leads 83 Crypto Organizations in Joint Commitment to Post-Quantum Security",
-      "link": "https://bitcoinmagazine.com/news/blockchain-association-leads-83-crypto",
-      "published_at": "2026-12-09T21:27:17+00:00",
-      "source": "bitcoinmagazine.com",
+      "title": "Washington's Stock Trading Ban Has a Catch: Can Traders Front-Run the President?",
+      "link": "https://beincrypto.com/stock-trading-ban-passes-house/",
+      "published_at": "2026-12-10T09:00:00+00:00",
+      "source": "beincrypto.com",
       "score": 2,
-      "ntitle": "blockchain association leads 83 crypto organizations joint commitment post quantum security",
+      "ntitle": "washington s stock trading ban has catch can traders front run president",
       "coins": [],
       "sentiment": "neutral",
-      "is_regulation": false,
-      "agency": null
+      "is_regulation": true,
+      "agency": "Regulatory"
     },
     {
-      "title": "TradFi Perps Trade $1.1 Trillion on Crypto Exchanges in November",
-      "link": "https://blockchain.news/news/tradfi-perps-november-2026",
-      "published_at": "2026-12-09T21:18:00+00:00",
+      "title": "Gold Spot (XAU) Price Prediction: Gold holds near $3,775 as momentum cools ahead of the Fed",
+      "link": "https://blockchain.news/news/20261210-price-prediction-xau-gold-holds-near-3775-as-momentum",
+      "published_at": "2026-12-10T09:02:01+00:00",
       "source": "blockchain.news",
-      "score": 1,
-      "ntitle": "tradfi perps trade 1 1 trillion crypto exchanges november",
-      "coins": [],
-      "sentiment": "neutral",
+      "score": 2,
+      "ntitle": "gold spot xau price prediction gold holds near 3 775 momentum cools ahead fed",
+      "coins": [
+        "NEAR"
+      ],
+      "sentiment": "bearish",
       "is_regulation": false,
       "agency": null
     },
     {
-      "title": "The closely watched CPI inflation report will be released Thursday. Here's what to expect",
-      "link": "https://www.cnbc.com/2026/12/09/cpi-inflation-november-2026.html",
-      "published_at": "2026-12-09T21:38:45+00:00",
+      "title": "Vitalik Buterin Proposes Ethereum SHA3-384 Upgrade for Stronger Core Security",
+      "link": "https://blockonomi.com/vitalik-buterin-proposes-ethereum-sha3-384-upgrade-for-stronger-core-security/",
+      "published_at": "2026-12-10T09:28:01+00:00",
+      "source": "blockonomi.com",
+      "score": 3,
+      "ntitle": "vitalik buterin proposes ethereum sha3 384 upgrade stronger core security",
+      "coins": [
+        "ETH"
+      ],
+      "sentiment": "bullish",
+      "is_regulation": false,
+      "agency": null
+    },
+    {
+      "title": "Gold is heading for its worst year since 2013 with market looking for a bottom",
+      "link": "https://www.cnbc.com/2026/12/10/gold-price-outlook-2027.html",
+      "published_at": "2026-12-10T09:51:53+00:00",
       "source": "cnbc.com",
-      "score": 2,
-      "ntitle": "closely watched cpi inflation report will be released thursday here s what expect",
+      "score": 1,
+      "ntitle": "gold heading worst year since 2013 market looking bottom",
       "coins": [],
-      "sentiment": "neutral",
+      "sentiment": "bearish",
       "is_regulation": false,
       "agency": null
     },
     {
       "title": "8 Best P2P Crypto Exchanges by Fees and Escrow",
       "link": "https://coincodecap.com/best-p2p-crypto-exchanges?utm_source=rss&utm_medium=rss&utm_campaign=best-p2p-crypto-exchanges",
-      "published_at": "2026-12-09T21:47:41.499345+00:00",
+      "published_at": "2026-12-10T09:59:09.356373+00:00",
       "source": "coincodecap.com",
       "score": 3,
       "ntitle": "8 best p2p crypto exchanges fees escrow",
@@ -50,137 +66,154 @@
       "agency": null
     },
     {
-      "title": "Cypherpunk moves to shore up share price with reverse stock split",
-      "link": "https://cointelegraph.com/news/cypherpunk-shore-up-share-price-reverse-stock-split-nasdaq?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published_at": "2026-12-09T21:19:34+00:00",
-      "source": "cointelegraph.com",
-      "score": 3,
-      "ntitle": "cypherpunk moves shore up share price reverse stock split",
+      "title": "Live updates: Bitcoin slips under $48,000 as traders brace for CPI after Fed hike",
+      "link": "https://www.coindesk.com/business/2026/12/10/live-updates-bitcoin-slips-under-usd48-000-as-traders-brace-for-cpi-after-fed-hike",
+      "published_at": "2026-12-10T09:52:39+00:00",
+      "source": "coindesk.com",
+      "score": 2,
+      "ntitle": "live updates bitcoin slips under 48 000 traders brace cpi after fed hike",
+      "coins": [
+        "BTC"
+      ],
+      "sentiment": "neutral",
+      "is_regulation": false,
+      "agency": null
+    },
+    {
+      "title": "FDIC Set to Review Final Stablecoin Regulations for US Banks Under the GENIUS Act Today",
+      "link": "https://coingape.com/fdic-set-to-review-final-stablecoin-regulations-for-us-banks-under-the-genius-act-today/",
+      "published_at": "2026-12-10T09:57:43+00:00",
+      "source": "coingape.com",
+      "score": 8,
+      "ntitle": "fdic set review final stablecoin regulations us banks under genius act today",
       "coins": [],
+      "sentiment": "neutral",
+      "is_regulation": true,
+      "agency": "Regulatory"
+    },
+    {
+      "title": "Binance pushes back against quantum fears as CZ questions crypto market panic",
+      "link": "https://crypto.news/binance-quantum-fears-bitcoin-crash-cz/",
+      "published_at": "2026-12-10T09:34:44+00:00",
+      "source": "crypto.news",
+      "score": 1,
+      "ntitle": "binance pushes back against quantum fears cz questions crypto market panic",
+      "coins": [
+        "BNB"
+      ],
       "sentiment": "bearish",
       "is_regulation": false,
       "agency": null
     },
     {
-      "title": "Jensen Huang resigns as NVIDIA CEO again, reportedly over conduct violations",
-      "link": "https://cryptobriefing.com/jensen-huang-resigns-as-nvidia-ceo-again-reportedly-over-conduct-violations/",
-      "published_at": "2026-12-09T21:42:39+00:00",
+      "title": "Nvidia chip prices on China’s black market reportedly jump 30% after US curbs",
+      "link": "https://cryptobriefing.com/nvidia-chip-prices-on-chinas-black-market-reportedly-jump-30-after-us-curbs/",
+      "published_at": "2026-12-10T09:53:20+00:00",
       "source": "cryptobriefing.com",
       "score": 1,
-      "ntitle": "jensen huang resigns nvidia ceo again reportedly over conduct violations",
+      "ntitle": "nvidia chip prices china s black market reportedly jump 30 after us curbs",
       "coins": [],
       "sentiment": "bullish",
       "is_regulation": false,
       "agency": null
     },
     {
-      "title": "Bitcoin ETFs Log First Back-to-Back Inflows in 6 Weeks, Ripple ETFs Keep Bleeding",
-      "link": "https://cryptopotato.com/bitcoin-etfs-log-first-back-to-back-inflows-in-6-weeks-ripple-etfs-keep-bleeding/",
-      "published_at": "2026-12-09T21:05:17+00:00",
+      "title": "Hyperliquid (HYPE) Price Predictions for this Week (December 10th)",
+      "link": "https://cryptopotato.com/hyperliquid-hype-price-predictions-for-this-week-december-10th/",
+      "published_at": "2026-12-10T09:49:45+00:00",
       "source": "cryptopotato.com",
-      "score": 6,
-      "ntitle": "bitcoin etfs log first back back inflows 6 weeks ripple etfs keep bleeding",
+      "score": 1,
+      "ntitle": "hyperliquid hype price predictions this week december 10th",
       "coins": [
-        "BTC",
-        "XRP"
+        "HYPE"
       ],
-      "sentiment": "bullish",
+      "sentiment": "neutral",
       "is_regulation": false,
       "agency": null
     },
     {
-      "title": "ICE wants crypto traders to use USDC for margin calls when banks are closed",
-      "link": "https://cryptoslate.com/ice-wants-crypto-traders-to-use-usdc-for-margin-calls-when-banks-are-closed/",
-      "published_at": "2026-12-09T21:30:01+00:00",
+      "title": "Could a 520-byte limit stop Bitcoin from checking a quantum-resistant signature?",
+      "link": "https://cryptoslate.com/could-a-520-byte-limit-stop-bitcoin-from-checking-a-quantum-resistant-signature/",
+      "published_at": "2026-12-10T09:38:49+00:00",
       "source": "cryptoslate.com",
-      "score": 3,
-      "ntitle": "ice wants crypto traders use usdc margin calls when banks closed",
-      "coins": [],
-      "sentiment": "bearish",
-      "is_regulation": false,
-      "agency": null
-    },
-    {
-      "title": "AI Productivity Gains Won’t Prevent More Rate Hikes, Fed Chair Says",
-      "link": "https://decrypt.co/384925/ai-productivity-gains-rate-hikes-fed",
-      "published_at": "2026-12-09T21:36:02+00:00",
-      "source": "decrypt.co",
-      "score": 1,
-      "ntitle": "ai productivity gains won t prevent more rate hikes fed chair says",
-      "coins": [],
-      "sentiment": "bullish",
-      "is_regulation": false,
-      "agency": null
-    },
-    {
-      "title": "Amca Raises $960 Million to Redesign Hard-to-Source Parts",
-      "link": "https://thedefiant.io/frontier/technology/amca-raises-960-million-to-redesign-hard-to-source-parts",
-      "published_at": "2026-12-09T21:44:54+00:00",
-      "source": "thedefiant.io",
-      "score": 3,
-      "ntitle": "amca raises 960 million redesign hard source parts",
-      "coins": [],
-      "sentiment": "bearish",
-      "is_regulation": false,
-      "agency": null
-    },
-    {
-      "title": "Harvey Introduces Custom Fields, Cross-Vault Search, and File Versioning",
-      "link": "https://blockchain.news/news/harvey-vault-updates-custom-fields-search-versioning",
-      "published_at": "2026-12-09T21:04:15+00:00",
-      "source": "blockchain.news",
-      "score": 1,
-      "ntitle": "harvey introduces custom fields cross vault search file versioning",
-      "coins": [],
-      "sentiment": "neutral",
-      "is_regulation": false,
-      "agency": null
-    },
-    {
-      "title": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
-      "link": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
-      "published_at": "2026-12-09T21:38:39+00:00",
-      "source": "cnbc.com",
       "score": 2,
-      "ntitle": "broadcom beats earnings issues strong guidance ai chip sales soar 245",
+      "ntitle": "could 520 byte limit stop bitcoin checking quantum resistant signature",
+      "coins": [
+        "BTC"
+      ],
+      "sentiment": "neutral",
+      "is_regulation": false,
+      "agency": null
+    },
+    {
+      "title": "Canaan Opens Avalon Chips to Home-Miner Makers in Partner Push",
+      "link": "https://news.bitcoin.com/mining/canaan-opens-avalon-chips-to-home-miner-makers-in-partner-push/",
+      "published_at": "2026-12-10T09:30:00+00:00",
+      "source": "news.bitcoin.com",
+      "score": 1,
+      "ntitle": "canaan opens avalon chips home miner makers partner push",
       "coins": [],
       "sentiment": "neutral",
       "is_regulation": false,
       "agency": null
     },
     {
-      "title": "Lummis says US regulators could use stalled CLARITY Act as regulatory blueprint",
-      "link": "https://cointelegraph.com/news/lummis-us-sec-cftc-stalled-clarity-act-regulatory-blueprint?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published_at": "2026-12-09T20:54:53+00:00",
-      "source": "cointelegraph.com",
+      "title": "SpaceX (SPCX) Stock Price Prediction: $137.73 price tests the 50-day area as analysts split on SpaceX’s revenue path",
+      "link": "https://blockchain.news/news/20261210-price-prediction-price-spcx-13773-tests-the-50-day-area",
+      "published_at": "2026-12-10T09:00:32+00:00",
+      "source": "blockchain.news",
+      "score": 2,
+      "ntitle": "spacex spcx stock price prediction 137 73 price tests 50 day area analysts split spacex s revenue path",
+      "coins": [],
+      "sentiment": "neutral",
+      "is_regulation": false,
+      "agency": null
+    },
+    {
+      "title": "What to Expect for Gold Price (XAU) Ahead of US CPI Data Drop Today?",
+      "link": "https://coingape.com/markets/what-to-expect-for-gold-price-xau-ahead-of-us-cpi-data-drop-today/",
+      "published_at": "2026-12-10T09:54:15+00:00",
+      "source": "coingape.com",
       "score": 1,
-      "ntitle": "lummis says us regulators could use stalled clarity act regulatory blueprint",
+      "ntitle": "what expect gold price xau ahead us cpi data drop today",
+      "coins": [],
+      "sentiment": "bearish",
+      "is_regulation": false,
+      "agency": null
+    },
+    {
+      "title": "Under the CLARITY Act, who counts as the operator of a DeFi exchange?",
+      "link": "https://crypto.news/under-the-clarity-act-who-counts-as-the-operator-of-a-defi-exchange/",
+      "published_at": "2026-12-10T09:30:00+00:00",
+      "source": "crypto.news",
+      "score": 3,
+      "ntitle": "under clarity act who counts operator defi exchange",
       "coins": [],
       "sentiment": "neutral",
       "is_regulation": true,
       "agency": "Congress"
     },
     {
-      "title": "Nvidia CEO Jensen Huang resigns effective Nov 11, 2026: SEC filing",
-      "link": "https://cryptobriefing.com/nvidia-ceo-jensen-huang-resigns-effective-nov-11-2026-sec-filing/",
-      "published_at": "2026-12-09T21:42:35+00:00",
+      "title": "South Korea makes crypto theft a national cybersecurity priority in 2026 strategy",
+      "link": "https://cryptobriefing.com/south-korea-crypto-theft-cybersecurity-strategy/",
+      "published_at": "2026-12-10T09:16:31+00:00",
       "source": "cryptobriefing.com",
-      "score": 1,
-      "ntitle": "nvidia ceo jensen huang resigns effective nov 11 2026 sec filing",
+      "score": 2,
+      "ntitle": "south korea makes crypto theft national cybersecurity priority 2026 strategy",
       "coins": [],
       "sentiment": "neutral",
-      "is_regulation": true,
-      "agency": "SEC"
+      "is_regulation": false,
+      "agency": null
     },
     {
-      "title": "Ethereum Foundation Publishes Post-Quantum Signing Spec",
-      "link": "https://thedefiant.io/news/infrastructure/ethereum-foundation-publishes-post-quantum-signing-spec",
-      "published_at": "2026-12-09T21:37:45+00:00",
-      "source": "thedefiant.io",
-      "score": 1,
-      "ntitle": "ethereum foundation publishes post quantum signing spec",
+      "title": "Ripple (XRP) Price Predictions for this Week (December 10th)",
+      "link": "https://cryptopotato.com/ripple-xrp-price-predictions-for-this-week-december-10th/",
+      "published_at": "2026-12-10T09:46:20+00:00",
+      "source": "cryptopotato.com",
+      "score": 8,
+      "ntitle": "ripple xrp price predictions this week december 10th",
       "coins": [
-        "ETH"
+        "XRP"
       ],
       "sentiment": "neutral",
       "is_regulation": false,
@@ -189,13 +222,15 @@
   ],
   "day": [
     {
-      "title": "FET keeps bleeding despite ASI’s new AI agent testnet – Watch the $0.10 level next",
-      "link": "https://ambcrypto.com/fet-keeps-bleeding-despite-asis-new-ai-agent-testnet-watch-the-0-10-level-next/",
-      "published_at": "2026-12-09T20:00:51+00:00",
+      "title": "Bitcoin’s quantum migration: Why the last 0.4% supply can prove costly",
+      "link": "https://ambcrypto.com/bitcoins-quantum-migration-why-the-last-0-4-supply-can-prove-costly/",
+      "published_at": "2026-12-10T06:00:54+00:00",
       "source": "ambcrypto.com",
-      "score": 4,
-      "ntitle": "fet keeps bleeding despite asi s new ai agent testnet watch 0 10 level next",
-      "coins": [],
+      "score": 1,
+      "ntitle": "bitcoin s quantum migration why last 0 4 supply can prove costly",
+      "coins": [
+        "BTC"
+      ],
       "sentiment": "neutral",
       "is_regulation": false,
       "agency": null
@@ -215,65 +250,66 @@
       "agency": null
     },
     {
-      "title": "Bitcoin's Quantum Crash Hit Capitulation Levels Last Seen Near the 2021 and 2022 Lows",
-      "link": "https://beincrypto.com/bitcoin-quantum-crash-capitulation-levels/",
-      "published_at": "2026-12-09T19:42:08+00:00",
+      "title": "Fed Dot Plot Flips From Pause to Two More Hikes in 2027",
+      "link": "https://beincrypto.com/fed-dot-plot-two-hikes-2027/",
+      "published_at": "2026-12-10T08:00:00+00:00",
       "source": "beincrypto.com",
-      "score": 2,
-      "ntitle": "bitcoin s quantum crash hit capitulation levels last seen near 2021 2022 lows",
+      "score": 1,
+      "ntitle": "fed dot plot flips pause two more hikes 2027",
       "coins": [
-        "BTC",
-        "NEAR"
+        "DOT"
       ],
-      "sentiment": "bearish",
+      "sentiment": "neutral",
       "is_regulation": false,
       "agency": null
     },
     {
-      "title": "Stripe Expands Stablecoin Payouts Nearly Sixfold to 51 Currencies",
-      "link": "https://bitcoinist.com/stripe-stablecoin-payouts-51-currencies/",
-      "published_at": "2026-12-09T18:21:19+00:00",
+      "title": "Bitcoin Price Recovery Under Threat: 17 Fed Officials Expect More Rate Hikes",
+      "link": "https://bitcoinist.com/bitcoin-price-50000-fed-rate-hikes/",
+      "published_at": "2026-12-10T07:53:28+00:00",
       "source": "bitcoinist.com",
       "score": 1,
-      "ntitle": "stripe expands stablecoin payouts nearly sixfold 51 currencies",
-      "coins": [],
-      "sentiment": "bullish",
-      "is_regulation": false,
-      "agency": null
-    },
-    {
-      "title": "Jack Mallers: “Prove You Broke Cryptography or Shut Up”",
-      "link": "https://bitcoinmagazine.com/videos/jack-mallers-prove-you-broke-cryptography-or-shut-up",
-      "published_at": "2026-12-09T20:36:03+00:00",
-      "source": "bitcoinmagazine.com",
-      "score": 1,
-      "ntitle": "jack mallers prove you broke cryptography or shut up",
-      "coins": [],
-      "sentiment": "bearish",
-      "is_regulation": false,
-      "agency": null
-    },
-    {
-      "title": "OpenAI and Moonshot Introduce Safeguards to Prevent Violence-Related Harm",
-      "link": "https://blockchain.news/news/openai-moonshot-violence-prevention",
-      "published_at": "2026-12-09T20:47:25+00:00",
-      "source": "blockchain.news",
-      "score": 1,
-      "ntitle": "openai moonshot introduce safeguards prevent violence related harm",
-      "coins": [],
-      "sentiment": "bearish",
-      "is_regulation": false,
-      "agency": null
-    },
-    {
-      "title": "Bitcoin Price Faces $61M Sell Wall at $52K as Fed Raises Interest Rates",
-      "link": "https://blockonomi.com/bitcoin-price-faces-61m-sell-wall-at-52k-as-fed-raises-interest-rates/",
-      "published_at": "2026-12-09T19:26:55+00:00",
-      "source": "blockonomi.com",
-      "score": 1,
-      "ntitle": "bitcoin price faces 61m sell wall 52k fed raises interest rates",
+      "ntitle": "bitcoin price recovery under threat 17 fed officials expect more rate hikes",
       "coins": [
         "BTC"
+      ],
+      "sentiment": "neutral",
+      "is_regulation": false,
+      "agency": null
+    },
+    {
+      "title": "Outgoing Sen. Lummis Introduces HOLD Act Requiring Spot ETFs to Hold Forked Assets for 180 Days",
+      "link": "https://bitcoinmagazine.com/news/headline-outgoing-sen-lummis-hold",
+      "published_at": "2026-12-10T00:45:00+00:00",
+      "source": "bitcoinmagazine.com",
+      "score": 6,
+      "ntitle": "outgoing sen lummis introduces hold act requiring spot etfs hold forked assets 180 days",
+      "coins": [],
+      "sentiment": "neutral",
+      "is_regulation": true,
+      "agency": "Regulatory"
+    },
+    {
+      "title": "OpenAI Price Prediction: $1,293.52 tests the $1,314.72 Bollinger cap after a $852 billion valuation reset",
+      "link": "https://blockchain.news/news/20261210-price-prediction-openai-129352-tests-the-131472-bollinger-cap",
+      "published_at": "2026-12-10T08:49:50+00:00",
+      "source": "blockchain.news",
+      "score": 2,
+      "ntitle": "openai price prediction 1 293 52 tests 1 314 72 bollinger cap after 852 billion valuation reset",
+      "coins": [],
+      "sentiment": "bearish",
+      "is_regulation": false,
+      "agency": null
+    },
+    {
+      "title": "Optimism’s OP Labs Reportedly Cuts 50% of Staff as ZK Proof Upgrade Faces Delays",
+      "link": "https://blockonomi.com/optimisms-op-labs-reportedly-cuts-50-of-staff-as-zk-proof-upgrade-faces-delays/",
+      "published_at": "2026-12-10T08:57:52+00:00",
+      "source": "blockonomi.com",
+      "score": 8,
+      "ntitle": "optimism s op labs reportedly cuts 50 staff zk proof upgrade faces delays",
+      "coins": [
+        "OP"
       ],
       "sentiment": "bullish",
       "is_regulation": false,
@@ -292,38 +328,40 @@
       "agency": null
     },
     {
-      "title": "Federal hemp ban puts THC drinks, brewers and farmers in limbo",
-      "link": "https://www.cnbc.com/2026/12/09/federal-hemp-ban-threatens-thc-drinks-gummies-and-farmers.html",
-      "published_at": "2026-12-09T20:15:16+00:00",
+      "title": "Nipah virus kills five in India, puts nearly 700 in quarantine — what makes it so deadly?",
+      "link": "https://www.cnbc.com/2026/12/10/nipah-virus-india-death-quarantine.html",
+      "published_at": "2026-12-10T07:55:47+00:00",
       "source": "cnbc.com",
-      "score": 3,
-      "ntitle": "federal hemp ban puts thc drinks brewers farmers limbo",
+      "score": 2,
+      "ntitle": "nipah virus kills five india puts nearly 700 quarantine what makes it so deadly",
       "coins": [],
-      "sentiment": "bearish",
-      "is_regulation": true,
-      "agency": "Regulatory"
+      "sentiment": "bullish",
+      "is_regulation": false,
+      "agency": null
     },
     {
-      "title": "Fed raises interest rates by 25 basis points, expects at least two more hikes next year",
-      "link": "https://www.coindesk.com/markets/2026/12/09/fed-raises-benchmark-interest-rates-by-25-basis-points-as-expected",
-      "published_at": "2026-12-09T18:59:39+00:00",
+      "title": "EU announces digital euro deal, lays groundwork for future offline payments",
+      "link": "https://www.coindesk.com/policy/2026/12/10/eu-announces-digital-euro-deal-laying-groundwork-for-future-offline-payments",
+      "published_at": "2026-12-10T06:15:57+00:00",
       "source": "coindesk.com",
-      "score": 2,
-      "ntitle": "fed raises interest rates 25 basis points expects least two more hikes next year",
+      "score": 1,
+      "ntitle": "eu announces digital euro deal lays groundwork future offline payments",
       "coins": [],
       "sentiment": "neutral",
       "is_regulation": false,
       "agency": null
     },
     {
-      "title": "Fed Meeting Live Updates Today: FOMC Interest Rate Decision, Kevin Warsh Speech and Crypto Market Reaction",
-      "link": "https://coingape.com/fed-meeting-live-updates-fomc-interest-rate-decision/",
-      "published_at": "2026-12-09T18:20:59+00:00",
+      "title": "Solana Price Outlook Ahead of Major Post-Quantum Security Upgrades in 2027",
+      "link": "https://coingape.com/markets/solana-price-outlook-ahead-of-major-post-quantum-security-upgrades-in-2027/",
+      "published_at": "2026-12-10T08:17:59+00:00",
       "source": "coingape.com",
-      "score": 2,
-      "ntitle": "fed meeting live updates today fomc interest rate decision kevin warsh speech crypto market reaction",
-      "coins": [],
-      "sentiment": "bearish",
+      "score": 8,
+      "ntitle": "solana price outlook ahead major post quantum security upgrades 2027",
+      "coins": [
+        "SOL"
+      ],
+      "sentiment": "neutral",
       "is_regulation": false,
       "agency": null
     },
@@ -340,97 +378,76 @@
       "agency": null
     },
     {
-      "title": "Fed raises rates by 25 basis points, projects further hikes in 2027",
-      "link": "https://cointelegraph.com/news/fed-raises-interest-rates-25-basis-points-crypto-investors-eye-2027-outlook?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published_at": "2026-12-09T19:05:45+00:00",
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published_at": "2026-12-10T06:00:00+00:00",
       "source": "cointelegraph.com",
-      "score": 1,
-      "ntitle": "fed raises rates 25 basis points projects further hikes 2027",
+      "score": 4,
+      "ntitle": "here s what happened crypto today",
       "coins": [],
-      "sentiment": "bearish",
+      "sentiment": "neutral",
       "is_regulation": false,
       "agency": null
     },
     {
-      "title": "Stellar says it trailed only Ethereum in Q3 developer activity",
-      "link": "https://crypto.news/stellar-q3-developer-activity/",
-      "published_at": "2026-12-09T20:31:15+00:00",
+      "title": "Gate partners with Franklin Templeton to explore tokenized money market funds",
+      "link": "https://crypto.news/gate-franklin-templeton-tokenized-money-market-funds/",
+      "published_at": "2026-12-10T08:30:00+00:00",
       "source": "crypto.news",
-      "score": 3,
-      "ntitle": "stellar says it trailed only ethereum q3 developer activity",
-      "coins": [
-        "ETH",
-        "XLM"
-      ],
-      "sentiment": "neutral",
-      "is_regulation": false,
-      "agency": null
-    },
-    {
-      "title": "OpenAI CFO Sarah Friar says compute shortages make GPUs viable loan collateral",
-      "link": "https://cryptobriefing.com/openai-cfo-gpu-financing-compute-shortages/",
-      "published_at": "2026-12-09T20:44:36+00:00",
-      "source": "cryptobriefing.com",
-      "score": 1,
-      "ntitle": "openai cfo sarah friar says compute shortages make gpus viable loan collateral",
+      "score": 7,
+      "ntitle": "gate partners franklin templeton explore tokenized money market funds",
       "coins": [],
-      "sentiment": "neutral",
-      "is_regulation": false,
-      "agency": null
-    },
-    {
-      "title": "The Fed Raises Interest Rates, Bitcoin (BTC) Reacts",
-      "link": "https://cryptopotato.com/the-fed-raises-interest-rates-bitcoin-btc-reacts/",
-      "published_at": "2026-12-09T19:20:20+00:00",
-      "source": "cryptopotato.com",
-      "score": 1,
-      "ntitle": "fed raises interest rates bitcoin btc reacts",
-      "coins": [
-        "BTC"
-      ],
-      "sentiment": "neutral",
-      "is_regulation": false,
-      "agency": null
-    },
-    {
-      "title": "Bitcoin miners need a $55,700 BTC price just to recover to November’s record-low revenue",
-      "link": "https://cryptoslate.com/bitcoin-miners-need-a-55700-btc-price-just-to-recover-to-novembers-record-low-revenue/",
-      "published_at": "2026-12-09T20:10:41+00:00",
-      "source": "cryptoslate.com",
-      "score": 2,
-      "ntitle": "bitcoin miners need 55 700 btc price just recover november s record low revenue",
-      "coins": [
-        "BTC"
-      ],
       "sentiment": "bullish",
       "is_regulation": false,
       "agency": null
     },
     {
-      "title": "Bitcoin Holders Confront Record $177,000,000,000 Paper Losses as Average Holder Goes Underwater",
-      "link": "https://dailyhodl.com/2026/12/08/bitcoin-holders-confront-record-177000000000-paper-losses-as-average-holder-goes-underwater/",
-      "published_at": "2026-12-08T23:01:22+00:00",
-      "source": "dailyhodl.com",
-      "score": 6,
-      "ntitle": "bitcoin holders confront record 177 000 000 000 paper losses average holder goes underwater",
-      "coins": [
-        "BTC"
-      ],
-      "sentiment": "bearish",
+      "title": "Dollar firms after Fed’s hawkish hike; weak yen spurs trader caution",
+      "link": "https://cryptobriefing.com/dollar-firms-after-feds-hawkish-hike-weak-yen-spurs-trader-caution/",
+      "published_at": "2026-12-10T08:46:56+00:00",
+      "source": "cryptobriefing.com",
+      "score": 1,
+      "ntitle": "dollar firms after fed s hawkish hike weak yen spurs trader caution",
+      "coins": [],
+      "sentiment": "neutral",
       "is_regulation": false,
       "agency": null
     },
     {
-      "title": "Ethereum Foundation Enters 'War Mode' Against Quantum Threat, Eyes Early 2027 Upgrade",
-      "link": "https://decrypt.co/384923/ethereum-foundation-war-mode-quantum-threat-2027-upgrade",
-      "published_at": "2026-12-09T20:46:04+00:00",
-      "source": "decrypt.co",
-      "score": 4,
-      "ntitle": "ethereum foundation enters war mode against quantum threat eyes early 2027 upgrade",
+      "title": "Bitcoin Whales Accumulate Ahead of the US CPI Report: Do They Know Something We Don’t?",
+      "link": "https://cryptopotato.com/bitcoin-whales-accumulate-ahead-of-the-us-cpi-report-do-they-know-something-we-dont/",
+      "published_at": "2026-12-10T08:35:01+00:00",
+      "source": "cryptopotato.com",
+      "score": 2,
+      "ntitle": "bitcoin whales accumulate ahead us cpi report do they know something we don t",
       "coins": [
-        "ETH"
+        "BTC"
       ],
       "sentiment": "neutral",
+      "is_regulation": false,
+      "agency": null
+    },
+    {
+      "title": "Fluid’s $29.6 million USDC vault had just one cent available for instant withdrawals",
+      "link": "https://cryptoslate.com/fluids-29-6-million-usdc-vault-had-just-one-cent-available-for-instant-withdrawals/",
+      "published_at": "2026-12-10T04:30:57+00:00",
+      "source": "cryptoslate.com",
+      "score": 2,
+      "ntitle": "fluid s 29 6 million usdc vault had just one cent available instant withdrawals",
+      "coins": [],
+      "sentiment": "neutral",
+      "is_regulation": false,
+      "agency": null
+    },
+    {
+      "title": "AI Productivity Gains Won’t Prevent More Rate Hikes, Fed Chair Says",
+      "link": "https://decrypt.co/384925/ai-productivity-gains-rate-hikes-fed",
+      "published_at": "2026-12-09T21:36:02+00:00",
+      "source": "decrypt.co",
+      "score": 1,
+      "ntitle": "ai productivity gains won t prevent more rate hikes fed chair says",
+      "coins": [],
+      "sentiment": "bullish",
       "is_regulation": false,
       "agency": null
     },
@@ -447,40 +464,44 @@
       "agency": "Fed"
     },
     {
-      "title": "Bitcoin reclaims $50k ahead of Fed rate hike; GameStop dumps all its coins",
-      "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-steadies-at-47k-with-fed-rate-hike-in-focus-gamestop-dumps-all-its-coins-5075286",
-      "published_at": "2026-12-09T15:14:33+00:00",
+      "title": "Bitcoin falls back below $50k as post-Fed rebound stalls; CPI data in focus",
+      "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-falls-back-below-50k-as-postfed-rebound-stalls-5078075",
+      "published_at": "2026-12-10T03:22:50+00:00",
       "source": "investing.com",
       "score": 1,
-      "ntitle": "bitcoin reclaims 50k ahead fed rate hike gamestop dumps all coins",
+      "ntitle": "bitcoin falls back below 50k post fed rebound stalls cpi data focus",
       "coins": [
         "BTC"
       ],
-      "sentiment": "bearish",
+      "sentiment": "neutral",
       "is_regulation": false,
       "agency": null
     },
     {
-      "title": "French Bill Seeks 5-Year Prison Terms for Privacy Coin and Mixer Users",
-      "link": "https://news.bitcoin.com/regulation-and-legal/french-bill-seeks-5-year-prison-terms-privacy-coin-mixer-users/",
-      "published_at": "2026-12-09T20:45:00+00:00",
+      "title": "Remixpoint Buys 127.5 Bitcoin for $6.2M, Boosts Holdings 8.4%",
+      "link": "https://news.bitcoin.com/finance/remixpoint-buys-127-5-bitcoin-for-6-2m-boosts-holdings-8-4/",
+      "published_at": "2026-12-10T08:30:00+00:00",
       "source": "news.bitcoin.com",
       "score": 3,
-      "ntitle": "french bill seeks 5 year prison terms privacy coin mixer users",
-      "coins": [],
+      "ntitle": "remixpoint buys 127 5 bitcoin 6 2m boosts holdings 8 4",
+      "coins": [
+        "BTC"
+      ],
       "sentiment": "neutral",
-      "is_regulation": true,
-      "agency": "Regulatory"
+      "is_regulation": false,
+      "agency": null
     },
     {
-      "title": "Using Privacy Coins Could Carry a 5 Year Prison Term in France",
-      "link": "https://www.newsbtc.com/crypto-news/france-privacy-coins-crypto-mixers-bill/",
-      "published_at": "2026-12-09T18:18:00+00:00",
+      "title": "Bitcoin Faces Fresh Selling Pressure After 37,500 BTC Hit Exchanges",
+      "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-exchange-inflows-37500-btc/",
+      "published_at": "2026-12-10T08:01:43+00:00",
       "source": "newsbtc.com",
-      "score": 1,
-      "ntitle": "using privacy coins could carry 5 year prison term france",
-      "coins": [],
-      "sentiment": "neutral",
+      "score": 3,
+      "ntitle": "bitcoin faces fresh selling pressure after 37 500 btc hit exchanges",
+      "coins": [
+        "BTC"
+      ],
+      "sentiment": "bullish",
       "is_regulation": false,
       "agency": null
     },
@@ -497,28 +518,28 @@
       "agency": null
     },
     {
-      "title": "Midjourney V9 Adds Live Image Previews and 4K Upscaling",
-      "link": "https://thedefiant.io/frontier/ai/midjourney-v9-adds-live-image-previews-and-4k-upscaling",
-      "published_at": "2026-12-09T20:45:04+00:00",
+      "title": "Black Forest Labs Buys Mimic Robotics in Factory AI Push",
+      "link": "https://thedefiant.io/frontier/ai/black-forest-labs-buys-mimic-robotics-in-factory-ai-push",
+      "published_at": "2026-12-10T08:13:09+00:00",
       "source": "thedefiant.io",
       "score": 1,
-      "ntitle": "midjourney v9 adds live image previews 4k upscaling",
+      "ntitle": "black forest labs buys mimic robotics factory ai push",
       "coins": [],
       "sentiment": "neutral",
       "is_regulation": false,
       "agency": null
     },
     {
-      "title": "Bitcoin Is More Alive than Ever, Winklevoss Insists as BTC Reclaims $51K",
-      "link": "https://u.today/bitcoin-is-more-alive-than-ever-winklevoss-insists-as-btc-reclaims-51k",
-      "published_at": "2026-12-09T19:30:25+00:00",
+      "title": "Ripple CTO Emeritus Shuts Down Satoshi Nakamoto Claims, But Adds ‘I’d Deny It If It Were True’",
+      "link": "https://u.today/ripple-cto-emeritus-shuts-down-satoshi-nakamoto-claims-but-adds-id-deny-it-if-it-were-true",
+      "published_at": "2026-12-10T08:50:15+00:00",
       "source": "u.today",
-      "score": 1,
-      "ntitle": "bitcoin more alive than ever winklevoss insists btc reclaims 51k",
+      "score": 4,
+      "ntitle": "ripple cto emeritus shuts down satoshi nakamoto claims but adds i d deny it if it were true",
       "coins": [
-        "BTC"
+        "XRP"
       ],
-      "sentiment": "bullish",
+      "sentiment": "bearish",
       "is_regulation": false,
       "agency": null
     },
@@ -538,16 +559,16 @@
       "agency": null
     },
     {
-      "title": "GameStop sells all its Bitcoin with $328.7M in sales – Here’s why it matters",
-      "link": "https://ambcrypto.com/gamestop-sells-all-its-bitcoin-with-328-7m-in-sales-heres-why-it-matters/",
-      "published_at": "2026-12-09T18:00:29+00:00",
+      "title": "Why Forward Industries’ $38M SOL move raises concerns amid Solana’s DeFi surge",
+      "link": "https://ambcrypto.com/why-forward-industries-38m-sol-move-raises-concerns-amid-solanas-defi-surge/",
+      "published_at": "2026-12-10T04:00:47+00:00",
       "source": "ambcrypto.com",
-      "score": 1,
-      "ntitle": "gamestop sells all bitcoin 328 7m sales here s why it matters",
+      "score": 7,
+      "ntitle": "why forward industries 38m sol move raises concerns amid solana s defi surge",
       "coins": [
-        "BTC"
+        "SOL"
       ],
-      "sentiment": "neutral",
+      "sentiment": "bearish",
       "is_regulation": false,
       "agency": null
     },
@@ -566,12 +587,26 @@
       "agency": null
     },
     {
-      "title": "LayerV Opens Early Access Waitlist for Onchain Options Venue",
-      "link": "https://beincrypto.com/layerv-onchain-options-venue-opens-early-access-waitlist/",
-      "published_at": "2026-12-09T19:40:58+00:00",
+      "title": "Vitalik Buterin Wants a Final Ethereum Hash Upgrade in 2027-2028",
+      "link": "https://beincrypto.com/vitalik-buterin-final-ethereum-hash-upgrade/",
+      "published_at": "2026-12-10T06:58:14+00:00",
       "source": "beincrypto.com",
-      "score": 7,
-      "ntitle": "layerv opens early access waitlist onchain options venue",
+      "score": 3,
+      "ntitle": "vitalik buterin wants final ethereum hash upgrade 2027 2028",
+      "coins": [
+        "ETH"
+      ],
+      "sentiment": "bullish",
+      "is_regulation": false,
+      "agency": null
+    },
+    {
+      "title": "SEC Could Let Investors Trade Stocks From Their Own Crypto Wallets",
+      "link": "https://bitcoinist.com/sec-self-custodial-wallets/",
+      "published_at": "2026-12-10T04:12:30+00:00",
+      "source": "bitcoinist.com",
+      "score": 1,
+      "ntitle": "sec could let investors trade stocks their own crypto wallets",
       "coins": [],
       "sentiment": "neutral",
       "is_regulation": false,
@@ -580,14 +615,14 @@
   ],
   "week": [
     {
-      "title": "Ethereum faces quantum FUD, but BitMine adds 8,623 ETH – Why?",
-      "link": "https://ambcrypto.com/ethereum-faces-quantum-fud-but-bitmine-adds-8623-eth-why/",
-      "published_at": "2026-12-08T21:00:04+00:00",
+      "title": "Hyperliquid revenue jumps 84% to $32.8M – Can HYPE sustain it?",
+      "link": "https://ambcrypto.com/hyperliquid-revenue-jumps-84-to-32-8m-can-hype-sustain-it/",
+      "published_at": "2026-12-09T08:00:11+00:00",
       "source": "ambcrypto.com",
-      "score": 3,
-      "ntitle": "ethereum faces quantum fud but bitmine adds 8 623 eth why",
+      "score": 1,
+      "ntitle": "hyperliquid revenue jumps 84 32 8m can hype sustain it",
       "coins": [
-        "ETH"
+        "HYPE"
       ],
       "sentiment": "bullish",
       "is_regulation": false,
@@ -608,16 +643,14 @@
       "agency": null
     },
     {
-      "title": "Bitcoin ETFs Are Back in the Green With a $340 Million Boost From Fidelity",
-      "link": "https://bitcoinist.com/bitcoin-etfs-214-million-inflows/",
-      "published_at": "2026-12-08T19:47:05+00:00",
+      "title": "Polymarket’s $1 Billion Funding Round Hits a Political Roadblock",
+      "link": "https://bitcoinist.com/polymarket-billion-funding-round-political-pressure/",
+      "published_at": "2026-12-09T08:31:52+00:00",
       "source": "bitcoinist.com",
-      "score": 3,
-      "ntitle": "bitcoin etfs back green 340 million boost fidelity",
-      "coins": [
-        "BTC"
-      ],
-      "sentiment": "bullish",
+      "score": 1,
+      "ntitle": "polymarket s 1 billion funding round hits political roadblock",
+      "coins": [],
+      "sentiment": "bearish",
       "is_regulation": false,
       "agency": null
     },
@@ -646,98 +679,114 @@
       "agency": null
     },
     {
-      "title": "Bitcoin price outlook ahead of post-quantum upgrades",
-      "link": "https://coingape.com/markets/bitcoin-price-outlook-ahead-of-post-quantum-upgrades/",
-      "published_at": "2026-12-08T19:06:38+00:00",
-      "source": "coingape.com",
-      "score": 8,
-      "ntitle": "bitcoin price outlook ahead post quantum upgrades",
+      "title": "XRP Ledger catches a flaw that could have charged borrowers twice before lending launch",
+      "link": "https://www.coindesk.com/tech/2026/12/09/xrp-ledger-catches-a-flaw-that-could-have-charged-borrowers-twice-before-lending-launch",
+      "published_at": "2026-12-09T08:07:41+00:00",
+      "source": "coindesk.com",
+      "score": 9,
+      "ntitle": "xrp ledger catches flaw that could have charged borrowers twice before lending launch",
       "coins": [
-        "BTC"
-      ],
-      "sentiment": "bearish",
-      "is_regulation": false,
-      "agency": null
-    },
-    {
-      "title": "Zcash holds near $769 as ETF inflows hit $47 million",
-      "link": "https://coinjournal.net/news/zcash-holds-near-769-as-etf-inflows-hit-47-million/",
-      "published_at": "2026-12-08T09:21:25+00:00",
-      "source": "coinjournal.net",
-      "score": 3,
-      "ntitle": "zcash holds near 769 etf inflows hit 47 million",
-      "coins": [
-        "NEAR"
-      ],
-      "sentiment": "bearish",
-      "is_regulation": false,
-      "agency": null
-    },
-    {
-      "title": "Nexo eyes 2 crypto exchange deals before year-end as funding tightens",
-      "link": "https://cointelegraph.com/news/nexo-two-crypto-exchange-deals-year-end-2026-funding-tightens?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published_at": "2026-12-08T21:19:13+00:00",
-      "source": "cointelegraph.com",
-      "score": 1,
-      "ntitle": "nexo eyes 2 crypto exchange deals before year end funding tightens",
-      "coins": [],
-      "sentiment": "bearish",
-      "is_regulation": false,
-      "agency": null
-    },
-    {
-      "title": "KuCoin pushes back on EU ban plan as Austria halts local arm",
-      "link": "https://crypto.news/kucoin-eu-transaction-ban-austria-order/",
-      "published_at": "2026-12-08T21:08:35+00:00",
-      "source": "crypto.news",
-      "score": 1,
-      "ntitle": "kucoin pushes back eu ban plan austria halts local arm",
-      "coins": [],
-      "sentiment": "neutral",
-      "is_regulation": true,
-      "agency": "EU"
-    },
-    {
-      "title": "OKX Founder Slams Proposal to Redistribute Dormant Bitcoin to Miners",
-      "link": "https://cryptopotato.com/okx-founder-slams-proposal-to-redistribute-dormant-bitcoin-to-miners/",
-      "published_at": "2026-12-08T21:05:17+00:00",
-      "source": "cryptopotato.com",
-      "score": 3,
-      "ntitle": "okx founder slams proposal redistribute dormant bitcoin miners",
-      "coins": [
-        "BTC"
+        "XRP"
       ],
       "sentiment": "bullish",
       "is_regulation": false,
       "agency": null
     },
     {
-      "title": "BlackRock, Coinbase, Galaxy Back Bitcoin Post-Quantum Signature Push",
-      "link": "https://dailyhodl.com/2026/12/07/blackrock-coinbase-galaxy-back-bitcoin-post-quantum-signature-push/",
-      "published_at": "2026-12-08T02:27:52+00:00",
-      "source": "dailyhodl.com",
-      "score": 3,
-      "ntitle": "blackrock coinbase galaxy back bitcoin post quantum signature push",
+      "title": "XRP Price Prediction as BNY Mellon Expands Ripple Partnership to Money Market Funds",
+      "link": "https://coingape.com/markets/xrp-price-prediction-as-bny-mellon-expands-ripple-partnership-to-money-market-funds/",
+      "published_at": "2026-12-09T09:28:10+00:00",
+      "source": "coingape.com",
+      "score": 15,
+      "ntitle": "xrp price prediction bny mellon expands ripple partnership money market funds",
       "coins": [
-        "BTC"
+        "XRP"
       ],
-      "sentiment": "neutral",
+      "sentiment": "bullish",
       "is_regulation": false,
       "agency": null
     },
     {
-      "title": "'Can You Shut Up Already?': Crypto World Turns on Cloudflare's 'Serial Vagueposter' Over Another Bitcoin Warning",
-      "link": "https://decrypt.co/384853/cloudflare-ceo-bitcoin-quantum-warning-backlash",
-      "published_at": "2026-12-08T21:46:03+00:00",
-      "source": "decrypt.co",
-      "score": 4,
-      "ntitle": "can you shut up already crypto world turns cloudflare s serial vagueposter over another bitcoin warning",
+      "title": "Zcash holds above $750 as community backs quantum security upgrades",
+      "link": "https://coinjournal.net/news/zcash-holds-above-750-as-community-backs-quantum-security-upgrades/",
+      "published_at": "2026-12-09T08:26:22+00:00",
+      "source": "coinjournal.net",
+      "score": 3,
+      "ntitle": "zcash holds above 750 community backs quantum security upgrades",
+      "coins": [],
+      "sentiment": "bullish",
+      "is_regulation": false,
+      "agency": null
+    },
+    {
+      "title": "Ethereum Foundation declares ‘war mode’ to fast-track quantum security",
+      "link": "https://cointelegraph.com/news/ethereum-foundation-declares-post-quantum-war-mode?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published_at": "2026-12-09T08:56:39+00:00",
+      "source": "cointelegraph.com",
+      "score": 1,
+      "ntitle": "ethereum foundation declares war mode fast track quantum security",
+      "coins": [
+        "ETH"
+      ],
+      "sentiment": "bearish",
+      "is_regulation": false,
+      "agency": null
+    },
+    {
+      "title": "XRP-backed loans at Maple face less pressure after a $20.5 million repayment",
+      "link": "https://crypto.news/xrp-backed-loans-at-maple-face-less-pressure-after-a-20-5-million-repayment/",
+      "published_at": "2026-12-09T09:59:18+00:00",
+      "source": "crypto.news",
+      "score": 8,
+      "ntitle": "xrp backed loans maple face less pressure after 20 5 million repayment",
+      "coins": [
+        "XRP"
+      ],
+      "sentiment": "bullish",
+      "is_regulation": false,
+      "agency": null
+    },
+    {
+      "title": "Another Capitulation: GameStop Sold All Its BTC at a Major Loss",
+      "link": "https://cryptopotato.com/another-capitulation-gamestop-sold-all-its-btc-at-a-major-loss/",
+      "published_at": "2026-12-09T09:25:12+00:00",
+      "source": "cryptopotato.com",
+      "score": 1,
+      "ntitle": "another capitulation gamestop sold all btc major loss",
       "coins": [
         "BTC"
       ],
       "sentiment": "bearish",
       "is_regulation": false,
       "agency": null
+    },
+    {
+      "title": "Bitcoin Holders Confront Record $177,000,000,000 Paper Losses as Average Holder Goes Underwater",
+      "link": "https://dailyhodl.com/2026/12/08/bitcoin-holders-confront-record-177000000000-paper-losses-as-average-holder-goes-underwater/",
+      "published_at": "2026-12-08T23:01:22+00:00",
+      "source": "dailyhodl.com",
+      "score": 6,
+      "ntitle": "bitcoin holders confront record 177 000 000 000 paper losses average holder goes underwater",
+      "coins": [
+        "BTC"
+      ],
+      "sentiment": "bearish",
+      "is_regulation": false,
+      "agency": null
+    },
+    {
+      "title": "GameStop Sells $329M in Bitcoin, Exiting the Treasury It Built for $500M",
+      "link": "https://decrypt.co/384856/gamestop-sells-329m-in-bitcoin-exiting-the-treasury-it-built-for-500m",
+      "published_at": "2026-12-09T09:49:02+00:00",
+      "source": "decrypt.co",
+      "score": 3,
+      "ntitle": "gamestop sells 329m bitcoin exiting treasury it built 500m",
+      "coins": [
+        "BTC"
+      ],
+      "sentiment": "neutral",
+      "is_regulation": true,
+      "agency": "Treasury"
     },
     {
       "title": "Federal Reserve Board announces approval of application by First Bancorp",
@@ -776,13 +825,15 @@
       "agency": "SEC"
     },
     {
-      "title": "Robinhood Bets on 10x Crypto Futures After Trading Volume Plunges 51%",
-      "link": "https://www.newsbtc.com/crypto-news/robinhood-crypto-futures-24-7/",
-      "published_at": "2026-12-08T19:47:11+00:00",
+      "title": "Ethereum Foundation Makes Quantum Its No. 1 Priority: Are ETH Wallets at Risk?",
+      "link": "https://www.newsbtc.com/altcoin-news/ethereum-foundation-quantum-ai-war-mode/",
+      "published_at": "2026-12-09T08:24:21+00:00",
       "source": "newsbtc.com",
       "score": 3,
-      "ntitle": "robinhood bets 10x crypto futures after trading volume plunges 51",
-      "coins": [],
+      "ntitle": "ethereum foundation makes quantum no 1 priority eth wallets risk",
+      "coins": [
+        "ETH"
+      ],
       "sentiment": "neutral",
       "is_regulation": false,
       "agency": null
@@ -812,40 +863,52 @@
       "agency": "SEC"
     },
     {
-      "title": "Figure Markets $192M Bond Backed by Tokenized Auto Loans",
-      "link": "https://thedefiant.io/converge/tradfi-and-fintech/figure-markets-192m-bond-backed-by-tokenized-auto-loans",
-      "published_at": "2026-12-08T21:34:54+00:00",
+      "title": "BitMEX to Raise Fees on Balances Left After Shutdown",
+      "link": "https://thedefiant.io/news/cefi/bitmex-to-raise-fees-on-balances-left-after-shutdown",
+      "published_at": "2026-12-09T09:24:59+00:00",
       "source": "thedefiant.io",
-      "score": 7,
-      "ntitle": "figure markets 192m bond backed tokenized auto loans",
-      "coins": [],
-      "sentiment": "neutral",
-      "is_regulation": false,
-      "agency": null
-    },
-    {
-      "title": "Bank of England Opens Door to Circle's Stablecoins",
-      "link": "https://u.today/bank-of-england-opens-door-to-circles-stablecoins",
-      "published_at": "2026-12-08T21:28:55+00:00",
-      "source": "u.today",
-      "score": 7,
-      "ntitle": "bank england opens door circle s stablecoins",
+      "score": 1,
+      "ntitle": "bitmex raise fees balances left after shutdown",
       "coins": [],
       "sentiment": "bearish",
       "is_regulation": false,
       "agency": null
     },
     {
-      "title": "Crypto market sinks as whales buy the dip – Is a trend reversal near?",
-      "link": "https://ambcrypto.com/crypto-market-sinks-as-whales-buy-the-dip-is-a-trend-reversal-near/",
-      "published_at": "2026-12-08T19:00:54+00:00",
-      "source": "ambcrypto.com",
-      "score": 1,
-      "ntitle": "crypto market sinks whales buy dip trend reversal near",
+      "title": "XRP at 90.77% Implied Volatility Loss, Put Premiums to Blame",
+      "link": "https://u.today/xrp-at-9077-implied-volatility-loss-put-premiums-to-blame",
+      "published_at": "2026-12-09T08:55:00+00:00",
+      "source": "u.today",
+      "score": 6,
+      "ntitle": "xrp 90 77 implied volatility loss put premiums blame",
       "coins": [
-        "NEAR"
+        "XRP"
       ],
+      "sentiment": "bearish",
+      "is_regulation": false,
+      "agency": null
+    },
+    {
+      "title": "Zcash Lines Up Bonsai Quantum-Resistant Signatures for NU8 as Testing Begins",
+      "link": "https://unchainedcrypto.com/zcash-lines-up-bonsai-quantum-resistant-signatures-for-nu8-as-testing-begins/",
+      "published_at": "2026-12-09T09:45:24+00:00",
+      "source": "unchainedcrypto.com",
+      "score": 7,
+      "ntitle": "zcash lines up bonsai quantum resistant signatures nu8 testing begins",
+      "coins": [],
       "sentiment": "neutral",
+      "is_regulation": false,
+      "agency": null
+    },
+    {
+      "title": "UK unveils Project Athena – What it means for tokenization and digital assets?",
+      "link": "https://ambcrypto.com/uk-unveils-project-athena-what-it-means-for-tokenization-and-digital-assets/",
+      "published_at": "2026-12-09T07:00:18+00:00",
+      "source": "ambcrypto.com",
+      "score": 7,
+      "ntitle": "uk unveils project athena what it means tokenization digital assets",
+      "coins": [],
+      "sentiment": "bullish",
       "is_regulation": false,
       "agency": null
     },
@@ -864,6 +927,20 @@
       "agency": null
     },
     {
+      "title": "GameStop Dumps $329 Million in Bitcoin, Selling Nearly 20% Below Cost",
+      "link": "https://bitcoinist.com/gamestop-bitcoin-sale/",
+      "published_at": "2026-12-09T04:53:58+00:00",
+      "source": "bitcoinist.com",
+      "score": 1,
+      "ntitle": "gamestop dumps 329 million bitcoin selling nearly 20 below cost",
+      "coins": [
+        "BTC"
+      ],
+      "sentiment": "bearish",
+      "is_regulation": false,
+      "agency": null
+    },
+    {
       "title": "Trump signs law, Data Centers to pay more for power",
       "link": "https://coincodecap.com/trump-signs-law-data-centers-to-pay-more-for-power?utm_source=rss&utm_medium=rss&utm_campaign=trump-signs-law-data-centers-to-pay-more-for-power",
       "published_at": "2026-12-04T05:21:56+00:00",
@@ -876,38 +953,26 @@
       "agency": null
     },
     {
-      "title": "Galaxy Digital Partners with UBS for Easier Crypto-to-ETP Swaps",
-      "link": "https://coingape.com/galaxy-digital-partners-with-ubs-for-easier-crypto-to-etp-swaps/",
-      "published_at": "2026-12-08T18:39:55+00:00",
+      "title": "Bitcoin Price Prediction Ahead of Today’s FOMC Meeting: Bulls or Bears?",
+      "link": "https://coingape.com/markets/bitcoin-price-prediction-ahead-of-todays-fomc-meeting-bulls-or-bears/",
+      "published_at": "2026-12-09T09:14:28+00:00",
       "source": "coingape.com",
-      "score": 3,
-      "ntitle": "galaxy digital partners ubs easier crypto etp swaps",
-      "coins": [],
-      "sentiment": "bullish",
-      "is_regulation": false,
-      "agency": null
-    },
-    {
-      "title": "Cardano rebounds above $0.13 as whales dump 190 million ADA",
-      "link": "https://coinjournal.net/news/cardano-rebounds-above-0-13-as-whales-dump-190-million-ada/",
-      "published_at": "2026-12-07T09:33:31+00:00",
-      "source": "coinjournal.net",
-      "score": 1,
-      "ntitle": "cardano rebounds above 0 13 whales dump 190 million ada",
+      "score": 6,
+      "ntitle": "bitcoin price prediction ahead today s fomc meeting bulls or bears",
       "coins": [
-        "ADA"
+        "BTC"
       ],
-      "sentiment": "bearish",
+      "sentiment": "neutral",
       "is_regulation": false,
       "agency": null
     },
     {
-      "title": "Tether plans stake in Ethena Labs to widen its DeFi reach",
-      "link": "https://cointelegraph.com/news/tether-invest-ethena-labs-widen-defi-stablecoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published_at": "2026-12-08T19:36:24+00:00",
-      "source": "cointelegraph.com",
-      "score": 5,
-      "ntitle": "tether plans stake ethena labs widen defi reach",
+      "title": "Ethena surges 25% following Tether partnership as ENA bulls target $0.13",
+      "link": "https://coinjournal.net/news/ethena-surges-25-following-tether-partnership-as-ena-bulls-target-0-13/",
+      "published_at": "2026-12-09T08:17:19+00:00",
+      "source": "coinjournal.net",
+      "score": 3,
+      "ntitle": "ethena surges 25 following tether partnership ena bulls target 0 13",
       "coins": [
         "ENA"
       ],
@@ -916,58 +981,30 @@
       "agency": null
     },
     {
-      "title": "Monero rebounds to $335 as HTX makes a push for XMR traders",
-      "link": "https://crypto.news/monero-price-rebound-htx-xmr-trading/",
-      "published_at": "2026-12-08T20:50:51+00:00",
+      "title": "Bitcoin ETFs draw $632M after six weeks of $7.8B in outflows",
+      "link": "https://cointelegraph.com/markets/bitcoin-etfs-632-million-inflow-six-week-selling?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published_at": "2026-12-09T08:20:00+00:00",
+      "source": "cointelegraph.com",
+      "score": 3,
+      "ntitle": "bitcoin etfs draw 632m after six weeks 7 8b outflows",
+      "coins": [
+        "BTC"
+      ],
+      "sentiment": "neutral",
+      "is_regulation": false,
+      "agency": null
+    },
+    {
+      "title": "Without the CLARITY Act, how far can the SEC go on crypto custody?",
+      "link": "https://crypto.news/without-the-clarity-act-how-far-can-the-sec-go-on-crypto-custody/",
+      "published_at": "2026-12-09T09:47:58+00:00",
       "source": "crypto.news",
-      "score": 1,
-      "ntitle": "monero rebounds 335 htx makes push xmr traders",
-      "coins": [
-        "XMR"
-      ],
-      "sentiment": "neutral",
-      "is_regulation": false,
-      "agency": null
-    },
-    {
-      "title": "KuCoin Faces EU Transaction Ban in 22nd Russia Package as Austria Halts Its EU Arm",
-      "link": "https://cryptopotato.com/kucoin-faces-eu-transaction-ban-in-22nd-russia-package-as-austria-halts-its-eu-arm/",
-      "published_at": "2026-12-08T19:05:54+00:00",
-      "source": "cryptopotato.com",
-      "score": 2,
-      "ntitle": "kucoin faces eu transaction ban 22nd russia package austria halts eu arm",
+      "score": 3,
+      "ntitle": "without clarity act how far can sec go crypto custody",
       "coins": [],
-      "sentiment": "bearish",
+      "sentiment": "bullish",
       "is_regulation": true,
-      "agency": "EU"
-    },
-    {
-      "title": "Strategy Buys $24,100,000 in Bitcoin Amid Massive Price Drop",
-      "link": "https://dailyhodl.com/2026/12/07/strategy-buys-24100000-in-bitcoin-amid-massive-price-drop/",
-      "published_at": "2026-12-08T01:06:52+00:00",
-      "source": "dailyhodl.com",
-      "score": 1,
-      "ntitle": "strategy buys 24 100 000 bitcoin amid massive price drop",
-      "coins": [
-        "BTC"
-      ],
-      "sentiment": "bearish",
-      "is_regulation": false,
-      "agency": null
-    },
-    {
-      "title": "Bitcoin Developers Have a Plan B if AI or Quantum Computers Break Its Future Security",
-      "link": "https://decrypt.co/384846/bitcoin-developers-plan-b-quantum-computers-break-future-security",
-      "published_at": "2026-12-08T20:36:02+00:00",
-      "source": "decrypt.co",
-      "score": 2,
-      "ntitle": "bitcoin developers have plan b if ai or quantum computers break future security",
-      "coins": [
-        "BTC"
-      ],
-      "sentiment": "neutral",
-      "is_regulation": false,
-      "agency": null
+      "agency": "SEC"
     }
   ],
   "month": [
@@ -1032,16 +1069,14 @@
       "agency": null
     },
     {
-      "title": "CoinShares Forecasts Bitcoin Stuck in $60,000 to $90,000 Range Until Inflation Eases",
-      "link": "https://dailyhodl.com/2026/12/02/coinshares-forecasts-bitcoin-stuck-in-60000-to-90000-range-until-inflation-eases/",
-      "published_at": "2026-12-02T09:28:43+00:00",
+      "title": "NSA Pushes Urgent Post-Quantum Crypto Upgrade After AI Discoveries",
+      "link": "https://dailyhodl.com/2026/12/03/nsa-pushes-urgent-post-quantum-crypto-upgrade-after-ai-discoveries/",
+      "published_at": "2026-12-03T09:10:33+00:00",
       "source": "dailyhodl.com",
-      "score": 2,
-      "ntitle": "coinshares forecasts bitcoin stuck 60 000 90 000 range until inflation eases",
-      "coins": [
-        "BTC"
-      ],
-      "sentiment": "bearish",
+      "score": 5,
+      "ntitle": "nsa pushes urgent post quantum crypto upgrade after ai discoveries",
+      "coins": [],
+      "sentiment": "neutral",
       "is_regulation": false,
       "agency": null
     },
@@ -1144,13 +1179,15 @@
       "agency": "Treasury"
     },
     {
-      "title": "Android Malware Toolkit Set Up To Impersonate 182 Banks, Uses AI To Find Victims With the Most Money",
-      "link": "https://dailyhodl.com/2026/12/02/android-malware-toolkit-set-up-to-impersonate-182-banks-uses-ai-to-find-victims-with-the-most-money/",
-      "published_at": "2026-12-02T08:50:50+00:00",
+      "title": "CoinShares Forecasts Bitcoin Stuck in $60,000 to $90,000 Range Until Inflation Eases",
+      "link": "https://dailyhodl.com/2026/12/02/coinshares-forecasts-bitcoin-stuck-in-60000-to-90000-range-until-inflation-eases/",
+      "published_at": "2026-12-02T09:28:43+00:00",
       "source": "dailyhodl.com",
-      "score": 4,
-      "ntitle": "android malware toolkit set up impersonate 182 banks uses ai find victims most money",
-      "coins": [],
+      "score": 2,
+      "ntitle": "coinshares forecasts bitcoin stuck 60 000 90 000 range until inflation eases",
+      "coins": [
+        "BTC"
+      ],
       "sentiment": "bearish",
       "is_regulation": false,
       "agency": null
@@ -1182,34 +1219,67 @@
   ],
   "clusters": [
     {
-      "id": 5,
-      "title": "Jensen Huang resigns as NVIDIA CEO again, reportedly over conduct violations",
-      "link": "https://cryptobriefing.com/jensen-huang-resigns-as-nvidia-ceo-again-reportedly-over-conduct-violations/",
-      "source": "cryptobriefing.com",
-      "published_at": "2026-12-09T21:42:39+00:00",
-      "sentiment": "bullish",
-      "coins": [],
+      "id": 9,
+      "title": "Ripple (XRP) Price Predictions for this Week (December 10th)",
+      "link": "https://cryptopotato.com/ripple-xrp-price-predictions-for-this-week-december-10th/",
+      "source": "cryptopotato.com",
+      "published_at": "2026-12-10T09:46:20+00:00",
+      "sentiment": "neutral",
+      "coins": [
+        "XRP",
+        "HYPE"
+      ],
       "sources": [
-        "cryptobriefing.com"
+        "cryptopotato.com"
       ],
       "count": 2,
       "members": [
         {
-          "title": "Jensen Huang resigns as NVIDIA CEO again, reportedly over conduct violations",
-          "link": "https://cryptobriefing.com/jensen-huang-resigns-as-nvidia-ceo-again-reportedly-over-conduct-violations/",
-          "source": "cryptobriefing.com",
-          "published_at": "2026-12-09T21:42:39+00:00"
+          "title": "Hyperliquid (HYPE) Price Predictions for this Week (December 10th)",
+          "link": "https://cryptopotato.com/hyperliquid-hype-price-predictions-for-this-week-december-10th/",
+          "source": "cryptopotato.com",
+          "published_at": "2026-12-10T09:49:45+00:00"
         },
         {
-          "title": "Nvidia CEO Jensen Huang resigns effective Nov 11, 2026: SEC filing",
-          "link": "https://cryptobriefing.com/nvidia-ceo-jensen-huang-resigns-effective-nov-11-2026-sec-filing/",
-          "source": "cryptobriefing.com",
-          "published_at": "2026-12-09T21:42:35+00:00"
+          "title": "Ripple (XRP) Price Predictions for this Week (December 10th)",
+          "link": "https://cryptopotato.com/ripple-xrp-price-predictions-for-this-week-december-10th/",
+          "source": "cryptopotato.com",
+          "published_at": "2026-12-10T09:46:20+00:00"
         }
       ]
     },
     {
-      "id": 15,
+      "id": 2,
+      "title": "Vitalik Buterin Proposes Ethereum SHA3-384 Upgrade for Stronger Core Security",
+      "link": "https://blockonomi.com/vitalik-buterin-proposes-ethereum-sha3-384-upgrade-for-stronger-core-security/",
+      "source": "blockonomi.com",
+      "published_at": "2026-12-10T09:28:01+00:00",
+      "sentiment": "bullish",
+      "coins": [
+        "ETH"
+      ],
+      "sources": [
+        "beincrypto.com",
+        "blockonomi.com"
+      ],
+      "count": 2,
+      "members": [
+        {
+          "title": "Vitalik Buterin Proposes Ethereum SHA3-384 Upgrade for Stronger Core Security",
+          "link": "https://blockonomi.com/vitalik-buterin-proposes-ethereum-sha3-384-upgrade-for-stronger-core-security/",
+          "source": "blockonomi.com",
+          "published_at": "2026-12-10T09:28:01+00:00"
+        },
+        {
+          "title": "Vitalik Buterin Wants a Final Ethereum Hash Upgrade in 2027-2028",
+          "link": "https://beincrypto.com/vitalik-buterin-final-ethereum-hash-upgrade/",
+          "source": "beincrypto.com",
+          "published_at": "2026-12-10T06:58:14+00:00"
+        }
+      ]
+    },
+    {
+      "id": 17,
       "title": "🏴 Bitcoin's Quantum Game Plan",
       "link": "https://www.bankless.com/read/bitcoin-splits-its-quantum-problem-newsletter",
       "source": "bankless.com",
@@ -1236,115 +1306,57 @@
           "published_at": "2026-12-09T19:25:39+00:00"
         }
       ]
-    },
-    {
-      "id": 20,
-      "title": "Bitcoin Price Faces $61M Sell Wall at $52K as Fed Raises Interest Rates",
-      "link": "https://blockonomi.com/bitcoin-price-faces-61m-sell-wall-at-52k-as-fed-raises-interest-rates/",
-      "source": "blockonomi.com",
-      "published_at": "2026-12-09T19:26:55+00:00",
-      "sentiment": "bullish",
-      "coins": [
-        "BTC"
-      ],
-      "sources": [
-        "blockonomi.com",
-        "cryptopotato.com"
-      ],
-      "count": 2,
-      "members": [
-        {
-          "title": "Bitcoin Price Faces $61M Sell Wall at $52K as Fed Raises Interest Rates",
-          "link": "https://blockonomi.com/bitcoin-price-faces-61m-sell-wall-at-52k-as-fed-raises-interest-rates/",
-          "source": "blockonomi.com",
-          "published_at": "2026-12-09T19:26:55+00:00"
-        },
-        {
-          "title": "The Fed Raises Interest Rates, Bitcoin (BTC) Reacts",
-          "link": "https://cryptopotato.com/the-fed-raises-interest-rates-bitcoin-btc-reacts/",
-          "source": "cryptopotato.com",
-          "published_at": "2026-12-09T19:20:20+00:00"
-        }
-      ]
-    },
-    {
-      "id": 23,
-      "title": "Fed raises interest rates by 25 basis points, expects at least two more hikes next year",
-      "link": "https://www.coindesk.com/markets/2026/12/09/fed-raises-benchmark-interest-rates-by-25-basis-points-as-expected",
-      "source": "coindesk.com",
-      "published_at": "2026-12-09T18:59:39+00:00",
-      "sentiment": "neutral",
-      "coins": [],
-      "sources": [
-        "cointelegraph.com",
-        "coindesk.com"
-      ],
-      "count": 2,
-      "members": [
-        {
-          "title": "Fed raises interest rates by 25 basis points, expects at least two more hikes next year",
-          "link": "https://www.coindesk.com/markets/2026/12/09/fed-raises-benchmark-interest-rates-by-25-basis-points-as-expected",
-          "source": "coindesk.com",
-          "published_at": "2026-12-09T18:59:39+00:00"
-        },
-        {
-          "title": "Fed raises rates by 25 basis points, projects further hikes in 2027",
-          "link": "https://cointelegraph.com/news/fed-raises-interest-rates-25-basis-points-crypto-investors-eye-2027-outlook?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "source": "cointelegraph.com",
-          "published_at": "2026-12-09T19:05:45+00:00"
-        }
-      ]
     }
   ],
   "trending": [
     {
       "tag": "#Ai",
-      "count": 71,
+      "count": 72,
       "type": "topic",
       "pct": 100
     },
     {
       "tag": "#XRP",
-      "count": 38,
+      "count": 41,
       "type": "coin",
-      "pct": 54
+      "pct": 57
     },
     {
       "tag": "#Xrp",
       "count": 36,
       "type": "topic",
-      "pct": 51
-    },
-    {
-      "tag": "#Quantum",
-      "count": 26,
-      "type": "topic",
-      "pct": 37
+      "pct": 50
     },
     {
       "tag": "#Bitcoin",
-      "count": 25,
+      "count": 31,
       "type": "topic",
-      "pct": 35
+      "pct": 43
     },
     {
       "tag": "#BTC",
-      "count": 23,
+      "count": 28,
       "type": "coin",
-      "pct": 32
+      "pct": 39
+    },
+    {
+      "tag": "#Quantum",
+      "count": 24,
+      "type": "topic",
+      "pct": 33
     },
     {
       "tag": "#Defi",
-      "count": 18,
+      "count": 16,
       "type": "topic",
-      "pct": 25
+      "pct": 22
     },
     {
       "tag": "#ETH",
-      "count": 11,
+      "count": 13,
       "type": "coin",
-      "pct": 15
+      "pct": 18
     }
   ],
-  "generated_at": "2026-12-09T21:48:23.353622+00:00"
+  "generated_at": "2026-12-10T09:59:51.350824+00:00"
 }
