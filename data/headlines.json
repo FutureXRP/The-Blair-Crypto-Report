@@ -2,6 +2,96 @@
   "x_breaking": [],
   "breaking": [
     {
+      "title": "Brazil's Largest Crypto Exchange Resumes Withdrawals After $49 Million Hack",
+      "link": "https://beincrypto.com/mercado-bitcoin-restores-crypto-withdrawals-after-49m-hack/",
+      "published_at": "2026-12-18T01:00:00+00:00",
+      "source": "beincrypto.com",
+      "score": 1,
+      "ntitle": "brazil s largest crypto exchange resumes withdrawals after 49 million hack",
+      "coins": [],
+      "sentiment": "bearish",
+      "is_regulation": false,
+      "agency": null
+    },
+    {
+      "title": "8 Best P2P Crypto Exchanges by Fees and Escrow",
+      "link": "https://coincodecap.com/best-p2p-crypto-exchanges?utm_source=rss&utm_medium=rss&utm_campaign=best-p2p-crypto-exchanges",
+      "published_at": "2026-12-18T01:30:24.658593+00:00",
+      "source": "coincodecap.com",
+      "score": 3,
+      "ntitle": "8 best p2p crypto exchanges fees escrow",
+      "coins": [],
+      "sentiment": "neutral",
+      "is_regulation": false,
+      "agency": null
+    },
+    {
+      "title": "Coinbase plans to become the top financial account for AI agents",
+      "link": "https://cryptobriefing.com/coinbase-financial-account-ai-agents/",
+      "published_at": "2026-12-18T00:39:20+00:00",
+      "source": "cryptobriefing.com",
+      "score": 1,
+      "ntitle": "coinbase plans become top financial account ai agents",
+      "coins": [],
+      "sentiment": "neutral",
+      "is_regulation": false,
+      "agency": null
+    },
+    {
+      "title": "Zcash activates an opt-in quantum defense for its $8 billion public pool",
+      "link": "https://cryptoslate.com/zcash-activates-an-opt-in-quantum-defense-for-its-8-billion-public-pool/",
+      "published_at": "2026-12-18T01:10:45+00:00",
+      "source": "cryptoslate.com",
+      "score": 1,
+      "ntitle": "zcash activates opt quantum defense 8 billion public pool",
+      "coins": [],
+      "sentiment": "neutral",
+      "is_regulation": false,
+      "agency": null
+    },
+    {
+      "title": "S&P Global Ranks Ethereum Lowest Risk Among 4 Major Blockchains",
+      "link": "https://news.bitcoin.com/blockchain/sp-global-ranks-ethereum-lowest-risk-among-4-major-blockchains/",
+      "published_at": "2026-12-18T01:15:00+00:00",
+      "source": "news.bitcoin.com",
+      "score": 3,
+      "ntitle": "s p global ranks ethereum lowest risk among 4 major blockchains",
+      "coins": [
+        "ETH"
+      ],
+      "sentiment": "bearish",
+      "is_regulation": false,
+      "agency": null
+    },
+    {
+      "title": "US Banks Face AI-Assisted Cyberattacks, WSJ Reports",
+      "link": "https://thedefiant.io/frontier/ai/us-banks-face-ai-assisted-cyberattacks-wsj-reports",
+      "published_at": "2026-12-18T01:14:08+00:00",
+      "source": "thedefiant.io",
+      "score": 3,
+      "ntitle": "us banks face ai assisted cyberattacks wsj reports",
+      "coins": [],
+      "sentiment": "bearish",
+      "is_regulation": false,
+      "agency": null
+    }
+  ],
+  "day": [
+    {
+      "title": "There’s a $278M Bitcoin buy wall between $38K and $41K – The largest in 4 months",
+      "link": "https://ambcrypto.com/theres-a-278m-bitcoin-buy-wall-between-38k-and-41k-the-largest-in-4-months/",
+      "published_at": "2026-12-17T23:00:35+00:00",
+      "source": "ambcrypto.com",
+      "score": 2,
+      "ntitle": "there s 278m bitcoin buy wall between 38k 41k largest 4 months",
+      "coins": [
+        "BTC"
+      ],
+      "sentiment": "neutral",
+      "is_regulation": false,
+      "agency": null
+    },
+    {
       "title": "🏴 MEGA's Gray vs. AntSeed",
       "link": "https://www.bankless.com/read/how-megaeth-s-inference-market-stacks-up-newsletter",
       "published_at": "2026-12-17T21:25:37+00:00",
@@ -14,38 +104,90 @@
       "agency": null
     },
     {
-      "title": "United Airlines (UAL) Stock: Rises Ahead of January Coastliner Debut",
-      "link": "https://blockonomi.com/united-airlines-ual-stock-rises-ahead-of-january-coastliner-debut/",
-      "published_at": "2026-12-17T22:12:58+00:00",
+      "title": "US State Department Takes Systems Offline After Possible Breach, Weeks After Payment Platform Hack",
+      "link": "https://beincrypto.com/us-state-department-systems-offline-security-incident/",
+      "published_at": "2026-12-18T00:08:40+00:00",
+      "source": "beincrypto.com",
+      "score": 2,
+      "ntitle": "us state department takes systems offline after possible breach weeks after payment platform hack",
+      "coins": [],
+      "sentiment": "bearish",
+      "is_regulation": false,
+      "agency": null
+    },
+    {
+      "title": "Bitcoin Price Reclaims $45,000 After $500M Liquidation Wave",
+      "link": "https://bitcoinist.com/bitcoin-price-500m-liquidation-wave/",
+      "published_at": "2026-12-17T17:05:22+00:00",
+      "source": "bitcoinist.com",
+      "score": 3,
+      "ntitle": "bitcoin price reclaims 45 000 after 500m liquidation wave",
+      "coins": [
+        "BTC"
+      ],
+      "sentiment": "neutral",
+      "is_regulation": false,
+      "agency": null
+    },
+    {
+      "title": "Daniel Holbrook: Why Distressed Real Estate Capital Could Flow Into Bitcoin",
+      "link": "https://bitcoinmagazine.com/videos/daniel-holbrook-why-distressed-real-estate-capital-could-flow-into-bitcoin",
+      "published_at": "2026-12-17T22:27:14+00:00",
+      "source": "bitcoinmagazine.com",
+      "score": 1,
+      "ntitle": "daniel holbrook why distressed real estate capital could flow into bitcoin",
+      "coins": [
+        "BTC"
+      ],
+      "sentiment": "bearish",
+      "is_regulation": false,
+      "agency": null
+    },
+    {
+      "title": "GitHub Copilot Fusion: Model Selection and Key Updates from Copilot Day",
+      "link": "https://blockchain.news/news/github-copilot-fusion-model-selection-updates",
+      "published_at": "2026-12-18T00:28:20+00:00",
+      "source": "blockchain.news",
+      "score": 3,
+      "ntitle": "github copilot fusion model selection key updates copilot day",
+      "coins": [],
+      "sentiment": "neutral",
+      "is_regulation": false,
+      "agency": null
+    },
+    {
+      "title": "Coinbase Is Now an Agentic Finance Company, Says CEO Brian Armstrong",
+      "link": "https://blockonomi.com/coinbase-is-now-an-agentic-finance-company-says-ceo-brian-armstrong/",
+      "published_at": "2026-12-17T23:57:24+00:00",
       "source": "blockonomi.com",
-      "score": 5,
-      "ntitle": "united airlines ual stock rises ahead january coastliner debut",
+      "score": 1,
+      "ntitle": "coinbase now agentic finance company says ceo brian armstrong",
       "coins": [],
       "sentiment": "bullish",
       "is_regulation": false,
       "agency": null
     },
     {
-      "title": "FIFA confirms 2030 and 2034 men's World Cups will air on Netflix in the U.S.",
-      "link": "https://www.cnbc.com/2026/12/17/fifa-announces-2030-2034-mens-world-cups-will-air-on-netflix-in-us.html",
-      "published_at": "2026-12-17T22:00:01+00:00",
-      "source": "cnbc.com",
-      "score": 3,
-      "ntitle": "fifa confirms 2030 2034 men s world cups will air netflix u s",
+      "title": "EU 22nd Russia Sanctions Package Targets KuCoin, Kyrgyzstan-Based Crypto Providers",
+      "link": "https://www.chainalysis.com/blog/european-union-22nd-russia-sanctions-packages-crypto/",
+      "published_at": "2026-12-17T21:15:03+00:00",
+      "source": "chainalysis.com",
+      "score": 4,
+      "ntitle": "eu 22nd russia sanctions package targets kucoin kyrgyzstan based crypto providers",
       "coins": [],
-      "sentiment": "neutral",
-      "is_regulation": false,
-      "agency": null
+      "sentiment": "bearish",
+      "is_regulation": true,
+      "agency": "EU"
     },
     {
-      "title": "8 Best P2P Crypto Exchanges by Fees and Escrow",
-      "link": "https://coincodecap.com/best-p2p-crypto-exchanges?utm_source=rss&utm_medium=rss&utm_campaign=best-p2p-crypto-exchanges",
-      "published_at": "2026-12-17T22:16:40.408559+00:00",
-      "source": "coincodecap.com",
-      "score": 3,
-      "ntitle": "8 best p2p crypto exchanges fees escrow",
+      "title": "Elon Musk, SpaceXSI sued over Maryland man’s gambling addiction, suicide",
+      "link": "https://www.cnbc.com/2026/12/17/musk-spacexsi-gambling-suicide-lawsuit.html",
+      "published_at": "2026-12-17T23:33:36+00:00",
+      "source": "cnbc.com",
+      "score": 1,
+      "ntitle": "elon musk spacexsi sued over maryland man s gambling addiction suicide",
       "coins": [],
-      "sentiment": "neutral",
+      "sentiment": "bearish",
       "is_regulation": false,
       "agency": null
     },
@@ -62,129 +204,181 @@
       "agency": null
     },
     {
-      "title": "North Korean hackers’ record $8B haul, AI IPOs could hit crypto: Asia Express",
-      "link": "https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published_at": "2026-12-17T22:02:28+00:00",
+      "title": "KuCoin to challenge EU transaction ban under Russia sanctions",
+      "link": "https://coingape.com/kucoin-to-challenge-eu-transaction-ban-under-russia-sanctions/",
+      "published_at": "2026-12-17T16:29:16+00:00",
+      "source": "coingape.com",
+      "score": 1,
+      "ntitle": "kucoin challenge eu transaction ban under russia sanctions",
+      "coins": [],
+      "sentiment": "bearish",
+      "is_regulation": true,
+      "agency": "EU"
+    },
+    {
+      "title": "Block agrees to $964M penalty over Cash App anti-money laundering failures",
+      "link": "https://cointelegraph.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published_at": "2026-12-18T00:18:02+00:00",
       "source": "cointelegraph.com",
       "score": 1,
-      "ntitle": "north korean hackers record 8b haul ai ipos could hit crypto asia express",
+      "ntitle": "block agrees 964m penalty over cash app anti money laundering failures",
       "coins": [],
       "sentiment": "bearish",
       "is_regulation": false,
       "agency": null
     },
     {
-      "title": "Micron repurchased about $19 billion in stock after its buyback restriction ended",
-      "link": "https://cryptobriefing.com/micron-repurchases-19-billion-stock-buyback/",
-      "published_at": "2026-12-17T22:10:19+00:00",
+      "title": "Crypto bills in Russia and Brazil target 22% tax and investor funds",
+      "link": "https://crypto.news/russia-brazil-crypto-tax-custody-bills/",
+      "published_at": "2026-12-17T20:30:00+00:00",
+      "source": "crypto.news",
+      "score": 3,
+      "ntitle": "crypto bills russia brazil target 22 tax investor funds",
+      "coins": [],
+      "sentiment": "bearish",
+      "is_regulation": false,
+      "agency": null
+    },
+    {
+      "title": "Mistral, Nvidia release AI models matching larger ones on single H100 GPU",
+      "link": "https://cryptobriefing.com/mistral-nvidia-release-ai-models-matching-larger-ones-on-single-h100-gpu/",
+      "published_at": "2026-12-18T00:22:36+00:00",
       "source": "cryptobriefing.com",
-      "score": 2,
-      "ntitle": "micron repurchased about 19 billion stock after buyback restriction ended",
+      "score": 1,
+      "ntitle": "mistral nvidia release ai models matching larger ones single h100 gpu",
       "coins": [],
       "sentiment": "neutral",
       "is_regulation": false,
       "agency": null
     },
     {
-      "title": "SEC proposal gives Wall Street a $980,000 reason to favor one stablecoin over another",
-      "link": "https://cryptoslate.com/sec-proposal-gives-wall-street-a-980000-reason-to-favor-one-stablecoin-over-another/",
-      "published_at": "2026-12-17T21:30:02+00:00",
+      "title": "US Democrats Put ‘Anti-Crypto Army’ in Charge of Key Committees",
+      "link": "https://cryptopotato.com/us-democrats-put-anti-crypto-army-in-charge-of-key-committees/",
+      "published_at": "2026-12-17T22:37:14+00:00",
+      "source": "cryptopotato.com",
+      "score": 1,
+      "ntitle": "us democrats put anti crypto army charge key committees",
+      "coins": [],
+      "sentiment": "neutral",
+      "is_regulation": true,
+      "agency": "Regulatory"
+    },
+    {
+      "title": "Uphold’s new XRP yield product could leave users waiting days to recover their tokens",
+      "link": "https://cryptoslate.com/upholds-new-xrp-yield-product-could-leave-users-waiting-days-to-recover-their-tokens/",
+      "published_at": "2026-12-17T23:50:43+00:00",
       "source": "cryptoslate.com",
-      "score": 2,
-      "ntitle": "sec proposal gives wall street 980 000 reason favor one stablecoin over another",
-      "coins": [],
+      "score": 9,
+      "ntitle": "uphold s new xrp yield product could leave users waiting days recover their tokens",
+      "coins": [
+        "XRP"
+      ],
       "sentiment": "neutral",
       "is_regulation": false,
       "agency": null
     },
     {
-      "title": "Senate Panel Threatens to Compel Nvidia’s Board Chair to Testify Over AI Chip Exports to China",
-      "link": "https://decrypt.co/385333/senate-panel-threatens-nvidia-board-testify-ai-chip-exports-china",
-      "published_at": "2026-12-17T21:35:52+00:00",
+      "title": "$36,000 Drained From Wells Fargo Account Through Charges Hitting Up To 15 Times a Day: Report",
+      "link": "https://dailyhodl.com/2026/12/17/36000-drained-from-wells-fargo-account-through-charges-hitting-up-to-15-times-a-day-report/",
+      "published_at": "2026-12-17T15:27:40+00:00",
+      "source": "dailyhodl.com",
+      "score": 4,
+      "ntitle": "36 000 drained wells fargo account through charges hitting up 15 times day report",
+      "coins": [],
+      "sentiment": "bearish",
+      "is_regulation": false,
+      "agency": null
+    },
+    {
+      "title": "Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker’s Reviews Vendor",
+      "link": "https://decrypt.co/385337/ledger-customer-data-exposed-bitcoin-wallet-yotpo-breach",
+      "published_at": "2026-12-17T22:59:41+00:00",
       "source": "decrypt.co",
       "score": 2,
-      "ntitle": "senate panel threatens compel nvidia s board chair testify over ai chip exports china",
+      "ntitle": "ledger customer data exposed again this time through bitcoin wallet maker s reviews vendor",
+      "coins": [
+        "BTC"
+      ],
+      "sentiment": "bearish",
+      "is_regulation": false,
+      "agency": null
+    },
+    {
+      "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
+      "published_at": "2026-12-17T20:30:00+00:00",
+      "source": "federalreserve.gov",
+      "score": 7,
+      "ntitle": "federal reserve board invites comment proposal update more than 20 fixed dollar thresholds across banking regulations reflect changes economy",
       "coins": [],
       "sentiment": "bearish",
       "is_regulation": true,
-      "agency": "Congress"
+      "agency": "Fed"
     },
     {
-      "title": "Block to Pay $764.4 Million in Cash App Case After Credits",
-      "link": "https://thedefiant.io/converge/regulation/block-to-pay-764-4-million-in-cash-app-case-after-credits",
-      "published_at": "2026-12-17T22:03:19+00:00",
-      "source": "thedefiant.io",
+      "title": "Bitcoin rises over 4%, set for best day in over a week as risk sentiment surges",
+      "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-flat-below-45k-with-cbank-meetings-in-focus-5091553",
+      "published_at": "2026-12-17T22:44:26+00:00",
+      "source": "investing.com",
       "score": 1,
-      "ntitle": "block pay 764 4 million cash app case after credits",
-      "coins": [],
-      "sentiment": "neutral",
-      "is_regulation": false,
-      "agency": null
-    },
-    {
-      "title": "Forward Industries (FWDI) Stock: Solana Treasury Reaches 8.48 Million SOL and Q4 Profit Hits $389.7 Million",
-      "link": "https://blockonomi.com/forward-industries-fwdi-stock-solana-treasury-reaches-8-48-million-sol-and-q4-profit-hits-389-7-million/",
-      "published_at": "2026-12-17T21:55:13+00:00",
-      "source": "blockonomi.com",
-      "score": 10,
-      "ntitle": "forward industries fwdi stock solana treasury reaches 8 48 million sol q4 profit hits 389 7 million",
+      "ntitle": "bitcoin rises over 4 set best day over week risk sentiment surges",
       "coins": [
-        "SOL"
+        "BTC"
       ],
       "sentiment": "bullish",
-      "is_regulation": true,
-      "agency": "Treasury"
+      "is_regulation": false,
+      "agency": null
     },
     {
-      "title": "GOP military oversight chairman sold entire SpaceX stake as scrutiny of Musk mounts",
-      "link": "https://www.cnbc.com/2026/12/17/william-timmons-spacex-stock-sale-military-contracts.html",
-      "published_at": "2026-12-17T21:40:31+00:00",
-      "source": "cnbc.com",
-      "score": 2,
-      "ntitle": "gop military oversight chairman sold entire spacex stake scrutiny musk mounts",
+      "title": "DOJ Hits Jack Dorsey’s Block With $964 Million Criminal Resolution",
+      "link": "https://news.bitcoin.com/regulation-and-legal/doj-charges-cash-app-operator-block-in-964-million-criminal-resolution/",
+      "published_at": "2026-12-17T23:05:00+00:00",
+      "source": "news.bitcoin.com",
+      "score": 3,
+      "ntitle": "doj hits jack dorsey s block 964 million criminal resolution",
       "coins": [],
+      "sentiment": "neutral",
+      "is_regulation": false,
+      "agency": null
+    },
+    {
+      "title": "Binance Sets January 31 Target for Quantum Upgrades, Backs $10M Fund",
+      "link": "https://www.newsbtc.com/crypto-news/binance-quantum-security-plan/",
+      "published_at": "2026-12-17T17:07:28+00:00",
+      "source": "newsbtc.com",
+      "score": 3,
+      "ntitle": "binance sets january 31 target quantum upgrades backs 10m fund",
+      "coins": [
+        "BNB"
+      ],
       "sentiment": "bullish",
       "is_regulation": false,
       "agency": null
     },
     {
-      "title": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published_at": "2026-12-17T21:59:21+00:00",
-      "source": "cointelegraph.com",
-      "score": 4,
-      "ntitle": "here s what happened crypto today",
-      "coins": [],
-      "sentiment": "neutral",
-      "is_regulation": false,
-      "agency": null
-    },
-    {
-      "title": "Google teams with Intel, Nvidia and Apple to speed up on-device AI",
-      "link": "https://cryptobriefing.com/google-intel-nvidia-apple-on-device-ai/",
-      "published_at": "2026-12-17T22:09:07+00:00",
-      "source": "cryptobriefing.com",
-      "score": 1,
-      "ntitle": "google teams intel nvidia apple speed up device ai",
-      "coins": [],
-      "sentiment": "neutral",
-      "is_regulation": false,
-      "agency": null
-    },
-    {
-      "title": "FTC, DOJ Say ‘Reverse Acquihires’ Can Require Filings",
-      "link": "https://thedefiant.io/frontier/regulation/ftc-doj-say-reverse-acquihires-can-require-filings",
-      "published_at": "2026-12-17T21:24:52+00:00",
+      "title": "FBI Warns of North Korean Job Scam Targeting Crypto Staff",
+      "link": "https://thedefiant.io/news/security/fbi-warns-of-north-korean-job-scam-targeting-crypto-staff",
+      "published_at": "2026-12-17T23:46:29+00:00",
       "source": "thedefiant.io",
-      "score": 1,
-      "ntitle": "ftc doj say reverse acquihires can require filings",
+      "score": 3,
+      "ntitle": "fbi warns north korean job scam targeting crypto staff",
       "coins": [],
-      "sentiment": "neutral",
+      "sentiment": "bearish",
       "is_regulation": false,
       "agency": null
-    }
-  ],
-  "day": [
+    },
+    {
+      "title": "Justin Drake and Antonio Sanso Flag New AI-Assisted Elliptic Curve Attack",
+      "link": "https://unchainedcrypto.com/justin-drake-says-ethereum-foundation-team-has-an-unreleased-elliptic-curve-attack/",
+      "published_at": "2026-12-17T18:00:32+00:00",
+      "source": "unchainedcrypto.com",
+      "score": 3,
+      "ntitle": "justin drake antonio sanso flag new ai assisted elliptic curve attack",
+      "coins": [],
+      "sentiment": "bearish",
+      "is_regulation": false,
+      "agency": null
+    },
     {
       "title": "Solana’s worst year yet? SOL faces historic losses despite growing institutional interest",
       "link": "https://ambcrypto.com/solanas-worst-year-yet-sol-faces-historic-losses-despite-growing-institutional-interest/",
@@ -212,28 +406,26 @@
       "agency": null
     },
     {
-      "title": "Micron Stock Falls 5% Despite Record Quarter and $36 Billion Buyback",
-      "link": "https://beincrypto.com/micron-earnings-record-36-billion-buyback/",
-      "published_at": "2026-12-17T21:13:33+00:00",
+      "title": "Too Soon to Buy Nvidia Stock? Investors Bet On Another Jensen Huang CEO Exit",
+      "link": "https://beincrypto.com/nvidia-stock-jensen-huang-exit-odds/",
+      "published_at": "2026-12-17T22:00:00+00:00",
       "source": "beincrypto.com",
       "score": 1,
-      "ntitle": "micron stock falls 5 despite record quarter 36 billion buyback",
+      "ntitle": "too soon buy nvidia stock investors bet another jensen huang ceo exit",
       "coins": [],
-      "sentiment": "neutral",
+      "sentiment": "bullish",
       "is_regulation": false,
       "agency": null
     },
     {
-      "title": "Bitcoin Price Reclaims $45,000 After $500M Liquidation Wave",
-      "link": "https://bitcoinist.com/bitcoin-price-500m-liquidation-wave/",
-      "published_at": "2026-12-17T17:05:22+00:00",
+      "title": "BitGo CEO’s 3 Key Crypto Wallet Plan Targets AI and Quantum Attacks",
+      "link": "https://bitcoinist.com/bitgo-crypto-wallet-quantum-threat/",
+      "published_at": "2026-12-17T14:07:35+00:00",
       "source": "bitcoinist.com",
-      "score": 3,
-      "ntitle": "bitcoin price reclaims 45 000 after 500m liquidation wave",
-      "coins": [
-        "BTC"
-      ],
-      "sentiment": "neutral",
+      "score": 1,
+      "ntitle": "bitgo ceo s 3 key crypto wallet plan targets ai quantum attacks",
+      "coins": [],
+      "sentiment": "bearish",
       "is_regulation": false,
       "agency": null
     },
@@ -252,319 +444,13 @@
       "agency": "Fed"
     },
     {
-      "title": "Binance Expands to Multi-Asset Trading with Stocks and ETFs",
-      "link": "https://blockchain.news/news/binance-multi-asset-trading-stocks-etfs",
-      "published_at": "2026-12-17T20:49:03+00:00",
+      "title": "Circle Launches PQ Registry for Post-Quantum Wallet Key Records",
+      "link": "https://blockchain.news/news/circle-launches-pq-registry-post-quantum-wallets",
+      "published_at": "2026-12-18T00:27:20+00:00",
       "source": "blockchain.news",
-      "score": 5,
-      "ntitle": "binance expands multi asset trading stocks etfs",
-      "coins": [
-        "BNB"
-      ],
-      "sentiment": "bullish",
-      "is_regulation": false,
-      "agency": null
-    },
-    {
-      "title": "Micron (MU) Stock: Rally as $25B Chip Project Promises 18,000 Jobs",
-      "link": "https://blockonomi.com/micron-mu-stock-rally-as-25b-chip-project-promises-18000-jobs/",
-      "published_at": "2026-12-17T20:55:08+00:00",
-      "source": "blockonomi.com",
-      "score": 1,
-      "ntitle": "micron mu stock rally 25b chip project promises 18 000 jobs",
+      "score": 10,
+      "ntitle": "circle launches pq registry post quantum wallet key records",
       "coins": [],
-      "sentiment": "bullish",
-      "is_regulation": false,
-      "agency": null
-    },
-    {
-      "title": "EU 22nd Russia Sanctions Package Targets KuCoin, Kyrgyzstan-Based Crypto Providers",
-      "link": "https://www.chainalysis.com/blog/european-union-22nd-russia-sanctions-packages-crypto/",
-      "published_at": "2026-12-17T21:15:03+00:00",
-      "source": "chainalysis.com",
-      "score": 4,
-      "ntitle": "eu 22nd russia sanctions package targets kucoin kyrgyzstan based crypto providers",
-      "coins": [],
-      "sentiment": "bearish",
-      "is_regulation": true,
-      "agency": "EU"
-    },
-    {
-      "title": "Chipotle’s removal of nonstick grill liners may be a tougher sell for other chains",
-      "link": "https://www.cnbc.com/2026/12/17/chipotle-nonstick-grill-liners.html",
-      "published_at": "2026-12-17T14:46:22+00:00",
-      "source": "cnbc.com",
-      "score": 2,
-      "ntitle": "chipotle s removal nonstick grill liners may be tougher sell other chains",
-      "coins": [],
-      "sentiment": "neutral",
-      "is_regulation": false,
-      "agency": null
-    },
-    {
-      "title": "UBS joins stablecoin reserve race with new fund, plans tokenized shares for 2027",
-      "link": "https://www.coindesk.com/business/2026/12/17/ubs-joins-stablecoin-reserve-race-with-new-fund-plans-tokenized-shares-for-2027",
-      "published_at": "2026-12-17T20:44:33+00:00",
-      "source": "coindesk.com",
-      "score": 6,
-      "ntitle": "ubs joins stablecoin reserve race new fund plans tokenized shares 2027",
-      "coins": [],
-      "sentiment": "neutral",
-      "is_regulation": false,
-      "agency": null
-    },
-    {
-      "title": "KuCoin to challenge EU transaction ban under Russia sanctions",
-      "link": "https://coingape.com/kucoin-to-challenge-eu-transaction-ban-under-russia-sanctions/",
-      "published_at": "2026-12-17T16:29:16+00:00",
-      "source": "coingape.com",
-      "score": 1,
-      "ntitle": "kucoin challenge eu transaction ban under russia sanctions",
-      "coins": [],
-      "sentiment": "bearish",
-      "is_regulation": true,
-      "agency": "EU"
-    },
-    {
-      "title": "Pepe extends recovery as futures inflows hit $40 million",
-      "link": "https://coinjournal.net/news/pepe-extends-recovery-as-futures-inflows-hit-40-million/",
-      "published_at": "2026-12-17T07:17:12+00:00",
-      "source": "coinjournal.net",
-      "score": 1,
-      "ntitle": "pepe extends recovery futures inflows hit 40 million",
-      "coins": [
-        "PEPE"
-      ],
-      "sentiment": "bullish",
-      "is_regulation": false,
-      "agency": null
-    },
-    {
-      "title": "Japan’s megabanks near stablecoin trading approval: Report",
-      "link": "https://cointelegraph.com/news/japans-megabanks-stablecoin-trading-approval-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published_at": "2026-12-17T20:55:43+00:00",
-      "source": "cointelegraph.com",
-      "score": 5,
-      "ntitle": "japan s megabanks near stablecoin trading approval report",
-      "coins": [
-        "NEAR"
-      ],
-      "sentiment": "neutral",
-      "is_regulation": true,
-      "agency": "Regulatory"
-    },
-    {
-      "title": "Crypto bills in Russia and Brazil target 22% tax and investor funds",
-      "link": "https://crypto.news/russia-brazil-crypto-tax-custody-bills/",
-      "published_at": "2026-12-17T20:30:00+00:00",
-      "source": "crypto.news",
-      "score": 3,
-      "ntitle": "crypto bills russia brazil target 22 tax investor funds",
-      "coins": [],
-      "sentiment": "bearish",
-      "is_regulation": false,
-      "agency": null
-    },
-    {
-      "title": "Micron expects tight memory supply through 2027 and 2028",
-      "link": "https://cryptobriefing.com/micron-tight-memory-supply-2027-2028/",
-      "published_at": "2026-12-17T21:16:54+00:00",
-      "source": "cryptobriefing.com",
-      "score": 1,
-      "ntitle": "micron expects tight memory supply through 2027 2028",
-      "coins": [],
-      "sentiment": "neutral",
-      "is_regulation": false,
-      "agency": null
-    },
-    {
-      "title": "SEC Clarifies Why Certain DeFi Lending Pools Are Not Securities",
-      "link": "https://cryptopotato.com/sec-clarifies-why-certain-defi-lending-pools-are-not-securities/",
-      "published_at": "2026-12-17T21:04:08+00:00",
-      "source": "cryptopotato.com",
-      "score": 3,
-      "ntitle": "sec clarifies why certain defi lending pools not securities",
-      "coins": [],
-      "sentiment": "neutral",
-      "is_regulation": false,
-      "agency": null
-    },
-    {
-      "title": "Crypto firms take nearly five hours to disclose major hacks in a record $9.6 billion year for theft",
-      "link": "https://cryptoslate.com/crypto-firms-take-nearly-five-hours-to-disclose-major-hacks-in-a-record-9-6-billion-year-for-theft/",
-      "published_at": "2026-12-17T20:20:57+00:00",
-      "source": "cryptoslate.com",
-      "score": 2,
-      "ntitle": "crypto firms take nearly five hours disclose major hacks record 9 6 billion year theft",
-      "coins": [],
-      "sentiment": "neutral",
-      "is_regulation": false,
-      "agency": null
-    },
-    {
-      "title": "$36,000 Drained From Wells Fargo Account Through Charges Hitting Up To 15 Times a Day: Report",
-      "link": "https://dailyhodl.com/2026/12/17/36000-drained-from-wells-fargo-account-through-charges-hitting-up-to-15-times-a-day-report/",
-      "published_at": "2026-12-17T15:27:40+00:00",
-      "source": "dailyhodl.com",
-      "score": 4,
-      "ntitle": "36 000 drained wells fargo account through charges hitting up 15 times day report",
-      "coins": [],
-      "sentiment": "bearish",
-      "is_regulation": false,
-      "agency": null
-    },
-    {
-      "title": "Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
-      "link": "https://decrypt.co/385319/brazil-mercado-bitcoin-reopens-crypto-withdrawals-six-weeks-after-hack",
-      "published_at": "2026-12-17T20:05:41+00:00",
-      "source": "decrypt.co",
-      "score": 1,
-      "ntitle": "brazil s mercado bitcoin reopens crypto withdrawals six weeks after hack",
-      "coins": [
-        "BTC"
-      ],
-      "sentiment": "bearish",
-      "is_regulation": false,
-      "agency": null
-    },
-    {
-      "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
-      "published_at": "2026-12-17T20:30:00+00:00",
-      "source": "federalreserve.gov",
-      "score": 7,
-      "ntitle": "federal reserve board invites comment proposal update more than 20 fixed dollar thresholds across banking regulations reflect changes economy",
-      "coins": [],
-      "sentiment": "bearish",
-      "is_regulation": true,
-      "agency": "Fed"
-    },
-    {
-      "title": "ALKN Admitted to Trading on Bitfinex Securities El Salvador",
-      "link": "https://www.investing.com/news/cryptocurrency-news/alkn-admitted-to-trading-on-bitfinex-securities-el-salvador-5093224",
-      "published_at": "2026-12-17T17:27:26+00:00",
-      "source": "investing.com",
-      "score": 1,
-      "ntitle": "alkn admitted trading bitfinex securities el salvador",
-      "coins": [],
-      "sentiment": "neutral",
-      "is_regulation": false,
-      "agency": null
-    },
-    {
-      "title": "How Binance Plans to Protect Billions in Crypto From Quantum Threats",
-      "link": "https://news.bitcoin.com/security/how-binance-plans-protect-billions-crypto-quantum-threats/",
-      "published_at": "2026-12-17T21:15:00+00:00",
-      "source": "news.bitcoin.com",
-      "score": 3,
-      "ntitle": "how binance plans protect billions crypto quantum threats",
-      "coins": [
-        "BNB"
-      ],
-      "sentiment": "bearish",
-      "is_regulation": false,
-      "agency": null
-    },
-    {
-      "title": "Binance Sets January 31 Target for Quantum Upgrades, Backs $10M Fund",
-      "link": "https://www.newsbtc.com/crypto-news/binance-quantum-security-plan/",
-      "published_at": "2026-12-17T17:07:28+00:00",
-      "source": "newsbtc.com",
-      "score": 3,
-      "ntitle": "binance sets january 31 target quantum upgrades backs 10m fund",
-      "coins": [
-        "BNB"
-      ],
-      "sentiment": "bullish",
-      "is_regulation": false,
-      "agency": null
-    },
-    {
-      "title": "Microsoft Skipped Copilot Seat Count in October Earnings",
-      "link": "https://thedefiant.io/frontier/ai/microsoft-skipped-copilot-seat-count-in-october-earnings",
-      "published_at": "2026-12-17T21:14:35+00:00",
-      "source": "thedefiant.io",
-      "score": 3,
-      "ntitle": "microsoft skipped copilot seat count october earnings",
-      "coins": [],
-      "sentiment": "bullish",
-      "is_regulation": false,
-      "agency": null
-    },
-    {
-      "title": "Justin Drake and Antonio Sanso Flag New AI-Assisted Elliptic Curve Attack",
-      "link": "https://unchainedcrypto.com/justin-drake-says-ethereum-foundation-team-has-an-unreleased-elliptic-curve-attack/",
-      "published_at": "2026-12-17T18:00:32+00:00",
-      "source": "unchainedcrypto.com",
-      "score": 3,
-      "ntitle": "justin drake antonio sanso flag new ai assisted elliptic curve attack",
-      "coins": [],
-      "sentiment": "bearish",
-      "is_regulation": false,
-      "agency": null
-    },
-    {
-      "title": "Why GRAM’s 6.9% gain might be a liquidity sweep, not a price recovery",
-      "link": "https://ambcrypto.com/why-grams-6-9-gain-might-be-a-liquidity-sweep-not-a-price-recovery/",
-      "published_at": "2026-12-17T14:00:05+00:00",
-      "source": "ambcrypto.com",
-      "score": 1,
-      "ntitle": "why gram s 6 9 gain might be liquidity sweep not price recovery",
-      "coins": [],
-      "sentiment": "bullish",
-      "is_regulation": false,
-      "agency": null
-    },
-    {
-      "title": "S&P Ranks Ethereum the Lowest-Risk Chain for Onchain Vaults",
-      "link": "https://www.bankless.com/read/news/sp-ranks-ethereum-the-lowest-risk-chain-for-onchain-vaults",
-      "published_at": "2026-12-17T18:29:09+00:00",
-      "source": "bankless.com",
-      "score": 3,
-      "ntitle": "s p ranks ethereum lowest risk chain onchain vaults",
-      "coins": [
-        "ETH"
-      ],
-      "sentiment": "bearish",
-      "is_regulation": false,
-      "agency": null
-    },
-    {
-      "title": "3 Reasons Behind Today's Crypto Rally As Bitcoin Jumps 8%",
-      "link": "https://beincrypto.com/why-is-bitcoin-up-today-rally/",
-      "published_at": "2026-12-17T21:03:55+00:00",
-      "source": "beincrypto.com",
-      "score": 1,
-      "ntitle": "3 reasons behind today s crypto rally bitcoin jumps 8",
-      "coins": [
-        "BTC"
-      ],
-      "sentiment": "bullish",
-      "is_regulation": false,
-      "agency": null
-    },
-    {
-      "title": "BitGo CEO’s 3 Key Crypto Wallet Plan Targets AI and Quantum Attacks",
-      "link": "https://bitcoinist.com/bitgo-crypto-wallet-quantum-threat/",
-      "published_at": "2026-12-17T14:07:35+00:00",
-      "source": "bitcoinist.com",
-      "score": 1,
-      "ntitle": "bitgo ceo s 3 key crypto wallet plan targets ai quantum attacks",
-      "coins": [],
-      "sentiment": "bearish",
-      "is_regulation": false,
-      "agency": null
-    },
-    {
-      "title": "Bitcoin Price Soars Above $46,000 as Strategy (MSTR) and Strive (ASST) Jump 10%",
-      "link": "https://bitcoinmagazine.com/markets/bitcoin-price-soars-above-46000",
-      "published_at": "2026-12-17T19:19:08+00:00",
-      "source": "bitcoinmagazine.com",
-      "score": 1,
-      "ntitle": "bitcoin price soars above 46 000 strategy mstr strive asst jump 10",
-      "coins": [
-        "BTC"
-      ],
       "sentiment": "bullish",
       "is_regulation": false,
       "agency": null
@@ -572,15 +458,13 @@
   ],
   "week": [
     {
-      "title": "Stellar’s holders are almost at a break-even, but XLM’s price chart is still bearish",
-      "link": "https://ambcrypto.com/stellars-holders-are-almost-at-a-break-even-but-xlms-price-chart-is-still-bearish/",
-      "published_at": "2026-12-16T21:00:55+00:00",
+      "title": "Can ‘quantum-ready’ Bittensor defend weekly floor after TAO’s 11-week drawdown?",
+      "link": "https://ambcrypto.com/can-quantum-ready-bittensor-defend-weekly-floor-after-taos-11-week-drawdown/",
+      "published_at": "2026-12-17T01:00:38+00:00",
       "source": "ambcrypto.com",
-      "score": 9,
-      "ntitle": "stellar s holders almost break even but xlm s price chart still bearish",
-      "coins": [
-        "XLM"
-      ],
+      "score": 1,
+      "ntitle": "can quantum ready bittensor defend weekly floor after tao s 11 week drawdown",
+      "coins": [],
       "sentiment": "bearish",
       "is_regulation": false,
       "agency": null
@@ -666,30 +550,13 @@
       "agency": null
     },
     {
-      "title": "Dogecoin holds near $0.044 as futures OI surges by 610 million DOGE",
-      "link": "https://coinjournal.net/news/dogecoin-holds-near-0-044-as-futures-oi-surges-by-610-million-doge/",
-      "published_at": "2026-12-16T07:07:59+00:00",
-      "source": "coinjournal.net",
-      "score": 1,
-      "ntitle": "dogecoin holds near 0 044 futures oi surges 610 million doge",
-      "coins": [
-        "DOGE",
-        "NEAR"
-      ],
-      "sentiment": "bullish",
-      "is_regulation": false,
-      "agency": null
-    },
-    {
-      "title": "Bitcoin mining could make a comeback as AI economics shift: Schwab strategist",
-      "link": "https://cointelegraph.com/interview/bitcoin-mining-comeback-ai-economics-shift-schwab-strategist?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published_at": "2026-12-16T21:44:46+00:00",
+      "title": "SEC staff says certain DeFi lending activities don’t require registration",
+      "link": "https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published_at": "2026-12-17T00:44:15+00:00",
       "source": "cointelegraph.com",
-      "score": 1,
-      "ntitle": "bitcoin mining could make comeback ai economics shift schwab strategist",
-      "coins": [
-        "BTC"
-      ],
+      "score": 3,
+      "ntitle": "sec staff says certain defi lending activities don t require registration",
+      "coins": [],
       "sentiment": "neutral",
       "is_regulation": false,
       "agency": null
@@ -709,16 +576,16 @@
       "agency": null
     },
     {
-      "title": "Zebra 8.0.0: What Zcash Users Need to Know Before NU8",
-      "link": "https://cryptopotato.com/zebra-8-0-0-what-zcash-users-need-to-know-before-nu8/",
-      "published_at": "2026-12-16T21:08:32+00:00",
+      "title": "CFTC Plan for Leveraged Crypto Trading Wins Coinbase Support",
+      "link": "https://cryptopotato.com/cftc-plan-for-leveraged-crypto-trading-wins-coinbase-support/",
+      "published_at": "2026-12-16T22:41:49+00:00",
       "source": "cryptopotato.com",
       "score": 1,
-      "ntitle": "zebra 8 0 0 what zcash users need know before nu8",
+      "ntitle": "cftc plan leveraged crypto trading wins coinbase support",
       "coins": [],
       "sentiment": "neutral",
-      "is_regulation": false,
-      "agency": null
+      "is_regulation": true,
+      "agency": "CFTC"
     },
     {
       "title": "Crypto Fear and Greed Index Registers Extreme Low of 6, Signaling Deep Market Anxiety",
@@ -757,12 +624,12 @@
       "agency": "Fed"
     },
     {
-      "title": "Bitcoin analysis: Key support levels and downside targets amid ongoing decline",
-      "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-analysis-key-support-levels-and-downside-targets-amid-ongoing-decline-93CH-5090134",
-      "published_at": "2026-12-16T13:42:54+00:00",
+      "title": "Bitcoin slips as reinforced U.S. rate hike odds offset solid risk sentiment",
+      "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-pinned-below-45k-amid-little-relief-from-rate-hike-jitters-5088819",
+      "published_at": "2026-12-16T22:39:14+00:00",
       "source": "investing.com",
       "score": 1,
-      "ntitle": "bitcoin analysis key support levels downside targets amid ongoing decline",
+      "ntitle": "bitcoin slips reinforced u s rate hike odds offset solid risk sentiment",
       "coins": [
         "BTC"
       ],
@@ -825,14 +692,14 @@
       "agency": "SEC"
     },
     {
-      "title": "X Opens Its Payments Service to All Eligible US Users",
-      "link": "https://thedefiant.io/converge/tradfi-and-fintech/x-opens-its-payments-service-to-all-eligible-us-users",
-      "published_at": "2026-12-16T22:16:52+00:00",
+      "title": "Ex-OpenAI and Anthropic Staff Question Safety Decisions",
+      "link": "https://thedefiant.io/frontier/ai/ex-openai-and-anthropic-staff-question-safety-decisions",
+      "published_at": "2026-12-17T00:41:25+00:00",
       "source": "thedefiant.io",
-      "score": 1,
-      "ntitle": "x opens payments service all eligible us users",
+      "score": 3,
+      "ntitle": "ex openai anthropic staff question safety decisions",
       "coins": [],
-      "sentiment": "neutral",
+      "sentiment": "bullish",
       "is_regulation": false,
       "agency": null
     },
@@ -849,16 +716,16 @@
       "agency": null
     },
     {
-      "title": "Chainlink just put NYSE data on-chain: LINK is still 70% below its ATH",
-      "link": "https://ambcrypto.com/chainlink-just-put-nyse-data-on-chain-link-is-still-70-below-its-ath/",
-      "published_at": "2026-12-16T19:00:03+00:00",
+      "title": "60.7% of Bitcoin’s supply is now underwater – The highest in 11 years",
+      "link": "https://ambcrypto.com/60-7-of-bitcoins-supply-is-now-underwater-the-highest-in-11-years/",
+      "published_at": "2026-12-16T23:00:14+00:00",
       "source": "ambcrypto.com",
-      "score": 10,
-      "ntitle": "chainlink just put nyse data chain link still 70 below ath",
+      "score": 5,
+      "ntitle": "60 7 bitcoin s supply now underwater highest 11 years",
       "coins": [
-        "LINK"
+        "BTC"
       ],
-      "sentiment": "bullish",
+      "sentiment": "neutral",
       "is_regulation": false,
       "agency": null
     },
@@ -929,27 +796,12 @@
       "agency": null
     },
     {
-      "title": "Pi Network holds near $0.053 as DataLab hype fades; bears threaten further losses",
-      "link": "https://coinjournal.net/news/pi-network-holds-near-0-053-as-datalab-hype-fades-bears-threaten-further-losses/",
-      "published_at": "2026-12-16T07:05:00+00:00",
-      "source": "coinjournal.net",
-      "score": 2,
-      "ntitle": "pi network holds near 0 053 datalab hype fades bears threaten further losses",
-      "coins": [
-        "HYPE",
-        "NEAR"
-      ],
-      "sentiment": "bearish",
-      "is_regulation": false,
-      "agency": null
-    },
-    {
-      "title": "Commodity markets split on 24/7 trading as crypto platforms gain ground",
-      "link": "https://cointelegraph.com/news/commodity-markets-split-24-trading-crypto-platforms-gain-ground?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published_at": "2026-12-16T21:19:53+00:00",
+      "title": "Robinhood joins crypto firms seeking US national bank charters",
+      "link": "https://cointelegraph.com/news/robinhood-joins-crypto-firms-seeking-us-national-bank-charters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published_at": "2026-12-16T23:54:23+00:00",
       "source": "cointelegraph.com",
-      "score": 1,
-      "ntitle": "commodity markets split 24 7 trading crypto platforms gain ground",
+      "score": 3,
+      "ntitle": "robinhood joins crypto firms seeking us national bank charters",
       "coins": [],
       "sentiment": "bearish",
       "is_regulation": false,
@@ -966,6 +818,30 @@
         "BTC"
       ],
       "sentiment": "bullish",
+      "is_regulation": false,
+      "agency": null
+    },
+    {
+      "title": "Zebra 8.0.0: What Zcash Users Need to Know Before NU8",
+      "link": "https://cryptopotato.com/zebra-8-0-0-what-zcash-users-need-to-know-before-nu8/",
+      "published_at": "2026-12-16T21:08:32+00:00",
+      "source": "cryptopotato.com",
+      "score": 1,
+      "ntitle": "zebra 8 0 0 what zcash users need know before nu8",
+      "coins": [],
+      "sentiment": "neutral",
+      "is_regulation": false,
+      "agency": null
+    },
+    {
+      "title": "NOWPayments Adds Merchant-Defined Crypto Payment Security Rules for Payouts",
+      "link": "https://dailyhodl.com/2026/12/15/nowpayments-adds-merchant-defined-crypto-payment-security-rules-for-payouts/",
+      "published_at": "2026-12-15T12:06:16+00:00",
+      "source": "dailyhodl.com",
+      "score": 3,
+      "ntitle": "nowpayments adds merchant defined crypto payment security rules payouts",
+      "coins": [],
+      "sentiment": "neutral",
       "is_regulation": false,
       "agency": null
     }
@@ -1159,35 +1035,7 @@
   ],
   "clusters": [
     {
-      "id": 6,
-      "title": "Micron repurchased about $19 billion in stock after its buyback restriction ended",
-      "link": "https://cryptobriefing.com/micron-repurchases-19-billion-stock-buyback/",
-      "source": "cryptobriefing.com",
-      "published_at": "2026-12-17T22:10:19+00:00",
-      "sentiment": "neutral",
-      "coins": [],
-      "sources": [
-        "cryptobriefing.com",
-        "beincrypto.com"
-      ],
-      "count": 2,
-      "members": [
-        {
-          "title": "Micron repurchased about $19 billion in stock after its buyback restriction ended",
-          "link": "https://cryptobriefing.com/micron-repurchases-19-billion-stock-buyback/",
-          "source": "cryptobriefing.com",
-          "published_at": "2026-12-17T22:10:19+00:00"
-        },
-        {
-          "title": "Micron Stock Falls 5% Despite Record Quarter and $36 Billion Buyback",
-          "link": "https://beincrypto.com/micron-earnings-record-36-billion-buyback/",
-          "source": "beincrypto.com",
-          "published_at": "2026-12-17T21:13:33+00:00"
-        }
-      ]
-    },
-    {
-      "id": 21,
+      "id": 13,
       "title": "EU 22nd Russia Sanctions Package Targets KuCoin, Kyrgyzstan-Based Crypto Providers",
       "link": "https://www.chainalysis.com/blog/european-union-22nd-russia-sanctions-packages-crypto/",
       "source": "chainalysis.com",
@@ -1195,8 +1043,8 @@
       "sentiment": "bearish",
       "coins": [],
       "sources": [
-        "coingape.com",
-        "chainalysis.com"
+        "chainalysis.com",
+        "coingape.com"
       ],
       "count": 2,
       "members": [
@@ -1218,43 +1066,43 @@
   "trending": [
     {
       "tag": "#Ai",
-      "count": 76,
+      "count": 80,
       "type": "topic",
       "pct": 100
     },
     {
       "tag": "#Defi",
-      "count": 30,
+      "count": 31,
       "type": "topic",
       "pct": 39
     },
     {
       "tag": "#Bitcoin",
-      "count": 25,
+      "count": 27,
       "type": "topic",
-      "pct": 33
+      "pct": 34
     },
     {
       "tag": "#BTC",
       "count": 22,
       "type": "coin",
-      "pct": 29
+      "pct": 28
     },
     {
       "tag": "#Quantum",
       "count": 19,
       "type": "topic",
-      "pct": 25
+      "pct": 24
     },
     {
       "tag": "#ETH",
-      "count": 16,
+      "count": 17,
       "type": "coin",
       "pct": 21
     },
     {
       "tag": "#Ethereum",
-      "count": 15,
+      "count": 16,
       "type": "topic",
       "pct": 20
     },
@@ -1262,8 +1110,8 @@
       "tag": "#XRP",
       "count": 13,
       "type": "coin",
-      "pct": 17
+      "pct": 16
     }
   ],
-  "generated_at": "2026-12-17T22:17:24.264565+00:00"
+  "generated_at": "2026-12-18T01:31:07.768825+00:00"
 }
