@@ -1,5 +1,52 @@
 [
   {
+    "title": "Kyrgyzstan’s crypto ambitions collide with Europe’s war on Russian sanctions evasion",
+    "link": "https://cryptoslate.com/kyrgyzstans-crypto-ambitions-collide-with-europes-war-on-russian-sanctions-evasion/",
+    "source": "cryptoslate.com",
+    "published_at": "2026-12-21T09:05:36+00:00",
+    "agency": "EU",
+    "sentiment": "bearish",
+    "coins": []
+  },
+  {
+    "title": "Treasury yields hold steady as holiday-shortened week begins",
+    "link": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
+    "source": "cnbc.com",
+    "published_at": "2026-12-21T08:41:15+00:00",
+    "agency": "Treasury",
+    "sentiment": "neutral",
+    "coins": []
+  },
+  {
+    "title": "Solana developer proposes Ed25519 ban and quantum-resistant asset recovery",
+    "link": "https://crypto.news/solana-ed25519-ban-quantum-resistant-asset-recovery/",
+    "source": "crypto.news",
+    "published_at": "2026-12-21T07:48:10+00:00",
+    "agency": "Regulatory",
+    "sentiment": "neutral",
+    "coins": [
+      "SOL"
+    ]
+  },
+  {
+    "title": "Senate Confirms Four Commissioners for SEC and CFTC",
+    "link": "https://thedefiant.io/news/regulation/senate-confirms-four-commissioners-for-sec-and-cftc",
+    "source": "thedefiant.io",
+    "published_at": "2026-12-21T04:51:12+00:00",
+    "agency": "SEC",
+    "sentiment": "neutral",
+    "coins": []
+  },
+  {
+    "title": "OpenAI Halts Internal AI Test Over Unapproved Web Access",
+    "link": "https://thedefiant.io/frontier/ai/openai-halts-internal-ai-test-over-unapproved-web-access",
+    "source": "thedefiant.io",
+    "published_at": "2026-12-21T04:06:32+00:00",
+    "agency": "Regulatory",
+    "sentiment": "bullish",
+    "coins": []
+  },
+  {
     "title": "Kokusai Electric, Tokyo Electron Fall After US Chip Bill Vote",
     "link": "https://thedefiant.io/frontier/technology/kokusai-electric-tokyo-electron-fall-after-us-chip-bill-vote",
     "source": "thedefiant.io",
@@ -18,29 +65,11 @@
     "coins": []
   },
   {
-    "title": "US Senate Blocks Defense Bill Extending CBDC Ban to 2031",
-    "link": "https://blockonomi.com/us-senate-blocks-defense-bill-extending-cbdc-ban-to-2031/",
-    "source": "blockonomi.com",
-    "published_at": "2026-12-20T20:40:18+00:00",
-    "agency": "Congress",
-    "sentiment": "bearish",
-    "coins": []
-  },
-  {
     "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
     "link": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
     "source": "cnbc.com",
     "published_at": "2026-12-20T20:06:14+00:00",
     "agency": "Congress",
-    "sentiment": "neutral",
-    "coins": []
-  },
-  {
-    "title": "US Senate Confirms Johnson and Levine as New SEC Commissioners",
-    "link": "https://blockonomi.com/us-senate-confirms-johnson-and-levine-as-new-sec-commissioners/",
-    "source": "blockonomi.com",
-    "published_at": "2026-12-20T17:48:39+00:00",
-    "agency": "SEC",
     "sentiment": "neutral",
     "coins": []
   },
@@ -104,15 +133,6 @@
     "coins": [
       "BTC"
     ]
-  },
-  {
-    "title": "SEC Rescinds Regulation NMS Rules 611 and 610(e) to Modernize Equity Markets",
-    "link": "https://blockchain.news/news/sec-rescinds-regulation-nms-rules-611-610e",
-    "source": "blockchain.news",
-    "published_at": "2026-12-18T23:30:55+00:00",
-    "agency": "SEC",
-    "sentiment": "neutral",
-    "coins": []
   },
   {
     "title": "Binance restricts KuCoin transactions following EU sanctions",
@@ -182,49 +202,11 @@
     "coins": []
   },
   {
-    "title": "SafeDAO faces 8 suspected attacks as dispute over treasury defenses emerges",
-    "link": "https://crypto.news/safedao-8-suspected-governance-attacks/",
-    "source": "crypto.news",
-    "published_at": "2026-12-18T16:10:17+00:00",
-    "agency": "Treasury",
-    "sentiment": "neutral",
-    "coins": []
-  },
-  {
-    "title": "DWS Says Luxembourg Approved Its Tokenized Fund Structure",
-    "link": "https://thedefiant.io/converge/tradfi-and-fintech/dws-says-luxembourg-approved-its-tokenized-fund-structure",
-    "source": "thedefiant.io",
-    "published_at": "2026-12-18T15:35:46+00:00",
-    "agency": "Regulatory",
-    "sentiment": "bullish",
-    "coins": []
-  },
-  {
     "title": "SEC Publishes Updated Market Statistics, Highlighting Increases in Proceeds Raised From IPO and Follow-On Offerings",
     "link": "https://www.sec.gov/newsroom/press-releases/2026-135-sec-publishes-updated-market-statistics-highlighting-increases-proceeds-raised-ipo-follow-offerings",
     "source": "sec.gov",
     "published_at": "2026-12-18T13:50:00+00:00",
     "agency": "SEC",
-    "sentiment": "bearish",
-    "coins": []
-  },
-  {
-    "title": "Forward Industries’ Solana Treasury Loses $518 Million in Just 72 Days",
-    "link": "https://www.newsbtc.com/altcoin-news/forward-industries-solana-treasury-loss/",
-    "source": "newsbtc.com",
-    "published_at": "2026-12-18T12:47:38+00:00",
-    "agency": "Treasury",
-    "sentiment": "bearish",
-    "coins": [
-      "SOL"
-    ]
-  },
-  {
-    "title": "‘Stop killing and start negotiating’: EU bans KuCoin as part of its Russia sanctions package",
-    "link": "https://ambcrypto.com/stop-killing-and-start-negotiating-eu-bans-kucoin-as-part-of-its-russia-sanctions-package/",
-    "source": "ambcrypto.com",
-    "published_at": "2026-12-18T12:00:43+00:00",
-    "agency": "EU",
     "sentiment": "bearish",
     "coins": []
   },
@@ -245,17 +227,6 @@
     "link": "https://cryptopotato.com/four-dormant-bitcoin-wallets-move-2038-btc-worth-91m-all-tagged-in-ny-lawsuit/",
     "source": "cryptopotato.com",
     "published_at": "2026-12-18T11:50:07+00:00",
-    "agency": "Regulatory",
-    "sentiment": "bearish",
-    "coins": [
-      "BTC"
-    ]
-  },
-  {
-    "title": "Japan’s Policy Rate Hits a 31-Year High of 1.50%: What Happened to BTC After Past BOJ Hikes?",
-    "link": "https://cryptopotato.com/japans-policy-rate-hits-a-31-year-high-of-1-50-what-happened-to-btc-after-past-boj-hikes/",
-    "source": "cryptopotato.com",
-    "published_at": "2026-12-18T09:41:48+00:00",
     "agency": "Regulatory",
     "sentiment": "bearish",
     "coins": [
@@ -290,5 +261,32 @@
     "coins": [
       "NEAR"
     ]
+  },
+  {
+    "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
+    "source": "federalreserve.gov",
+    "published_at": "2026-12-17T20:30:00+00:00",
+    "agency": "Fed",
+    "sentiment": "bearish",
+    "coins": []
+  },
+  {
+    "title": "The SEC Just Blessed DeFi Lending—Without Writing a Rule",
+    "link": "https://decrypt.co/385310/sec-just-blessed-defi-lending-without-writing-rule",
+    "source": "decrypt.co",
+    "published_at": "2026-12-17T18:46:03+00:00",
+    "agency": "SEC",
+    "sentiment": "neutral",
+    "coins": []
+  },
+  {
+    "title": "Russia, Brazil move to close gaps in crypto regulation",
+    "link": "https://cointelegraph.com/news/russia-brazil-move-close-gaps-crypto-regulation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "source": "cointelegraph.com",
+    "published_at": "2026-12-17T18:45:33+00:00",
+    "agency": "Regulatory",
+    "sentiment": "bullish",
+    "coins": []
   }
 ]
