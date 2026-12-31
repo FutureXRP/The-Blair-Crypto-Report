@@ -2,28 +2,162 @@
   "x_breaking": [],
   "breaking": [
     {
-      "title": "Is Bitcoin’s hike to $51.5K after Waystone compromise a relief rally or a bull trap?",
-      "link": "https://ambcrypto.com/is-bitcoins-hike-to-51-5k-after-waystone-compromise-a-relief-rally-or-a-bull-trap/",
-      "published_at": "2026-12-31T08:00:03+00:00",
-      "source": "ambcrypto.com",
+      "title": "'NYE day massacre': Bond market melts down, hitting bitcoin, as Trump approves copper tariffs, mulls Iran strikes",
+      "link": "https://www.coindesk.com/markets/2026/12/31/nye-day-massacre-bond-market-melts-down-hitting-bitcoin-as-trump-approves-copper-tariffs-mulls-iran-strikes",
+      "published_at": "2026-12-31T16:02:46+00:00",
+      "source": "coindesk.com",
       "score": 2,
-      "ntitle": "bitcoin s hike 51 5k after waystone compromise relief rally or bull trap",
+      "ntitle": "nye day massacre bond market melts down hitting bitcoin trump approves copper tariffs mulls iran strikes",
       "coins": [
         "BTC"
+      ],
+      "sentiment": "bearish",
+      "is_regulation": false,
+      "agency": null
+    },
+    {
+      "title": "Crypto hacks nearly triple in 2026 as losses hit $8.93 billion",
+      "link": "https://crypto.news/crypto-hacks-2026-losses-8-93-billion/",
+      "published_at": "2026-12-31T15:30:00+00:00",
+      "source": "crypto.news",
+      "score": 3,
+      "ntitle": "crypto hacks nearly triple 2026 losses hit 8 93 billion",
+      "coins": [],
+      "sentiment": "bearish",
+      "is_regulation": false,
+      "agency": null
+    },
+    {
+      "title": "One BlackRock fund kept US Ether ETFs from ending the day in the red",
+      "link": "https://cryptoslate.com/one-blackrock-fund-kept-us-ether-etfs-from-ending-the-day-in-the-red/",
+      "published_at": "2026-12-31T15:45:23+00:00",
+      "source": "cryptoslate.com",
+      "score": 3,
+      "ntitle": "one blackrock fund kept us ether etfs ending day red",
+      "coins": [
+        "ETH"
       ],
       "sentiment": "bullish",
       "is_regulation": false,
       "agency": null
     },
     {
-      "title": "Meet 2026's 3 Biggest Crypto Winners and the 3 That Crashed Hardest",
-      "link": "https://beincrypto.com/top-crypto-gainers-losers-2026/",
-      "published_at": "2026-12-31T07:21:40+00:00",
-      "source": "beincrypto.com",
+      "title": "How AI and Quantum Fears Crashed Bitcoin in 2026",
+      "link": "https://decrypt.co/385788/how-ai-quantum-fears-crashed-bitcoin-2026",
+      "published_at": "2026-12-31T16:01:03+00:00",
+      "source": "decrypt.co",
       "score": 1,
-      "ntitle": "meet 2026 s 3 biggest crypto winners 3 that crashed hardest",
+      "ntitle": "how ai quantum fears crashed bitcoin 2026",
+      "coins": [
+        "BTC"
+      ],
+      "sentiment": "bearish",
+      "is_regulation": false,
+      "agency": null
+    },
+    {
+      "title": "MIT Uses AI to Screen Defect Patterns for Fusion Magnets",
+      "link": "https://thedefiant.io/frontier/technology/mit-uses-ai-to-screen-defect-patterns-for-fusion-magnets",
+      "published_at": "2026-12-31T16:14:05+00:00",
+      "source": "thedefiant.io",
+      "score": 1,
+      "ntitle": "mit uses ai screen defect patterns fusion magnets",
+      "coins": [],
+      "sentiment": "bullish",
+      "is_regulation": false,
+      "agency": null
+    },
+    {
+      "title": "Ethereum Researcher Urges Immediate Exit From Major Privacy Protocols",
+      "link": "https://u.today/ethereum-researcher-urges-immediate-exit-from-major-privacy-protocols",
+      "published_at": "2026-12-31T15:25:07+00:00",
+      "source": "u.today",
+      "score": 1,
+      "ntitle": "ethereum researcher urges immediate exit major privacy protocols",
+      "coins": [
+        "ETH"
+      ],
+      "sentiment": "bearish",
+      "is_regulation": false,
+      "agency": null
+    },
+    {
+      "title": "Justin Drake Doubles Down on Tornado Cash Warning, Says Its Cryptography Is ‘Burnt to a Crisp’",
+      "link": "https://unchainedcrypto.com/justin-drake-doubles-down-on-tornado-cash-warning-says-its-cryptography-is-burnt-to-a-crisp/",
+      "published_at": "2026-12-31T15:45:01+00:00",
+      "source": "unchainedcrypto.com",
+      "score": 2,
+      "ntitle": "justin drake doubles down tornado cash warning says cryptography burnt crisp",
       "coins": [],
       "sentiment": "bearish",
+      "is_regulation": false,
+      "agency": null
+    },
+    {
+      "title": "Crypto for Advisors: Crypto is about to get boring, and that's a good thing",
+      "link": "https://www.coindesk.com/coindesk-indices/2026/12/31/crypto-for-advisors-crypto-is-about-to-get-boring-and-that-s-a-good-thing",
+      "published_at": "2026-12-31T16:02:11+00:00",
+      "source": "coindesk.com",
+      "score": 1,
+      "ntitle": "crypto advisors crypto about get boring that s good thing",
+      "coins": [],
+      "sentiment": "neutral",
+      "is_regulation": false,
+      "agency": null
+    },
+    {
+      "title": "Lido Proposal Would Let Committee Reassign Staked ETH",
+      "link": "https://thedefiant.io/news/defi/lido-proposal-would-let-committee-reassign-staked-eth",
+      "published_at": "2026-12-31T16:13:18+00:00",
+      "source": "thedefiant.io",
+      "score": 3,
+      "ntitle": "lido proposal would let committee reassign staked eth",
+      "coins": [
+        "ETH"
+      ],
+      "sentiment": "bullish",
+      "is_regulation": true,
+      "agency": "Regulatory"
+    }
+  ],
+  "day": [
+    {
+      "title": "CEO Message: Thank You for 2026, and What Comes Next in 2027",
+      "link": "https://101blockchains.com/happy-new-year-2027/",
+      "published_at": "2026-12-31T10:57:49+00:00",
+      "source": "101blockchains.com",
+      "score": 1,
+      "ntitle": "ceo message thank you 2026 what comes next 2027",
+      "coins": [],
+      "sentiment": "neutral",
+      "is_regulation": false,
+      "agency": null
+    },
+    {
+      "title": "Will NEAR’s 15% hike be enough to clear resistance at $2.68?",
+      "link": "https://ambcrypto.com/will-nears-15-hike-be-enough-to-clear-resistance-at-2-68/",
+      "published_at": "2026-12-31T15:00:06+00:00",
+      "source": "ambcrypto.com",
+      "score": 1,
+      "ntitle": "will near s 15 hike be enough clear resistance 2 68",
+      "coins": [
+        "NEAR"
+      ],
+      "sentiment": "neutral",
+      "is_regulation": false,
+      "agency": null
+    },
+    {
+      "title": "Two Record Streaks Are Sending a Crucial Signal for Bitcoin in 2027",
+      "link": "https://beincrypto.com/wall-street-record-streaks-bitcoin-outlook-2027/",
+      "published_at": "2026-12-31T15:04:01+00:00",
+      "source": "beincrypto.com",
+      "score": 3,
+      "ntitle": "two record streaks sending crucial signal bitcoin 2027",
+      "coins": [
+        "BTC"
+      ],
+      "sentiment": "bullish",
       "is_regulation": false,
       "agency": null
     },
@@ -34,136 +168,6 @@
       "source": "bitcoinist.com",
       "score": 1,
       "ntitle": "bittensor hack drains five wallets developers secure 70 000 tao",
-      "coins": [],
-      "sentiment": "bearish",
-      "is_regulation": false,
-      "agency": null
-    },
-    {
-      "title": "Apple (AAPL) Stock Price Prediction: $339 shares test pivot support as analysts split between $250 and $400",
-      "link": "https://blockchain.news/news/20261231-price-prediction-aapl-339-shares-test-pivot-support-as",
-      "published_at": "2026-12-31T08:12:17+00:00",
-      "source": "blockchain.news",
-      "score": 2,
-      "ntitle": "apple aapl stock price prediction 339 shares test pivot support analysts split between 250 400",
-      "coins": [],
-      "sentiment": "neutral",
-      "is_regulation": false,
-      "agency": null
-    },
-    {
-      "title": "U.S. agencies, led by NSA, call for urgent post-quantum upgrade as older encryption faces faster phase-out",
-      "link": "https://www.coindesk.com/markets/2026/12/31/u-s-agencies-led-by-nsa-call-for-urgent-post-quantum-upgrade-as-older-encryption-faces-faster-phase-out",
-      "published_at": "2026-12-31T07:29:15+00:00",
-      "source": "coindesk.com",
-      "score": 4,
-      "ntitle": "u s agencies led nsa call urgent post quantum upgrade older encryption faces faster phase out",
-      "coins": [],
-      "sentiment": "bullish",
-      "is_regulation": false,
-      "agency": null
-    },
-    {
-      "title": "Bittensor hack linked to 19 incidents across at least 12 blockchains",
-      "link": "https://crypto.news/bittensor-hack-19-incidents-12-blockchains/",
-      "published_at": "2026-12-31T07:53:54+00:00",
-      "source": "crypto.news",
-      "score": 3,
-      "ntitle": "bittensor hack linked 19 incidents across least 12 blockchains",
-      "coins": [],
-      "sentiment": "bearish",
-      "is_regulation": false,
-      "agency": null
-    },
-    {
-      "title": "Meteora Says Fees Put 3.9 Million Positions in Profit",
-      "link": "https://thedefiant.io/news/defi/meteora-says-fees-put-3-9-million-positions-in-profit",
-      "published_at": "2026-12-31T08:10:16+00:00",
-      "source": "thedefiant.io",
-      "score": 1,
-      "ntitle": "meteora says fees put 3 9 million positions profit",
-      "coins": [],
-      "sentiment": "neutral",
-      "is_regulation": false,
-      "agency": null
-    },
-    {
-      "title": "Tesla (TSLA) Stock Price Prediction: $386.36 Holds Above the 20-Day Average as Reuters Flags Pressure on Tesla’s Growth Story",
-      "link": "https://blockchain.news/news/20261231-price-prediction-tsla-38636-holds-above-the-20-day",
-      "published_at": "2026-12-31T08:11:17+00:00",
-      "source": "blockchain.news",
-      "score": 3,
-      "ntitle": "tesla tsla stock price prediction 386 36 holds above 20 day average reuters flags pressure tesla s growth story",
-      "coins": [],
-      "sentiment": "neutral",
-      "is_regulation": false,
-      "agency": null
-    },
-    {
-      "title": "Bitcoin wallet Bither to shut down after 12 years, citing network changes and AI security risks",
-      "link": "https://crypto.news/bitcoin-wallet-bither-shutdown-january-2027/",
-      "published_at": "2026-12-31T07:50:56+00:00",
-      "source": "crypto.news",
-      "score": 2,
-      "ntitle": "bitcoin wallet bither shut down after 12 years citing network changes ai security risks",
-      "coins": [
-        "BTC"
-      ],
-      "sentiment": "bearish",
-      "is_regulation": false,
-      "agency": null
-    },
-    {
-      "title": "Most Major Altcoins Fell Less Than Bitcoin in Selloff",
-      "link": "https://thedefiant.io/news/markets/most-major-altcoins-fell-less-than-bitcoin-in-selloff",
-      "published_at": "2026-12-31T08:07:41+00:00",
-      "source": "thedefiant.io",
-      "score": 1,
-      "ntitle": "most major altcoins fell less than bitcoin selloff",
-      "coins": [
-        "BTC"
-      ],
-      "sentiment": "bearish",
-      "is_regulation": false,
-      "agency": null
-    }
-  ],
-  "day": [
-    {
-      "title": "XRP price prediction — OI down by 89%, but there may be good news in 2027!",
-      "link": "https://ambcrypto.com/xrp-price-prediction-oi-down-by-89-but-heres-why-there-may-be-good-news-in-2027/",
-      "published_at": "2026-12-31T04:00:36+00:00",
-      "source": "ambcrypto.com",
-      "score": 6,
-      "ntitle": "xrp price prediction oi down 89 but there may be good news 2027",
-      "coins": [
-        "XRP"
-      ],
-      "sentiment": "bearish",
-      "is_regulation": false,
-      "agency": null
-    },
-    {
-      "title": "Arbitrum Is Bouncing, but 3 On-Chain Signals Look Weak",
-      "link": "https://beincrypto.com/arbitrum-price-bounce-on-chain-signals/",
-      "published_at": "2026-12-31T06:29:47+00:00",
-      "source": "beincrypto.com",
-      "score": 1,
-      "ntitle": "arbitrum bouncing but 3 chain signals look weak",
-      "coins": [
-        "ARB"
-      ],
-      "sentiment": "bullish",
-      "is_regulation": false,
-      "agency": null
-    },
-    {
-      "title": "OKB Lost 21% in 2026 Even With X Layer Deposits Up Nearly 1,200%",
-      "link": "https://bitcoinist.com/okb-price-prediction-2027-x-layer/",
-      "published_at": "2026-12-30T20:39:12+00:00",
-      "source": "bitcoinist.com",
-      "score": 3,
-      "ntitle": "okb lost 21 2026 even x layer deposits up nearly 1 200",
       "coins": [],
       "sentiment": "bearish",
       "is_regulation": false,
@@ -184,64 +188,62 @@
       "agency": null
     },
     {
-      "title": "Bitcoin (BTC) Price Prediction: Rebounds above $50,950 as traders test $52,361 resistance after Standard Chartered cuts targets",
-      "link": "https://blockchain.news/news/20261231-price-prediction-btc-rebounds-above-50950-as-traders-test",
-      "published_at": "2026-12-31T07:02:32+00:00",
+      "title": "Reelvolve: A Framework for Self-Evolving Code-Video Agents",
+      "link": "https://blockchain.news/news/reelvolve-self-evolving-code-video-agents",
+      "published_at": "2026-12-31T12:51:28+00:00",
       "source": "blockchain.news",
       "score": 3,
-      "ntitle": "bitcoin btc price prediction rebounds above 50 950 traders test 52 361 resistance after standard chartered cuts targets",
-      "coins": [
-        "BTC"
-      ],
-      "sentiment": "bullish",
-      "is_regulation": false,
-      "agency": null
+      "ntitle": "reelvolve framework self evolving code video agents",
+      "coins": [],
+      "sentiment": "neutral",
+      "is_regulation": true,
+      "agency": "Regulatory"
     },
     {
-      "title": "Bittensor Hacker’s $1.78M Mistake Reveals Ties to Six DeFi Hacks",
-      "link": "https://blockonomi.com/bittensor-hackers-1-78m-mistake-reveals-ties-to-six-defi-hacks/",
-      "published_at": "2026-12-30T23:06:52+00:00",
+      "title": "BN254 Privacy Pools: Ethereum Researcher Urges Exits as $500M Faces Risk",
+      "link": "https://blockonomi.com/bn254-privacy-pools-ethereum-researcher-urges-exits-as-500m-faces-risk/",
+      "published_at": "2026-12-31T14:45:11+00:00",
       "source": "blockonomi.com",
-      "score": 5,
-      "ntitle": "bittensor hacker s 1 78m mistake reveals ties six defi hacks",
-      "coins": [],
+      "score": 1,
+      "ntitle": "bn254 privacy pools ethereum researcher urges exits 500m faces risk",
+      "coins": [
+        "ETH"
+      ],
       "sentiment": "bearish",
       "is_regulation": false,
       "agency": null
     },
     {
-      "title": "Crypto hack losses more than tripled to a record high in 2026 with overall theft at $10 billion",
-      "link": "https://www.cnbc.com/2026/12/31/crypto-hack-losses-2026.html",
-      "published_at": "2026-12-31T03:26:20+00:00",
+      "title": "Bombshell court ruling takes down one of crypto’s hottest trades",
+      "link": "https://www.cnbc.com/2026/12/30/bombshell-court-ruling-takes-down-one-of-cryptos-hottest-trades.html",
+      "published_at": "2026-12-31T12:27:24+00:00",
       "source": "cnbc.com",
-      "score": 2,
-      "ntitle": "crypto hack losses more than tripled record high 2026 overall theft 10 billion",
+      "score": 5,
+      "ntitle": "bombshell court ruling takes down one crypto s hottest trades",
       "coins": [],
-      "sentiment": "bearish",
-      "is_regulation": false,
-      "agency": null
+      "sentiment": "neutral",
+      "is_regulation": true,
+      "agency": "Regulatory"
     },
     {
-      "title": "Bitcoin jumps above $51,000, and ZEC and DASH steal the show",
-      "link": "https://www.coindesk.com/markets/2026/12/31/bitcoin-jumps-above-usd51-000-and-zec-and-dash-steal-the-show",
-      "published_at": "2026-12-31T04:39:51+00:00",
+      "title": "Crypto's center of gravity moves to New York",
+      "link": "https://www.coindesk.com/tokenization/2026/12/30/crypto-s-center-of-gravity-moves-to-new-york",
+      "published_at": "2026-12-31T15:00:00+00:00",
       "source": "coindesk.com",
       "score": 1,
-      "ntitle": "bitcoin jumps above 51 000 zec dash steal show",
-      "coins": [
-        "BTC"
-      ],
-      "sentiment": "bullish",
+      "ntitle": "crypto s center gravity moves new york",
+      "coins": [],
+      "sentiment": "neutral",
       "is_regulation": false,
       "agency": null
     },
     {
-      "title": "New York Aligns Stablecoin Rules With GENIUS Act, Grants Issuers One Year to Comply",
-      "link": "https://coingape.com/new-york-aligns-stablecoin-rules-with-genius-act-grants-issuers-one-year-to-comply/",
-      "published_at": "2026-12-30T19:37:34+00:00",
+      "title": "Hong Kong Crypto Tax Rules Take Effect January 1, Making Transaction Reporting Mandatory",
+      "link": "https://coingape.com/hong-kong-crypto-tax-rules-take-effect-january-1-making-transaction-reporting-mandatory/",
+      "published_at": "2026-12-31T15:03:35+00:00",
       "source": "coingape.com",
-      "score": 4,
-      "ntitle": "new york aligns stablecoin rules genius act grants issuers one year comply",
+      "score": 2,
+      "ntitle": "hong kong crypto tax rules take effect january 1 making transaction reporting mandatory",
       "coins": [],
       "sentiment": "neutral",
       "is_regulation": false,
@@ -262,7 +264,7 @@
     {
       "title": "Here’s what happened in crypto today",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published_at": "2026-12-31T06:00:00+00:00",
+      "published_at": "2026-12-31T14:10:18+00:00",
       "source": "cointelegraph.com",
       "score": 4,
       "ntitle": "here s what happened crypto today",
@@ -272,56 +274,54 @@
       "agency": null
     },
     {
-      "title": "South Korea proposes allowing courts to trace debtors’ crypto holdings",
-      "link": "https://crypto.news/south-korea-courts-trace-debtors-crypto-holdings/",
-      "published_at": "2026-12-31T07:07:35+00:00",
+      "title": "Ripio hack exposed cloud accounts as filings cast doubt on customer data claims",
+      "link": "https://crypto.news/ripio-hack-cloud-accounts-customer-data/",
+      "published_at": "2026-12-31T14:49:14+00:00",
       "source": "crypto.news",
       "score": 1,
-      "ntitle": "south korea proposes allowing courts trace debtors crypto holdings",
+      "ntitle": "ripio hack exposed cloud accounts filings cast doubt customer data claims",
       "coins": [],
-      "sentiment": "neutral",
+      "sentiment": "bearish",
       "is_regulation": false,
       "agency": null
     },
     {
-      "title": "Bitcoin Reclaims $51K After Waystone Compromise: But Is the Security Threat Really Over?",
-      "link": "https://cryptopotato.com/bitcoin-reclaims-51k-after-waystone-compromise-but-is-the-security-threat-really-over/",
-      "published_at": "2026-12-31T07:02:05+00:00",
+      "title": "1,800% Weekly Surge: Why Is This Altcoin Exploding and What Are Traders Doing?",
+      "link": "https://cryptopotato.com/1800-weekly-surge-why-is-this-altcoin-exploding-and-what-are-traders-doing/",
+      "published_at": "2026-12-31T15:09:52+00:00",
       "source": "cryptopotato.com",
-      "score": 2,
-      "ntitle": "bitcoin reclaims 51k after waystone compromise but security threat really over",
-      "coins": [
-        "BTC"
-      ],
-      "sentiment": "neutral",
-      "is_regulation": false,
-      "agency": null
-    },
-    {
-      "title": "Aave expands a lending market where its 20 largest suppliers all carry debt",
-      "link": "https://cryptoslate.com/aave-expands-a-lending-market-where-its-20-largest-suppliers-all-carry-debt/",
-      "published_at": "2026-12-31T07:10:27+00:00",
-      "source": "cryptoslate.com",
       "score": 1,
-      "ntitle": "aave expands lending market where 20 largest suppliers all carry debt",
-      "coins": [
-        "AAVE"
-      ],
-      "sentiment": "neutral",
+      "ntitle": "1 800 weekly surge why this altcoin exploding what traders doing",
+      "coins": [],
+      "sentiment": "bullish",
       "is_regulation": false,
       "agency": null
     },
     {
-      "title": "Meta’s AI Chief Apologizes After Leaked Audio Reveals What He Thinks of Human Workers",
-      "link": "https://decrypt.co/385846/meta-ai-chief-apologizes-leaked-audio-reveals",
-      "published_at": "2026-12-30T20:56:52+00:00",
+      "title": "Why faster internet cut the payoff from an Ethereum home node upgrade",
+      "link": "https://cryptoslate.com/why-faster-internet-cut-the-payoff-from-an-ethereum-home-node-upgrade/",
+      "published_at": "2026-12-31T14:45:42+00:00",
+      "source": "cryptoslate.com",
+      "score": 5,
+      "ntitle": "why faster internet cut payoff ethereum home node upgrade",
+      "coins": [
+        "ETH"
+      ],
+      "sentiment": "bearish",
+      "is_regulation": false,
+      "agency": null
+    },
+    {
+      "title": "Crypto Crystal Ball 2027: Will Congress Ever Pass the Clarity Act?",
+      "link": "https://decrypt.co/385228/crypto-crystal-ball-2027-will-congress-ever-pass-clarity-act",
+      "published_at": "2026-12-31T14:01:02+00:00",
       "source": "decrypt.co",
-      "score": 2,
-      "ntitle": "meta s ai chief apologizes after leaked audio reveals what he thinks human workers",
+      "score": 1,
+      "ntitle": "crypto crystal ball 2027 will congress ever pass clarity act",
       "coins": [],
       "sentiment": "neutral",
-      "is_regulation": false,
-      "agency": null
+      "is_regulation": true,
+      "agency": "Congress"
     },
     {
       "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
@@ -336,12 +336,12 @@
       "agency": "Fed"
     },
     {
-      "title": "Bitcoin tops $51,000 as quantum-security compromise fuels year-end rally",
+      "title": "Bitcoin jumps above $50k as quantum-security compromise fuels year-end rally",
       "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-tops-51000-as-quantumsecurity-compromise-fuels-yearend-rally-5108469",
-      "published_at": "2026-12-31T06:32:59+00:00",
+      "published_at": "2026-12-31T12:29:19+00:00",
       "source": "investing.com",
       "score": 1,
-      "ntitle": "bitcoin tops 51 000 quantum security compromise fuels year end rally",
+      "ntitle": "bitcoin jumps above 50k quantum security compromise fuels year end rally",
       "coins": [
         "BTC"
       ],
@@ -350,14 +350,16 @@
       "agency": null
     },
     {
-      "title": "Meme Coins in 2026: Millions of New Tokens, Billions in Losses and No Breakout Stars",
-      "link": "https://news.bitcoin.com/altcoins/meme-coins-2026-millions-new-tokens-billions-losses-no-breakout-stars/",
-      "published_at": "2026-12-31T07:00:00+00:00",
+      "title": "The Biggest Crypto Heists of 2026, Led by Binance’s Record $6.3B Loss",
+      "link": "https://news.bitcoin.com/security/biggest-crypto-heists-2026-binance-record-6-3b-loss/",
+      "published_at": "2026-12-31T15:00:00+00:00",
       "source": "news.bitcoin.com",
-      "score": 4,
-      "ntitle": "meme coins 2026 millions new tokens billions losses no breakout stars",
-      "coins": [],
-      "sentiment": "bullish",
+      "score": 1,
+      "ntitle": "biggest crypto heists 2026 led binance s record 6 3b loss",
+      "coins": [
+        "BNB"
+      ],
+      "sentiment": "bearish",
       "is_regulation": false,
       "agency": null
     },
@@ -376,79 +378,79 @@
       "agency": null
     },
     {
-      "title": "SlowMist Reports $143.7K Exploit of FlashMall Trading Vault",
-      "link": "https://thedefiant.io/news/hacks/slowmist-reports-143-7k-exploit-of-flashmall-trading-vault",
-      "published_at": "2026-12-31T07:08:27+00:00",
+      "title": "Binance Wins Bhutan License Ahead of Jan. 1 Account Shift",
+      "link": "https://thedefiant.io/news/regulation/binance-wins-bhutan-license-ahead-of-jan-1-account-shift",
+      "published_at": "2026-12-31T14:59:49+00:00",
       "source": "thedefiant.io",
-      "score": 3,
-      "ntitle": "slowmist reports 143 7k exploit flashmall trading vault",
-      "coins": [],
-      "sentiment": "neutral",
-      "is_regulation": false,
-      "agency": null
-    },
-    {
-      "title": "Bitcoin Gets Double Boost From NSA and Developers",
-      "link": "https://u.today/bitcoin-gets-double-boost-from-nsa-and-developers",
-      "published_at": "2026-12-31T06:22:06+00:00",
-      "source": "u.today",
       "score": 1,
-      "ntitle": "bitcoin gets double boost nsa developers",
+      "ntitle": "binance wins bhutan license ahead jan 1 account shift",
       "coins": [
-        "BTC"
+        "BNB"
       ],
       "sentiment": "neutral",
       "is_regulation": false,
       "agency": null
     },
     {
-      "title": "Polymarket-Backed Prop Firm Will Fund Traders Who Pass Its $18 Challenge",
-      "link": "https://unchainedcrypto.com/polymarket-backed-prop-firm-will-fund-traders-who-pass-its-18-challenge/",
-      "published_at": "2026-12-30T20:10:00+00:00",
+      "title": "Binance Platform Announces Asset Delistings in 2027: This Stablecoin Affected",
+      "link": "https://u.today/binance-platform-announces-asset-delistings-in-2027-this-stablecoin-affected",
+      "published_at": "2026-12-31T14:30:51+00:00",
+      "source": "u.today",
+      "score": 3,
+      "ntitle": "binance platform announces asset delistings 2027 this stablecoin affected",
+      "coins": [
+        "BNB"
+      ],
+      "sentiment": "neutral",
+      "is_regulation": false,
+      "agency": null
+    },
+    {
+      "title": "US Agencies Urge Immediate Action on Type of Cryptography Ethereum Validators Use",
+      "link": "https://unchainedcrypto.com/us-agencies-urge-immediate-action-on-type-of-cryptography-ethereum-validators-use/",
+      "published_at": "2026-12-31T12:00:00+00:00",
       "source": "unchainedcrypto.com",
+      "score": 2,
+      "ntitle": "us agencies urge immediate action type cryptography ethereum validators use",
+      "coins": [
+        "ETH"
+      ],
+      "sentiment": "neutral",
+      "is_regulation": false,
+      "agency": null
+    },
+    {
+      "title": "Zcash price prediction — How $27.7M in ETF inflows, short liquidations are testing $1,082",
+      "link": "https://ambcrypto.com/zcash-price-prediction-how-27-7m-in-etf-inflows-short-liquidations-are-testing-1082/",
+      "published_at": "2026-12-31T14:00:51+00:00",
+      "source": "ambcrypto.com",
+      "score": 4,
+      "ntitle": "zcash price prediction how 27 7m etf inflows short liquidations testing 1 082",
+      "coins": [],
+      "sentiment": "neutral",
+      "is_regulation": false,
+      "agency": null
+    },
+    {
+      "title": "3 US Auto Stocks to Watch After Trump's 15-Year Chinese Car Ban",
+      "link": "https://beincrypto.com/3-us-auto-stocks-to-watch/",
+      "published_at": "2026-12-31T14:52:28+00:00",
+      "source": "beincrypto.com",
       "score": 1,
-      "ntitle": "polymarket backed prop firm will fund traders who pass 18 challenge",
+      "ntitle": "3 us auto stocks watch after trump s 15 year chinese car ban",
       "coins": [],
       "sentiment": "bearish",
       "is_regulation": false,
       "agency": null
     },
     {
-      "title": "Another red January for crypto? Bitcoin faces a dollar-driven liquidity test!",
-      "link": "https://ambcrypto.com/another-red-january-for-crypto-bitcoin-faces-a-dollar-driven-liquidity-test/",
-      "published_at": "2026-12-31T02:00:30+00:00",
-      "source": "ambcrypto.com",
-      "score": 1,
-      "ntitle": "another red january crypto bitcoin faces dollar driven liquidity test",
-      "coins": [
-        "BTC"
-      ],
-      "sentiment": "neutral",
-      "is_regulation": false,
-      "agency": null
-    },
-    {
-      "title": "Is the Copper Tariff Trade Back? One Thing Stands in Its Way",
-      "link": "https://beincrypto.com/copper-price-trump-refined-copper-tariff/",
-      "published_at": "2026-12-31T06:00:00+00:00",
-      "source": "beincrypto.com",
-      "score": 1,
-      "ntitle": "copper tariff trade back one thing stands way",
-      "coins": [],
-      "sentiment": "neutral",
-      "is_regulation": false,
-      "agency": null
-    },
-    {
-      "title": "Cardano’s 63% Fall Nearly Tripled ADA Cost of a $1 Million Budget",
-      "link": "https://bitcoinist.com/cardano-price-prediction-2027-ada-budget/",
-      "published_at": "2026-12-30T19:29:29+00:00",
+      "title": "OKB Lost 21% in 2026 Even With X Layer Deposits Up Nearly 1,200%",
+      "link": "https://bitcoinist.com/okb-price-prediction-2027-x-layer/",
+      "published_at": "2026-12-30T20:39:12+00:00",
       "source": "bitcoinist.com",
       "score": 3,
-      "ntitle": "cardano s 63 fall nearly tripled ada cost 1 million budget",
-      "coins": [
-        "ADA"
-      ],
+      "ntitle": "okb lost 21 2026 even x layer deposits up nearly 1 200",
+      "coins": [],
       "sentiment": "bearish",
       "is_regulation": false,
       "agency": null
@@ -468,120 +470,88 @@
       "agency": null
     },
     {
-      "title": "PreciseGen Framework Enhances Fine-Grained Image Generation in UMMs",
-      "link": "https://blockchain.news/news/precisegen-enhances-image-generation",
-      "published_at": "2026-12-31T06:44:35+00:00",
+      "title": "WoRV-0: Compact AI Model Achieves Breakthrough in Robot Control",
+      "link": "https://blockchain.news/news/worv-0-robot-control-memory-reasoning",
+      "published_at": "2026-12-31T12:49:28+00:00",
       "source": "blockchain.news",
-      "score": 3,
-      "ntitle": "precisegen framework enhances fine grained image generation umms",
+      "score": 1,
+      "ntitle": "worv 0 compact ai model achieves breakthrough robot control",
       "coins": [],
       "sentiment": "neutral",
-      "is_regulation": true,
-      "agency": "Regulatory"
+      "is_regulation": false,
+      "agency": null
     },
     {
-      "title": "Bitcoin Buys Just 13.7 Ounces of Gold as BTC-to-Gold Ratio Plunges 66%",
-      "link": "https://blockonomi.com/bitcoin-buys-just-13-7-ounces-of-gold-as-btc-to-gold-ratio-plunges-66/",
-      "published_at": "2026-12-30T22:16:41+00:00",
+      "title": "Bither Wallet to Shut Down After a Decade as AI-Era Security Costs Rise",
+      "link": "https://blockonomi.com/bither-wallet-to-shut-down-after-a-decade-as-ai-era-security-costs-rise/",
+      "published_at": "2026-12-31T14:13:01+00:00",
       "source": "blockonomi.com",
       "score": 1,
-      "ntitle": "bitcoin buys just 13 7 ounces gold btc gold ratio plunges 66",
-      "coins": [
-        "BTC"
-      ],
-      "sentiment": "bearish",
-      "is_regulation": false,
-      "agency": null
-    },
-    {
-      "title": "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use",
-      "link": "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html",
-      "published_at": "2026-12-30T22:21:39+00:00",
-      "source": "cnbc.com",
-      "score": 4,
-      "ntitle": "snap agrees pay up 500 million settlement state ags over child social media use",
+      "ntitle": "bither wallet shut down after decade ai era security costs rise",
       "coins": [],
       "sentiment": "neutral",
       "is_regulation": false,
       "agency": null
     },
     {
-      "title": "'Rough consensus' in sight as Bitcoin developers update initial Waystone quantum upgrade proposal",
-      "link": "https://www.coindesk.com/markets/2026/12/30/rough-consensus-in-sight-as-bitcoin-developers-update-initial-waystone-quantum-upgrade-proposal",
-      "published_at": "2026-12-30T21:43:03+00:00",
-      "source": "coindesk.com",
-      "score": 4,
-      "ntitle": "rough consensus sight bitcoin developers update initial waystone quantum upgrade proposal",
-      "coins": [
-        "BTC"
-      ],
-      "sentiment": "bullish",
+      "title": "Crypto hack losses more than tripled to a record high in 2026 with overall theft at $10 billion",
+      "link": "https://www.cnbc.com/2026/12/31/crypto-hack-losses-2026.html",
+      "published_at": "2026-12-31T03:26:20+00:00",
+      "source": "cnbc.com",
+      "score": 2,
+      "ntitle": "crypto hack losses more than tripled record high 2026 overall theft 10 billion",
+      "coins": [],
+      "sentiment": "bearish",
       "is_regulation": false,
       "agency": null
     }
   ],
   "week": [
     {
-      "title": "Kazakhstan wants a cut of every Bitcoin its miners dig up — Details!",
-      "link": "https://ambcrypto.com/kazakhstan-wants-a-cut-of-every-bitcoin-its-miners-dig-up-details/",
-      "published_at": "2026-12-30T07:00:31+00:00",
+      "title": "Does Zcash’s 13% price hike after Hinoki reveal a sign of sustained trend reversal?",
+      "link": "https://ambcrypto.com/does-zcashs-13-price-hike-after-hinoki-reveal-a-sign-of-sustained-trend-reversal/",
+      "published_at": "2026-12-30T13:00:02+00:00",
       "source": "ambcrypto.com",
-      "score": 1,
-      "ntitle": "kazakhstan wants cut every bitcoin miners dig up details",
-      "coins": [
-        "BTC"
-      ],
-      "sentiment": "neutral",
-      "is_regulation": false,
-      "agency": null
-    },
-    {
-      "title": "🏴 Crypto's Bests of 2026",
-      "link": "https://www.bankless.com/read/cryptos-bests-of-2026-newsletter",
-      "published_at": "2026-12-24T14:37:23+00:00",
-      "source": "bankless.com",
-      "score": 0,
-      "ntitle": "crypto s bests 2026",
+      "score": 2,
+      "ntitle": "does zcash s 13 price hike after hinoki reveal sign sustained trend reversal",
       "coins": [],
       "sentiment": "neutral",
       "is_regulation": false,
       "agency": null
     },
     {
-      "title": "XRP Fell 59% in 2026. Market Makers Could Bring Back $1 in 2027",
-      "link": "https://bitcoinist.com/xrp-2027-dollar-bridge-demand/",
-      "published_at": "2026-12-30T08:08:39+00:00",
+      "title": "QNT Quadrupled in a Week. A Return to $155 May Hang on How Banks Pay",
+      "link": "https://bitcoinist.com/quant-qnt-2027-bank-payments/",
+      "published_at": "2026-12-30T14:45:33+00:00",
       "source": "bitcoinist.com",
-      "score": 6,
-      "ntitle": "xrp fell 59 2026 market makers could bring back 1 2027",
-      "coins": [
-        "XRP"
-      ],
+      "score": 3,
+      "ntitle": "qnt quadrupled week return 155 may hang how banks pay",
+      "coins": [],
       "sentiment": "bearish",
       "is_regulation": false,
       "agency": null
     },
     {
-      "title": "India’s Parliamentary Finance Committee Says Country Is Not Ready for Comprehensive Crypto Regulation, Urges Review of 30% Tax",
-      "link": "https://bitcoinmagazine.com/news/indias-parliamentary-finance-committee-says-country-is-not-ready-for-comprehensive-crypto-regulation-urges-review-of-30-tax",
-      "published_at": "2026-12-29T19:50:17+00:00",
+      "title": "Coinbase (COIN) Puts Christmas Exploit Loss at $87.5 Million as Security Chief Says Customers Lost Nothing",
+      "link": "https://bitcoinmagazine.com/news/coinbase-coin-puts-christmas-exploit-loss",
+      "published_at": "2026-12-30T16:16:26+00:00",
       "source": "bitcoinmagazine.com",
-      "score": 5,
-      "ntitle": "india s parliamentary finance committee says country not ready comprehensive crypto regulation urges review 30 tax",
-      "coins": [],
-      "sentiment": "neutral",
-      "is_regulation": true,
-      "agency": "Regulatory"
-    },
-    {
-      "title": "Asian bank cyberattacks led to $20 million in unauthorized transfers. Customers could face longer waits",
-      "link": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
-      "published_at": "2026-12-30T07:50:23+00:00",
-      "source": "cnbc.com",
-      "score": 4,
-      "ntitle": "asian bank cyberattacks led 20 million unauthorized transfers customers could face longer waits",
+      "score": 2,
+      "ntitle": "coinbase coin puts christmas exploit loss 87 5 million security chief says customers lost nothing",
       "coins": [],
       "sentiment": "bearish",
+      "is_regulation": false,
+      "agency": null
+    },
+    {
+      "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
+      "link": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
+      "published_at": "2026-12-30T13:33:31+00:00",
+      "source": "cnbc.com",
+      "score": 1,
+      "ntitle": "oracle lines up 15 7 billion broadcom openai chips report says",
+      "coins": [],
+      "sentiment": "neutral",
       "is_regulation": false,
       "agency": null
     },
@@ -600,25 +570,29 @@
       "agency": null
     },
     {
-      "title": "India names CoinSwitch in $5 billion crypto foreign exchange investigation",
-      "link": "https://www.coindesk.com/policy/2026/12/30/india-names-coinswitch-in-usd5-billion-crypto-foreign-exchange-investigation",
-      "published_at": "2026-12-30T06:01:00+00:00",
+      "title": "Coinbase says Solana deposit bug behind $87.5 million hack of corporate funds",
+      "link": "https://www.coindesk.com/business/2026/12/30/coinbase-says-solana-deposit-bug-behind-usd87-5-million-hack-of-corporate-funds",
+      "published_at": "2026-12-30T15:11:40+00:00",
       "source": "coindesk.com",
       "score": 1,
-      "ntitle": "india names coinswitch 5 billion crypto foreign exchange investigation",
-      "coins": [],
-      "sentiment": "neutral",
+      "ntitle": "coinbase says solana deposit bug behind 87 5 million hack corporate funds",
+      "coins": [
+        "SOL"
+      ],
+      "sentiment": "bearish",
       "is_regulation": false,
       "agency": null
     },
     {
-      "title": "FOMC Minutes Out Today: 3 Key Signals Crypto Traders Are Watching",
-      "link": "https://coingape.com/markets/fomc-minutes-out-wednesday-3-key-signals-crypto-traders-are-watching/",
-      "published_at": "2026-12-30T08:05:46+00:00",
+      "title": "BTC Holds Above $48K as Markets Await 2027 Tightening Signals From Today’s FOMC Minutes",
+      "link": "https://coingape.com/btc-holds-above-48k-as-markets-await-2027-tightening-signals-from-todays-fomc-minutes/",
+      "published_at": "2026-12-30T16:05:17+00:00",
       "source": "coingape.com",
-      "score": 6,
-      "ntitle": "fomc minutes out today 3 key signals crypto traders watching",
-      "coins": [],
+      "score": 2,
+      "ntitle": "btc holds above 48k markets await 2027 tightening signals today s fomc minutes",
+      "coins": [
+        "BTC"
+      ],
       "sentiment": "neutral",
       "is_regulation": false,
       "agency": null
@@ -638,40 +612,42 @@
       "agency": null
     },
     {
-      "title": "What EU crypto users need to know about the Jan. 1 tax deadline",
-      "link": "https://cointelegraph.com/news/eu-crypto-user-jan-1-dac8-tax-deadline?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published_at": "2026-12-30T08:09:35+00:00",
+      "title": "Why Coinbase may need a new clearinghouse for Bitcoin perpetuals",
+      "link": "https://cointelegraph.com/news/why-coinbase-may-need-new-clearinghouse-bitcoin-perpetuals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published_at": "2026-12-30T16:21:32+00:00",
       "source": "cointelegraph.com",
       "score": 1,
-      "ntitle": "what eu crypto users need know about jan 1 tax deadline",
-      "coins": [],
+      "ntitle": "why coinbase may need new clearinghouse bitcoin perpetuals",
+      "coins": [
+        "BTC"
+      ],
       "sentiment": "neutral",
       "is_regulation": false,
       "agency": null
     },
     {
-      "title": "MARA questions 117,000 BTC whale accumulation as quantum wallet migrations accelerate",
-      "link": "https://crypto.news/mara-bitcoin-whale-accumulation-quantum-wallet-migration/",
-      "published_at": "2026-12-30T07:58:27+00:00",
+      "title": "ISC shutdown leaves $74K in circulation as security fears mount",
+      "link": "https://crypto.news/isc-shutdown-solana-stablecoin-security-risks/",
+      "published_at": "2026-12-30T16:18:06+00:00",
       "source": "crypto.news",
-      "score": 2,
-      "ntitle": "mara questions 117 000 btc whale accumulation quantum wallet migrations accelerate",
-      "coins": [
-        "BTC"
-      ],
-      "sentiment": "bullish",
+      "score": 1,
+      "ntitle": "isc shutdown leaves 74k circulation security fears mount",
+      "coins": [],
+      "sentiment": "bearish",
       "is_regulation": false,
       "agency": null
     },
     {
-      "title": "Bittensor Hack Reports Send TAO and WTAO Crashing by Double Digits",
-      "link": "https://cryptopotato.com/bittensor-hack-reports-send-tao-and-wtao-crashing-by-double-digits/",
-      "published_at": "2026-12-30T07:16:27+00:00",
+      "title": "A Solana Deposit Bug Cost Coinbase $87.5 Million, and the First Tests Date Back to 2025",
+      "link": "https://cryptopotato.com/a-solana-deposit-bug-cost-coinbase-87-5-million-and-the-first-tests-date-back-to-2025/",
+      "published_at": "2026-12-30T14:40:08+00:00",
       "source": "cryptopotato.com",
-      "score": 1,
-      "ntitle": "bittensor hack reports send tao wtao crashing double digits",
-      "coins": [],
-      "sentiment": "bearish",
+      "score": 2,
+      "ntitle": "solana deposit bug cost coinbase 87 5 million first tests date back 2025",
+      "coins": [
+        "SOL"
+      ],
+      "sentiment": "neutral",
       "is_regulation": false,
       "agency": null
     },
@@ -688,14 +664,14 @@
       "agency": null
     },
     {
-      "title": "Coinbase Hacker Prepped for 19 Months, Stole $87 Million, Analysts Say",
-      "link": "https://decrypt.co/385765/coinbase-hacker-19-months-preparations-estimates-loss",
-      "published_at": "2026-12-29T21:36:03+00:00",
+      "title": "The Year in Crypto ETFs 2026: Wall Street Built More Doors as Investors Headed for the Exits",
+      "link": "https://decrypt.co/385785/year-crypto-etfs-2026-wall-street-built-more-doors-investors-head-exits",
+      "published_at": "2026-12-30T11:01:03+00:00",
       "source": "decrypt.co",
-      "score": 1,
-      "ntitle": "coinbase hacker prepped 19 months stole 87 million analysts say",
+      "score": 6,
+      "ntitle": "year crypto etfs 2026 wall street built more doors investors headed exits",
       "coins": [],
-      "sentiment": "bearish",
+      "sentiment": "bullish",
       "is_regulation": false,
       "agency": null
     },
@@ -712,40 +688,38 @@
       "agency": "Fed"
     },
     {
-      "title": "Changer+ Stablecoin Wallet Launches Industry-First Wallet Score for All Users After 1.5M+ Global Installations",
-      "link": "https://www.investing.com/news/cryptocurrency-news/changer-stablecoin-wallet-launches-industryfirst-wallet-score-for-all-users-after-15m-global-installations-5107037",
-      "published_at": "2026-12-30T02:32:14+00:00",
+      "title": "ChangeNOW Reports 2026 Milestones: Over 2,000 New Partners and an Expanded Business Platform",
+      "link": "https://www.investing.com/news/cryptocurrency-news/changenow-reports-2026-milestones-over-2000-new-partners-and-an-expanded-business-platform-5107331",
+      "published_at": "2026-12-30T13:09:49+00:00",
       "source": "investing.com",
-      "score": 4,
-      "ntitle": "changer stablecoin wallet launches industry first wallet score all users after 1 5m global installations",
+      "score": 2,
+      "ntitle": "changenow reports 2026 milestones over 2 000 new partners expanded business platform",
       "coins": [],
       "sentiment": "bullish",
       "is_regulation": false,
       "agency": null
     },
     {
-      "title": "Altcoin ETFs in 2026: How Zcash and Hyperliquid Emerged as Wall Street Winners",
-      "link": "https://news.bitcoin.com/altcoins/altcoin-etfs-2026-how-zcash-hyperliquid-emerged-wall-street-winners/",
-      "published_at": "2026-12-30T07:00:00+00:00",
+      "title": "Blackrock 2026 Crypto Recap: ETF Losses vs Tokenization Growth",
+      "link": "https://news.bitcoin.com/featured/blackrocks-2026-crypto-review-etf-losses-tokenization-growth/",
+      "published_at": "2026-12-30T15:00:00+00:00",
       "source": "news.bitcoin.com",
-      "score": 3,
-      "ntitle": "altcoin etfs 2026 how zcash hyperliquid emerged wall street winners",
-      "coins": [
-        "HYPE"
-      ],
-      "sentiment": "bearish",
+      "score": 11,
+      "ntitle": "blackrock 2026 crypto recap etf losses vs tokenization growth",
+      "coins": [],
+      "sentiment": "bullish",
       "is_regulation": false,
       "agency": null
     },
     {
-      "title": "HYPE Lost 29% in a $243 Million Quarter. The Case for $85 in 2027",
-      "link": "https://www.newsbtc.com/altcoin-news/hyperliquid-hype-2027-revenue-buybacks/",
-      "published_at": "2026-12-30T08:11:15+00:00",
+      "title": "Bitcoin’s Road Back to $64,000 in 2027 Starts With a $54,500 Test",
+      "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-2026-loss-2027-recovery/",
+      "published_at": "2026-12-30T12:33:42+00:00",
       "source": "newsbtc.com",
       "score": 1,
-      "ntitle": "hype lost 29 243 million quarter case 85 2027",
+      "ntitle": "bitcoin s road back 64 000 2027 starts 54 500 test",
       "coins": [
-        "HYPE"
+        "BTC"
       ],
       "sentiment": "neutral",
       "is_regulation": false,
@@ -764,24 +738,24 @@
       "agency": null
     },
     {
-      "title": "Alibaba Launches Qwen-Image-3.5 for Long Chains of Edits",
-      "link": "https://thedefiant.io/frontier/ai/alibaba-launches-qwen-image-3-5-for-long-chains-of-edits",
-      "published_at": "2026-12-30T08:13:02+00:00",
+      "title": "Panoptic Puts Exploit Losses at $438,000 Across Three Chains",
+      "link": "https://thedefiant.io/news/hacks/panoptic-puts-exploit-losses-at-438-000-across-three-chains",
+      "published_at": "2026-12-30T16:13:45+00:00",
       "source": "thedefiant.io",
-      "score": 3,
-      "ntitle": "alibaba launches qwen image 3 5 long chains edits",
+      "score": 1,
+      "ntitle": "panoptic puts exploit losses 438 000 across three chains",
       "coins": [],
-      "sentiment": "bullish",
+      "sentiment": "bearish",
       "is_regulation": false,
       "agency": null
     },
     {
-      "title": "XRP Ledger Passes Major Quantum Security Test",
-      "link": "https://u.today/xrp-ledger-passes-major-quantum-security-test",
-      "published_at": "2026-12-30T05:49:59+00:00",
+      "title": "4 Major Sell Walls Block XRP Rally Above $0.76 Just 2 Days Before 2027",
+      "link": "https://u.today/4-major-sell-walls-block-xrp-rally-above-076-just-2-days-before-2027",
+      "published_at": "2026-12-30T15:51:45+00:00",
       "source": "u.today",
       "score": 6,
-      "ntitle": "xrp ledger passes major quantum security test",
+      "ntitle": "4 major sell walls block xrp rally above 0 76 just 2 days before 2027",
       "coins": [
         "XRP"
       ],
@@ -790,53 +764,66 @@
       "agency": null
     },
     {
-      "title": "Metaplanet Starts a Waitlist for Its Bitcoin-Back Credit Card",
-      "link": "https://unchainedcrypto.com/metaplanet-starts-a-waitlist-for-its-bitcoin-back-credit-card/",
-      "published_at": "2026-12-29T23:10:00+00:00",
+      "title": "Ethereum Cryptographer Claims Attack on Curve in Bitcoin’s Quantum Upgrade Plans",
+      "link": "https://unchainedcrypto.com/ethereum-cryptographer-claims-attack-on-curve-in-bitcoins-quantum-upgrade-plans/",
+      "published_at": "2026-12-30T14:25:57+00:00",
       "source": "unchainedcrypto.com",
-      "score": 1,
-      "ntitle": "metaplanet starts waitlist bitcoin back credit card",
+      "score": 4,
+      "ntitle": "ethereum cryptographer claims attack curve bitcoin s quantum upgrade plans",
       "coins": [
-        "BTC"
+        "BTC",
+        "ETH"
       ],
-      "sentiment": "bearish",
+      "sentiment": "neutral",
       "is_regulation": false,
       "agency": null
     },
     {
-      "title": "Venice Token displays aggressive bullish strength, sets new all-time highs at $38.77",
-      "link": "https://ambcrypto.com/venice-token-displays-aggressive-bullish-strength-sets-new-all-time-highs-at-38-77/",
-      "published_at": "2026-12-30T03:00:56+00:00",
+      "title": "Save shuts down after five years — Is Solana’s DeFi ecosystem losing steam?",
+      "link": "https://ambcrypto.com/save-shuts-down-after-five-years-is-solanas-defi-ecosystem-losing-steam/",
+      "published_at": "2026-12-30T09:00:45+00:00",
       "source": "ambcrypto.com",
-      "score": 2,
-      "ntitle": "venice token displays aggressive bullish strength sets new all time highs 38 77",
+      "score": 3,
+      "ntitle": "save shuts down after five years solana s defi ecosystem losing steam",
+      "coins": [
+        "SOL"
+      ],
+      "sentiment": "neutral",
+      "is_regulation": false,
+      "agency": null
+    },
+    {
+      "title": "PUMP Could Gain 35% in 2027 and Leave Pump.fun Burning Fewer Tokens",
+      "link": "https://bitcoinist.com/pump-fun-price-2027-token-burns/",
+      "published_at": "2026-12-30T12:35:18+00:00",
+      "source": "bitcoinist.com",
+      "score": 1,
+      "ntitle": "pump could gain 35 2027 leave pump fun burning fewer tokens",
       "coins": [],
       "sentiment": "bullish",
       "is_regulation": false,
       "agency": null
     },
     {
-      "title": "Judge Halts Single-Stock Perpetuals at Coinbase (COIN), Kalshi and Bitnomial, Citing Investor Risks",
-      "link": "https://bitcoinmagazine.com/news/judge-halts-stock-perpetuals-at-coinbase",
-      "published_at": "2026-12-29T19:43:55+00:00",
+      "title": "CFTC Chairman Michael Selig Vows to Appeal Stock Perpetuals Halt as Agency Faces Jan. 5 Deadline",
+      "link": "https://bitcoinmagazine.com/news/cftc-chairman-michael-selig-vows-to-appeal",
+      "published_at": "2026-12-30T15:00:00+00:00",
       "source": "bitcoinmagazine.com",
       "score": 4,
-      "ntitle": "judge halts single stock perpetuals coinbase coin kalshi bitnomial citing investor risks",
+      "ntitle": "cftc chairman michael selig vows appeal stock perpetuals halt agency faces jan 5 deadline",
       "coins": [],
-      "sentiment": "neutral",
-      "is_regulation": false,
-      "agency": null
+      "sentiment": "bullish",
+      "is_regulation": true,
+      "agency": "CFTC"
     },
     {
-      "title": "The boldest bitcoin predictions for 2027 are in — from $25,000 to $150,000",
-      "link": "https://www.cnbc.com/2026/12/30/bitcoin-price-predictions-2027.html",
-      "published_at": "2026-12-30T06:44:35+00:00",
+      "title": "From diamonds to wine, luxury investments are in a downturn — but 'emotional dividends' are paying out",
+      "link": "https://www.cnbc.com/2026/12/30/luxury-collectibles-investment-emotional-yield.html",
+      "published_at": "2026-12-30T10:13:40+00:00",
       "source": "cnbc.com",
-      "score": 1,
-      "ntitle": "boldest bitcoin predictions 2027 25 000 150 000",
-      "coins": [
-        "BTC"
-      ],
+      "score": 2,
+      "ntitle": "diamonds wine luxury investments downturn but emotional dividends paying out",
+      "coins": [],
       "sentiment": "bearish",
       "is_regulation": false,
       "agency": null
@@ -854,33 +841,28 @@
       "agency": null
     },
     {
-      "title": "Here's how bitcoin and XRP bear markets keep getting deeper",
-      "link": "https://www.coindesk.com/markets/2026/12/30/here-s-how-bitcoin-and-xrp-bear-markets-have-become-progressively-worse",
-      "published_at": "2026-12-30T05:47:16+00:00",
+      "title": "Crypto Long & Short: 10 crypto predictions for 2027 and a report card for 2026",
+      "link": "https://www.coindesk.com/coindesk-indices/2026/12/30/crypto-long-and-short-10-crypto-predictions-for-2027-and-a-report-card-for-2026",
+      "published_at": "2026-12-30T15:00:53+00:00",
       "source": "coindesk.com",
-      "score": 6,
-      "ntitle": "here s how bitcoin xrp bear markets keep getting deeper",
-      "coins": [
-        "BTC",
-        "XRP"
-      ],
-      "sentiment": "bearish",
+      "score": 1,
+      "ntitle": "crypto long short 10 crypto predictions 2027 report card 2026",
+      "coins": [],
+      "sentiment": "neutral",
       "is_regulation": false,
       "agency": null
     },
     {
-      "title": "Strategy CEO Regrets Not Holding More Cash as Unrealized Bitcoin Losses Hit $23.6B",
-      "link": "https://coingape.com/strategy-ceo-regrets-not-holding-more-cash-as-unrealized-bitcoin-losses-hit-23-6b/",
-      "published_at": "2026-12-29T20:57:19+00:00",
+      "title": "EU Crypto Users Face Trading and Withdrawal Limits Over Jan. 1 DAC8 Tax Compliance Deadline",
+      "link": "https://coingape.com/eu-crypto-users-face-trading-and-withdrawal-limits-over-jan-1-dac8-tax-compliance-deadline/",
+      "published_at": "2026-12-30T15:20:37+00:00",
       "source": "coingape.com",
-      "score": 2,
-      "ntitle": "strategy ceo regrets not holding more cash unrealized bitcoin losses hit 23 6b",
-      "coins": [
-        "BTC"
-      ],
+      "score": 4,
+      "ntitle": "eu crypto users face trading withdrawal limits over jan 1 dac8 tax compliance deadline",
+      "coins": [],
       "sentiment": "bearish",
-      "is_regulation": false,
-      "agency": null
+      "is_regulation": true,
+      "agency": "EU"
     },
     {
       "title": "Pump.fun holds above $0.0034 as X Layer integration boosts network activity",
@@ -895,14 +877,16 @@
       "agency": null
     },
     {
-      "title": "South Korea blocks Naver Financial’s bid for Upbit operator Dunamu",
-      "link": "https://cointelegraph.com/news/south-koreas-ftc-blocks-naver-acquisition-upbit-dunamu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published_at": "2026-12-30T07:44:17+00:00",
+      "title": "Bitcoin price tests $49K as markets brace for Fed minutes",
+      "link": "https://cointelegraph.com/markets/bitcoin-price-tests-49k-as-markets-brace-for-fed-minutes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published_at": "2026-12-30T15:59:01+00:00",
       "source": "cointelegraph.com",
       "score": 1,
-      "ntitle": "south korea blocks naver financial s bid upbit operator dunamu",
-      "coins": [],
-      "sentiment": "bearish",
+      "ntitle": "bitcoin price tests 49k markets brace fed minutes",
+      "coins": [
+        "BTC"
+      ],
+      "sentiment": "bullish",
       "is_regulation": false,
       "agency": null
     }
@@ -921,12 +905,12 @@
       "agency": null
     },
     {
-      "title": "🏴 Collective AI Gets Closer",
-      "link": "https://www.bankless.com/read/can-crypto-collectively-own-intelligence-newsletter",
-      "published_at": "2026-12-23T19:06:00+00:00",
+      "title": "🏴 Crypto's Bests of 2026",
+      "link": "https://www.bankless.com/read/cryptos-bests-of-2026-newsletter",
+      "published_at": "2026-12-24T14:37:23+00:00",
       "source": "bankless.com",
       "score": 0,
-      "ntitle": "collective ai gets closer",
+      "ntitle": "crypto s bests 2026",
       "coins": [],
       "sentiment": "neutral",
       "is_regulation": false,
@@ -973,14 +957,14 @@
       "agency": null
     },
     {
-      "title": "Coinbase Cutting Ties With Third-Party Identity Platform After Vendor Data Breach Hits Customer Info",
-      "link": "https://dailyhodl.com/2026/12/21/coinbase-cutting-ties-with-third-party-identity-platform-after-vendor-data-breach-hits-customer-info/",
-      "published_at": "2026-12-21T17:03:21+00:00",
+      "title": "Brale Launches Nx, a Post-Quantum Protocol for Stablecoin Clearing and Settlement",
+      "link": "https://dailyhodl.com/2026/12/24/brale-launches-nx-a-post-quantum-protocol-for-stablecoin-clearing-and-settlement/",
+      "published_at": "2026-12-24T12:09:27+00:00",
       "source": "dailyhodl.com",
-      "score": 4,
-      "ntitle": "coinbase cutting ties third party identity platform after vendor data breach hits customer info",
+      "score": 6,
+      "ntitle": "brale launches nx post quantum protocol stablecoin clearing settlement",
       "coins": [],
-      "sentiment": "bearish",
+      "sentiment": "bullish",
       "is_regulation": false,
       "agency": null
     },
@@ -1047,12 +1031,12 @@
       "agency": "SEC"
     },
     {
-      "title": "Can Crypto Collectively Own Intelligence?",
-      "link": "https://www.bankless.com/read/can-crypto-collectively-own-intelligence",
-      "published_at": "2026-12-23T18:37:29+00:00",
+      "title": "🏴 Collective AI Gets Closer",
+      "link": "https://www.bankless.com/read/can-crypto-collectively-own-intelligence-newsletter",
+      "published_at": "2026-12-23T19:06:00+00:00",
       "source": "bankless.com",
-      "score": 1,
-      "ntitle": "can crypto collectively own intelligence",
+      "score": 0,
+      "ntitle": "collective ai gets closer",
       "coins": [],
       "sentiment": "neutral",
       "is_regulation": false,
@@ -1085,16 +1069,14 @@
       "agency": null
     },
     {
-      "title": "Strategy Boosts Weekly Bitcoin Purchases, Accumulating 1,500 BTC for $68,300,000",
-      "link": "https://dailyhodl.com/2026/12/21/strategy-boosts-weekly-bitcoin-purchases-accumulating-1500-btc-for-68300000/",
-      "published_at": "2026-12-21T16:37:44+00:00",
+      "title": "Coinbase Cutting Ties With Third-Party Identity Platform After Vendor Data Breach Hits Customer Info",
+      "link": "https://dailyhodl.com/2026/12/21/coinbase-cutting-ties-with-third-party-identity-platform-after-vendor-data-breach-hits-customer-info/",
+      "published_at": "2026-12-21T17:03:21+00:00",
       "source": "dailyhodl.com",
-      "score": 2,
-      "ntitle": "strategy boosts weekly bitcoin purchases accumulating 1 500 btc 68 300 000",
-      "coins": [
-        "BTC"
-      ],
-      "sentiment": "neutral",
+      "score": 4,
+      "ntitle": "coinbase cutting ties third party identity platform after vendor data breach hits customer info",
+      "coins": [],
+      "sentiment": "bearish",
       "is_regulation": false,
       "agency": null
     },
@@ -1139,32 +1121,32 @@
   ],
   "clusters": [
     {
-      "id": 35,
-      "title": "'Rough consensus' in sight as Bitcoin developers update initial Waystone quantum upgrade proposal",
-      "link": "https://www.coindesk.com/markets/2026/12/30/rough-consensus-in-sight-as-bitcoin-developers-update-initial-waystone-quantum-upgrade-proposal",
-      "source": "coindesk.com",
-      "published_at": "2026-12-30T21:43:03+00:00",
-      "sentiment": "bullish",
+      "id": 5,
+      "title": "Ethereum Researcher Urges Immediate Exit From Major Privacy Protocols",
+      "link": "https://u.today/ethereum-researcher-urges-immediate-exit-from-major-privacy-protocols",
+      "source": "u.today",
+      "published_at": "2026-12-31T15:25:07+00:00",
+      "sentiment": "bearish",
       "coins": [
-        "BTC"
+        "ETH"
       ],
       "sources": [
-        "bitcoinmagazine.com",
-        "coindesk.com"
+        "blockonomi.com",
+        "u.today"
       ],
       "count": 2,
       "members": [
         {
-          "title": "Waystone Compromise Brings Bitcoin Developers Closer to Post-Quantum Upgrade",
-          "link": "https://bitcoinmagazine.com/news/waystone-compromise-bitcoin-post-quantum-upgrade",
-          "source": "bitcoinmagazine.com",
-          "published_at": "2026-12-30T22:34:33+00:00"
+          "title": "Ethereum Researcher Urges Immediate Exit From Major Privacy Protocols",
+          "link": "https://u.today/ethereum-researcher-urges-immediate-exit-from-major-privacy-protocols",
+          "source": "u.today",
+          "published_at": "2026-12-31T15:25:07+00:00"
         },
         {
-          "title": "'Rough consensus' in sight as Bitcoin developers update initial Waystone quantum upgrade proposal",
-          "link": "https://www.coindesk.com/markets/2026/12/30/rough-consensus-in-sight-as-bitcoin-developers-update-initial-waystone-quantum-upgrade-proposal",
-          "source": "coindesk.com",
-          "published_at": "2026-12-30T21:43:03+00:00"
+          "title": "BN254 Privacy Pools: Ethereum Researcher Urges Exits as $500M Faces Risk",
+          "link": "https://blockonomi.com/bn254-privacy-pools-ethereum-researcher-urges-exits-as-500m-faces-risk/",
+          "source": "blockonomi.com",
+          "published_at": "2026-12-31T14:45:11+00:00"
         }
       ]
     }
@@ -1172,52 +1154,52 @@
   "trending": [
     {
       "tag": "#Ai",
-      "count": 66,
+      "count": 58,
       "type": "topic",
       "pct": 100
     },
     {
       "tag": "#XRP",
-      "count": 36,
+      "count": 37,
       "type": "coin",
-      "pct": 55
+      "pct": 64
     },
     {
       "tag": "#Xrp",
-      "count": 36,
+      "count": 37,
       "type": "topic",
-      "pct": 55
+      "pct": 64
     },
     {
       "tag": "#Bitcoin",
-      "count": 30,
+      "count": 34,
       "type": "topic",
-      "pct": 45
+      "pct": 59
     },
     {
       "tag": "#BTC",
-      "count": 23,
+      "count": 26,
       "type": "coin",
-      "pct": 35
+      "pct": 45
+    },
+    {
+      "tag": "#Defi",
+      "count": 24,
+      "type": "topic",
+      "pct": 41
+    },
+    {
+      "tag": "#Etf",
+      "count": 21,
+      "type": "topic",
+      "pct": 36
     },
     {
       "tag": "#ETH",
       "count": 19,
       "type": "coin",
-      "pct": 29
-    },
-    {
-      "tag": "#Etf",
-      "count": 19,
-      "type": "topic",
-      "pct": 29
-    },
-    {
-      "tag": "#Defi",
-      "count": 18,
-      "type": "topic",
-      "pct": 27
+      "pct": 33
     }
   ],
-  "generated_at": "2026-12-31T08:13:49.024040+00:00"
+  "generated_at": "2026-12-31T16:23:57.176307+00:00"
 }
