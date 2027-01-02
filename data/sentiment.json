@@ -4,18 +4,9 @@
   "bullish": 24,
   "bearish": 32,
   "neutral": 44,
-  "date": "2027-01-01",
-  "article_count": 793,
+  "date": "2027-01-02",
+  "article_count": 787,
   "history": [
-    {
-      "score": -13,
-      "label": "Cautious",
-      "bullish": 23,
-      "bearish": 36,
-      "neutral": 41,
-      "date": "2026-12-03",
-      "article_count": 845
-    },
     {
       "score": -17,
       "label": "Cautious",
@@ -276,6 +267,15 @@
       "neutral": 44,
       "date": "2027-01-01",
       "article_count": 793
+    },
+    {
+      "score": -8,
+      "label": "Neutral",
+      "bullish": 24,
+      "bearish": 32,
+      "neutral": 44,
+      "date": "2027-01-02",
+      "article_count": 787
     }
   ]
 }
